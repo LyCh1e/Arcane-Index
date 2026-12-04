@@ -35,7 +35,7 @@ status: developing
 ## 3. Stale Claims
 
 - [[areas/concepts/_index.md]]: header claims "85 concept pages across 16 domains, extracted from 22 ingested sources." Actual count is **98 concepts** and **37 sources**. Header needs updating alongside the table fix.
-- [[wiki-school/sources/_index]]: "Papers & Articles: *(none yet)*" and "Books & Resources: *(none yet)*" — both are now outdated placeholders. There are 20 article/reference sources ingested.
+- [[wiki-education/sources/_index]]: "Papers & Articles: *(none yet)*" and "Books & Resources: *(none yet)*" — both are now outdated placeholders. There are 20 article/reference sources ingested.
 
 ---
 
@@ -92,14 +92,14 @@ examples/: status: developing
 
 ## 7. Empty Sections
 
-- [[wiki-school/sources/_index]]: `## Papers & Articles` and `## Books & Resources` sections contain only `*(none yet)*` — both are now populated on disk. Fix: replace with actual links.
-- [[wiki-school/entities/_index]]: all four category sections contain `*(none yet)*`. Fix: populate with the 6 existing entity pages.
+- [[wiki-education/sources/_index]]: `## Papers & Articles` and `## Books & Resources` sections contain only `*(none yet)*` — both are now populated on disk. Fix: replace with actual links.
+- [[wiki-education/entities/_index]]: all four category sections contain `*(none yet)*`. Fix: populate with the 6 existing entity pages.
 
 ---
 
 ## 8. Stale Index Entries
 
-**[[wiki-school/index]]**: No dead entries found. All pages referenced in the main index exist on disk.
+**[[wiki-education/index]]**: No dead entries found. All pages referenced in the main index exist on disk.
 
 ---
 

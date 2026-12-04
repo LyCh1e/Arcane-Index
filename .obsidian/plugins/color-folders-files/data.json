@@ -20,7 +20,7 @@
       "textColor": "#ffffff",
       "isBold": true
     },
-    "wiki-school": {
+    "wiki-education": {
       "isBold": true,
       "textColor": "#ffffff"
     },
@@ -28,13 +28,13 @@
       "isBold": true,
       "textColor": "#ffffff"
     },
-    "wiki-school/examples": {
+    "wiki-education/examples": {
       "textColor": "#8979c3"
     },
     "wiki-finance/examples": {
       "textColor": "#8979c3"
     },
-    "wiki-school/arguments": {
+    "wiki-education/arguments": {
       "textColor": "#e53935"
     },
     "wiki-finance/arguments": {

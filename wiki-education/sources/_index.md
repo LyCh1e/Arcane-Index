@@ -142,7 +142,7 @@ Course notes, papers, books, articles, and any material ingested into this vault
 |[[ict3113-pod-lab-wk12-slow-endpoint\|ICT3113 POD — Week 12 Lab: Diagnosing a Slow Endpoint]]] |[[connection-pool-diagnosis]]] |
 |[[ict3113-pod-l10-intro-ai-agents\|ICT3113 POD — L10: Introduction to AI Agents]]] |[[agent-harness]]] |
 
-> Earlier ICT3113 sources (L1 to L7, labs, tutorials) are listed in[[wiki-school/index]]]; this section starts with the Lec09 ingest.
+> Earlier ICT3113 sources (L1 to L7, labs, tutorials) are listed in[[wiki-education/index]]]; this section starts with the Lec09 ingest.
 
 ### Formal Verification (ICT3112)
 | Source | Type | Concepts |

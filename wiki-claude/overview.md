@@ -13,7 +13,7 @@ tags: [meta, overview, claude]
 
 ## Scope
 
-| Filed here | Filed in `wiki-school/` |
+| Filed here | Filed in `wiki-education/` |
 |---|---|
 | Claude, Claude Code, the Desktop app and the API | Module lectures, labs and assignments, even when they use Claude |
 | Mods, plugins, skills, settings hooks, subagents | General AI and LLM concepts (RAG, context compression, prompt injection) |

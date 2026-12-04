@@ -105,8 +105,8 @@ Recommend: backfill `created:` using `updated:` dates as a proxy where `updated:
 
 These pages have no inbound wikilinks from any content page. They are structural index files, not content orphans, but are noted for awareness:
 
-- [[wiki-school/gaps/_index]] — no content or inbound links; Gaps section of `wiki/index.md` says `*(none yet)*`
-- [[wiki-school/entities/_index]] — no entities exist yet; Entities section of `wiki/index.md` says `*(none yet)*`
+- [[wiki-education/gaps/_index]] — no content or inbound links; Gaps section of `wiki/index.md` says `*(none yet)*`
+- [[wiki-education/entities/_index]] — no entities exist yet; Entities section of `wiki/index.md` says `*(none yet)*`
 
 No action required unless structural indexes should be linked from area pages.
 

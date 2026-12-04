@@ -12,9 +12,9 @@ Master catalogue of the Claude wiki: Claude and Claude Code, mods, plugins and s
 
 ## Related wikis
 
-- [[wiki-school/index|School wiki index]]: coursework, software engineering, security, blockchain, machine learning and general AI concepts
+- [[wiki-education/index|Education wiki index]]: coursework, software engineering, security, blockchain, machine learning and general AI concepts
 - [[wiki-finance/index|Finance wiki index]]: trading, markets, indicators, investing and personal finance
-- Routing rule: anything about Claude, Claude Code, mods, plugins, skills, MCP or Anthropic's products and guidance is filed here. Coursework comes first: a module lab or lecture that uses Claude stays in `wiki-school/` and links here. General AI and LLM concepts (RAG, context compression, prompt injection, agent frameworks) stay in `wiki-school/`.
+- Routing rule: anything about Claude, Claude Code, mods, plugins, skills, MCP or Anthropic's products and guidance is filed here. Coursework comes first: a module lab or lecture that uses Claude stays in `wiki-education/` and links here. General AI and LLM concepts (RAG, context compression, prompt injection, agent frameworks) stay in `wiki-education/`.
 
 ## Meta
 

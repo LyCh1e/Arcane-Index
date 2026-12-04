@@ -1,14 +1,14 @@
 ---
 type: meta
 status: established
-title: "Wiki Index"
+title: "Education Wiki Index"
 updated: 2026-11-27
 tags: [meta, index]
 ---
 
-# Wiki Index
+# Education Wiki Index
 
-Master catalogue of the school wiki. Updated on every ingest.
+Master catalogue of the education wiki. Updated on every ingest.
 
 ## Related wikis
 
@@ -20,7 +20,7 @@ Master catalogue of the school wiki. Updated on every ingest.
 
 - [[overview]] — vault purpose and structure
 - [[hot]] — recent context (~500 words, updated each session)
--[[wiki-school/log]]] — chronological operation log
+-[[wiki-education/log]]] — chronological operation log
 
 ## Sources
 

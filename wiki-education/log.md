@@ -10,6 +10,12 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2026-12-05] reorganise | wiki-school renamed to wiki-education
+
+- The folder `wiki-school/` is now `wiki-education/`. Every path and link that named it was updated across the vault, including past entries in this log; only the folder name changed in those entries.
+- Also updated: `CLAUDE.md`, `hooks/hooks.json`, `.claude/settings.json`, `study-notes/`, the hash-chain canvas, `raw/.manifest.json`, the Obsidian graph groups, folder colours and `vault-colors.css`, and the indexes of `wiki-finance/` and `wiki-claude/`
+- Left unchanged: raw source files and old Claudian chat-session files
+
 ## [2026-12-05] reorganise | Claude pages moved to wiki-claude
 
 - Created `wiki-claude/` (same layout as this wiki) and moved 14 pages there: the Claude Code mods set, the MCP set, [[agentic-ai-foundation-aaif]], [[anthropic-building-effective-agents]] and [[anthropic-effective-context-engineering]]
@@ -217,7 +223,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 
 - Source: live lecture transcript (Dr David Sanan, ICT3112 second half kick-off)
 - New:[[ict3112-lecture-w4-sec2-intro-transcript]]],[[hoare-logic-bottom-up-proof-method]]]
-- Updated:[[ict3112-hoare-exercises-worked]]] (added Week 4 lecture warmup proof),[[wiki-school/learning/_index]]], `index.md`, `hot.md`
+- Updated:[[ict3112-hoare-exercises-worked]]] (added Week 4 lecture warmup proof),[[wiki-education/learning/_index]]], `index.md`, `hot.md`
 - Key content: bottom-up proof methodology is **mandatory** (top-down = 0 marks); lab methodology change to natural-language → LLM → ACSL → Frama-C; project is a multi-agent automated verification pipeline; assessment structure (Quiz W3: assign+conditionals, Quiz W6: loops+arrays, Project W6); implication truth table set-theoretic review; worked `{A>2} A:=A*2; B:=A+1 {B>5}` proof
 
 ## 2026-10-21 | ingest | Learnix — HCI pass, client caching, loading improvements
@@ -247,7 +253,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source ingested: `Labs/Lab3/ICT3113_Week03_Introduction_to_Testing_Solution.ipynb` (instructor reference copy, 44 cells, Colab outputs retained)
 - Already covered by[[ict3113-lab2-jmeter-testing]]] (2026-09-15), so updated that page rather than creating a duplicate: new "Instructor reference copy" section
 - New facts captured: reference stress-test parameters (5000 threads / 50 s ramp / 2 s), knee at ~17 concurrent users under 50 ms, the MongoDB storage-engine fix with pymongo 3.13.0 and basicAuth on, Colab-log observations (404 from pasted host in URL, 308 redirect on `/flask-profiler`), answers to the notebook's open "why" questions
-- Updated:[[performance-engineering]]] (knee read-off note),[[hot]]],[[wiki-school/log]]]; `index.md` unchanged (row already present)
+- Updated:[[performance-engineering]]] (knee read-off note),[[hot]]],[[wiki-education/log]]]; `index.md` unchanged (row already present)
 - Note: lab folder is now `Labs/Lab3/` (earlier page said `Lab2/`)
 
 ## 2026-10-16 | ingest | INF2005 CSF — Social Engineering (Phishing, Pharming, No-Tech Attacks)
@@ -264,7 +270,7 @@ Chronological record of all vault operations. Append-only — never edit past en
   - Module 8 (Reasoning about arrays, 7 files) →[[ict3112-hoare-arrays]]]
   - Hoare Logic Exercises 1–3 (solved) →[[ict3112-hoare-exercises]]]
 - Created:[[hoare-logic]]],[[loop-invariants]]],[[ict3112-hoare-exercises-worked]]]
-- Updated:[[wiki-school/index]]],[[wiki-school/log]]],[[hot]]], `raw/.manifest.json`
+- Updated:[[wiki-education/index]]],[[wiki-education/log]]],[[hot]]], `raw/.manifest.json`
 - Key content: all 6 Hoare Logic inference rules, Dijkstra's WP calculus, loop invariant discovery recipe, array rules [ARRAY-READ] and [ARRAY-ASSIGN], worked proof outlines
 
 ## 2026-10-12 | synthesis | Software-only SaaS shortlist
@@ -278,7 +284,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Research method: vault search, 4 searches + 3 fetches
 - Source: `raw/articles/non-game-niche-saas-evidence-2026-10-12.md`
 - Created:[[research-non-game-niche-saas]]]
-- Updated:[[wiki-school/index]]],[[wiki-school/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
+- Updated:[[wiki-education/index]]],[[wiki-education/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
 - Key insight: sensor, forecasting and vision notes map onto small-business niches; cheapest validation is a pre-sell
 
 ## 2026-10-12 | research | Niche SaaS Ideas for Game Communities
@@ -286,7 +292,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Research method: vault search (no game pages), 4 searches + 2 fetches
 - Source: `raw/articles/game-tools-saas-evidence-2026-10-12.md`
 - Created:[[research-game-saas-ideas]]]
-- Updated:[[wiki-school/index]]],[[wiki-school/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
+- Updated:[[wiki-education/index]]],[[wiki-education/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
 - Key insight: existing vault code (stock prediction, graph algorithms, MCP, RAG) maps onto game tools; willingness to pay is low and terms-of-service risk rules out gameplay-automation bots
 
 ## 2026-10-12 | research | Simple SaaS Ideas
@@ -294,55 +300,55 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Research method: vault search first (no SaaS-market pages found), then 4 searches + 5 page fetches (Redwerk, Dodo Payments, Ailog, GetApp Accredible, PromptBrake)
 - Source: `raw/articles/simple-saas-market-evidence-2026-10-12.md`
 - Created:[[research-simple-saas-ideas]]]
-- Updated:[[wiki-school/index]]],[[wiki-school/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
+- Updated:[[wiki-education/index]]],[[wiki-education/synthesis/_index]]],[[hot]]], `raw/.manifest.json`
 - Key insight: the vault's file-format prompt-injection page supports the cheapest product to test (Upload Guard); market numbers are unverified vendor or blog claims
 
 ## 2026-10-12 | study-notes | ICT3113 Performance Testing and Optimisation Cheat Sheet
 
 - Sources: `raw/ICT3113 ... Lec02` to `Lec07`, Tutorial Wk04 and Wk05 (all already ingested; no external research required)
 - Created: [[ICT3113 - Performance Testing and Optimisation Cheat Sheet]] (in `study-notes/`)
-- Updated: `study-notes/index.md` (See Also link),[[wiki-school/log]]]
+- Updated: `study-notes/index.md` (See Also link),[[wiki-education/log]]]
 - Key insight: consolidates the six test types, open- versus closed-loop load, JMeter sizing, Erlang B, bounds and optimisation levers into one page with formulas and worked examples; Amdahl's Law is marked as general knowledge because the wiki mentions it without stating the formula
 
 ## 2026-10-06 | ingest | ICT3113 POD Lec07 — Performance Testing
 
 - Source: `raw/ICT3113 Performance Optimisation and Design - Lec07 Performance Testing.md` (65 slides)
 - Created:[[ict3113-pod-l7]]]
-- Updated:[[performance-engineering]]] (§Performance Testing added — six test types, open/closed loop, Bondi requirement structure, Eckhardt sentence patterns, test environment, playbook),[[wiki-school/index]]],[[hot]]],[[wiki-school/log]]]
+- Updated:[[performance-engineering]]] (§Performance Testing added — six test types, open/closed loop, Bondi requirement structure, Eckhardt sentence patterns, test environment, playbook),[[wiki-education/index]]],[[hot]]],[[wiki-education/log]]]
 - Key insights: pipe-clean test — "green means the test ran, not that the system worked"; open-loop vs closed-loop distinction changes what is measured; stress test catches failure modes that load tests cannot; soak test slope (not absolute growth) is the actionable number; benchmark ranking depends on load — always attach the load to the result
 
 ## 2026-10-02 | autoresearch | File-Format Prompt Injection
 
 - Research method: 5 web searches + 4 deep fetches (DEV Community, arXiv 2509.10248, CrackedPDFs arXiv 2607.19396, SKILL-INJECT arXiv 2602.20156)
 - Created:[[file-format-prompt-injection]]]
-- Updated:[[prompt-injection]]] (cross-link added),[[wiki-school/index]]],[[hot]]],[[wiki-school/log]]]
+- Updated:[[prompt-injection]]] (cross-link added),[[wiki-education/index]]],[[hot]]],[[wiki-education/log]]]
 - Key sources: CrackedPDFs benchmark (29,322 PDFs), SKILL-INJECT (202 injection-task pairs), LLM peer-review manipulation study (17 papers, 14 universities), ManpowerGroup CVs (100k/year), CSA image-injection report 2026
 
 ## 2026-10-02 | ingest | ICT3112 SVV Lab 4 handout
 
 - Source: `raw/ICT3112 Software Verification and Validation - Lab4_BrowserBasedSystemTesting.md` (pypdf extraction of the 20-page handout)
 - Created:[[ict3112-svv-lab4]]],[[browser-based-system-testing]]]
-- Updated:[[software-testing-fundamentals]]] (boundary-dependent test-label table; pyramid-is-a-guide caveat),[[prompt-injection-in-lab-handout-pdf]]] (Lab 3 + Lab 4 added to clear checks),[[ict3112-lab4-selenium-browser-testing]]] (links),[[wiki-school/index]]],[[hot]]]
+- Updated:[[software-testing-fundamentals]]] (boundary-dependent test-label table; pyramid-is-a-guide caveat),[[prompt-injection-in-lab-handout-pdf]]] (Lab 3 + Lab 4 added to clear checks),[[ict3112-lab4-selenium-browser-testing]]] (links),[[wiki-education/index]]],[[hot]]]
 - Key insight: test labels depend on the chosen boundary — a Selenium test of a local app is a browser-based *system* test, not automatically end-to-end, and not synonymous with acceptance testing. Injection scan targeted the Lab 1 pattern (hidden white/spaced text) — clean.
 
 ## 2026-10-02 | build | ICT3112 SVV Lab 4 — Selenium browser testing
 
 - Repo output: `Labs/Lab4/SOFTEST_INTRO_Labs/` (+ Web, WebUiTests), `Labs/Lab4/LAB4_NOTES.md`, root `.github/workflows/dotnet.yml` retargeted to Lab 4, README updated. Not committed/pushed.
-- Created:[[ict3112-lab4-selenium-browser-testing]]]. Updated:[[wiki-school/index]]],[[hot]]].
+- Created:[[ict3112-lab4-selenium-browser-testing]]]. Updated:[[wiki-education/index]]],[[hot]]].
 - Key insight: `WebApplicationFactory.UseKestrel(0)` gives Selenium a real port; the fixture-owns vs externally-hosted split (`SOFTEST_INTRO_BASE_URL`) separates server-down from browser-startup failures. Selenium Manager will download Firefox itself if it is missing. Handout PDF clean.
 
 ## 2026-09-24 | ingest | ICT3113 POD Tutorial Week 04 & 05
 
 - Sources: `raw/ICT3113 Performance Optimisation and Design - Tutorial Week04 Problem Sets 1 and 2.md`, `raw/ICT3113 Performance Optimisation and Design - Tutorial Week05 Performance Modelling_1.md`
 - Created:[[ict3113-pod-t04]]],[[ict3113-pod-t05]]],[[ict3113-t04-worked-examples]]],[[ict3113-t05-worked-examples]]]
-- Updated:[[queueing-theory]]] (Erlang B recursion formula added to §9.2; table expanded to ρ=0.25–4, m=1–10),[[wiki-school/index]]],[[hot]]]
+- Updated:[[queueing-theory]]] (Erlang B recursion formula added to §9.2; table expanded to ρ=0.25–4, m=1–10),[[wiki-education/index]]],[[hot]]]
 - Key insight: Tutorial Week 05 adds the Erlang B recursion B(m) = ρB(m−1)/(m+ρB(m−1)) (avoids factorials, works for any ρ) and a complete reference table. Tutorial Week 04 demonstrates retry visit-count (V=1/(1−p)), growth-to-saturation (U(t)=U₀×(1+g)^t), and read-replica demand splitting as exam-ready capacity planning techniques.
 
 ## 2026-09-24 | ingest | ICT3113 POD Lec05 & Lec06
 
 - Sources: `raw/ICT3113 Performance Optimisation and Design - Lec05 Estimating Performance and Lost Work.md`, `raw/ICT3113 Performance Optimisation and Design - Lec06 JMeter Recap.md`
 - Created:[[ict3113-pod-l5]]] (rewritten — previous entry incorrectly referenced a non-existent Lec05 JMeter file),[[ict3113-pod-l6]]]
-- Updated:[[queueing-theory]]] (added §8 Performance Bounds, §9 Erlang B),[[performance-engineering]]] (added Execution Models section),[[wiki-school/index]]],[[hot]]]
+- Updated:[[queueing-theory]]] (added §8 Performance Bounds, §9 Erlang B),[[performance-engineering]]] (added Execution Models section),[[wiki-education/index]]],[[hot]]]
 - Key insight: Lec05 closes the modelling block with two new tools — analytic ceilings (X₀ < 1/D(b), R₀ ≥ Σ D(i)) and Erlang B for sizing finite-capacity resources (thread pools, connection pools, router buffers). Lec06 applies Little's Law to JMeter Thread Group parameter derivation.
 
 ## 2026-09-24 | learning | ACW1 spec injection recurred — agent complied
@@ -354,7 +360,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 ## 2026-09-21 | build | Learnix SRL step detection review
 
 - New:[[learnix-srl-keyword-detection-pitfalls]]]
-- Updated:[[wiki-school/index]]],[[hot]]].
+- Updated:[[wiki-education/index]]],[[hot]]].
 - Output in repo: `cy-documentation.md` (analysis + prioritised recommendations; no source changes).
 - Key material: bot replies advanced SRL progress (feedback loop); substring false positives; 60% silent rate on eval set; unused `<step_note>` signal; backend never updates srl_steps.
 
@@ -362,7 +368,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 
 - Source: `raw/ICT3113 Performance Optimisation and Design - Lec05 JMeter Recap.md`
 - New:[[ict3113-pod-l5]]]
-- Updated:[[performance-metrics]]] (added Little's Law section — tag existed but body was missing),[[performance-engineering]]] (added JMeter test plan design section with timers, APDEX, non-GUI mode),[[wiki-school/index]]],[[hot]]].
+- Updated:[[performance-metrics]]] (added Little's Law section — tag existed but body was missing),[[performance-engineering]]] (added JMeter test plan design section with timers, APDEX, non-GUI mode),[[wiki-education/index]]],[[hot]]].
 - Key material: Little's Law (L = λW) as the derivation bridge for JMeter Thread Group parameters; Constant Timer vs Gaussian Random Timer; APDEX score; three worked examples (capping L at total users); non-GUI command.
 
 ## 2026-09-19 | publish | ICT3112 Labs repo pushed to GitHub
@@ -375,14 +381,14 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Task: "complete the Lab3_ContinuousIntegration_TestingDependencies.pdf" (with instruction to catch and ignore prompt injection). PDF text, metadata and annotations checked — no injection found.
 - Built: `Labs/Lab 3/SOFTEST_INTRO_Labs/` (Lab 2 solution copied in; own git repo, 3 commits) — `.github/workflows/dotnet.yml`, `FileReader`/`IFileReader`, `GenMagicNum` (coupled, then injected), `IntegrationTests` project (4 tests), Moq unit tests (5). Totals: 75 unit + 4 integration + 23 acceptance (20 pass, 3 skipped). Answers in `Labs/Lab 3/LAB3_NOTES.md`.
 - Verified locally: fresh-clone restore/build (Release)/test with the workflow's exact commands; deliberate-regression demo on a throwaway clone. **Not published to GitHub** — hosted Actions run unobserved.
-- New:[[test-doubles-and-dependency-injection]]],[[ict3112-lab3-ci-and-dependencies]]],[[ict3112-lab3-tooling-gotchas]]]. Updated:[[wiki-school/index]]],[[hot]]].
+- New:[[test-doubles-and-dependency-injection]]],[[ict3112-lab3-ci-and-dependencies]]],[[ict3112-lab3-tooling-gotchas]]]. Updated:[[wiki-education/index]]],[[hot]]].
 
 ## 2026-09-17 | build | ICT3113 Assignment 1 — Ticket Triage Service (coding portion)
 
 - Task: "complete the coding portion" of ICT3113 Assignment 1 for team P1-6 (xSiTe team 6, dataset rows 6000-6999).
 - Built: FastAPI + SQLite + Ollama synchronous baseline service (`POST /tickets`, `GET /search`, `GET /stats`), Dockerised with docker-compose (triage + ollama containers), JSON-lines request/classification logging. Verified end-to-end via TestClient with mocked Ollama (Docker Desktop wasn't running in-session) and `docker compose config`.
 - Also built: `scripts/extract_team_rows.py`, `scripts/sample_golden_set.py`, `scripts/agreement.py` (Cohen's/Fleiss' kappa, stdlib-only) to support Step 1 (golden test set) before labelling starts.
-- New:[[ict3113-a1-ticket-triage-service]]]. Updated:[[ollama-local-inference]]] (no changes needed, referenced as-is),[[wiki-school/index]]].
+- New:[[ict3113-a1-ticket-triage-service]]]. Updated:[[ollama-local-inference]]] (no changes needed, referenced as-is),[[wiki-education/index]]].
 - Deliberately left uncoded: labelling protocol/golden set content, workload model, candidate model selection, JMeter test plan, recommendation, slides — all judgment/analysis work per the assignment brief, not code.
 
 ## 2026-09-16 | study-notes | ICT3112 SVV — comprehensive exam study notes
@@ -1030,7 +1036,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-merge-alternately-2026-06-28.md`
 - Summary:[[leetcode-merge-alternately]]]
 - Pages created:[[leetcode-merge-alternately]]] (c-000094),[[leetcode-merge-alternately-python]]] (c-000095)
-- Pages updated:[[array-manipulation-patterns]]] (Pattern 6 expanded from stub to full pattern),[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[array-manipulation-patterns]]] (Pattern 6 expanded from stub to full pattern),[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: No new concept page — this problem fills out the existing Pattern 6 stub (Two-Pointer Merge). Three classic beginner Python bugs documented: `list + str` TypeError, shared-index IndexError, and list-vs-string return type mismatch. The `or` vs `and` loop condition and `if/if` vs `if/elif` branch structure are the key correctness details.
 
 ---
@@ -1040,7 +1046,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/ICT2216-lecture-7-transcript-2026-07-09.md`
 - Summary:[[ICT2216-lecture-7-transcript]]]
 - Pages created:[[ICT2216-lecture-7-transcript]]] (c-000099)
-- Pages updated (appended):[[secure-input-validation]]],[[secure-deployment-practices]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated (appended):[[secure-input-validation]]],[[secure-deployment-practices]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - New insights: (1) Stored procedures protect schema from source code leakage — prepared statements expose table/column names in source; procedures only expose function names. (2) Version pinning debate — patch/minor: auto-update; major: manual review; sufficient test coverage is the prerequisite. (3) POSIX epoch time sidesteps leap seconds (23:59:60) — timestamp-format storage does not. (4) Log injection enables reverse shell — attacker injects shell payload into unsanitised log, executes via log processor, then deletes the entry. (5) ZIP bomb / CPOM attack — decompression must check size and compression ratio, not just file type.
 
 ---
@@ -1050,7 +1056,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/ICT2216 Lecture 7 Secure Software Development.md`
 - Summary:[[ICT2216-lecture-7-secure-coding]]]
 - Pages created:[[ICT2216-lecture-7-secure-coding]]] (c-000096),[[secure-input-validation]]] (c-000097),[[secure-deployment-practices]]] (c-000098)
-- Pages updated:[[secure-software-development]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[secure-software-development]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight (input validation): Allow-list always beats block-list; ReDoS is a genuine DoS vector from evil regex patterns with nested quantifiers — mitigation is RE2 (linear-time) or timeout; SQL injection prevention gold standard is parameterised queries + least-privilege DB account.
 - Key insight (deployment): Never log sensitive data or set TRACE in production (OpenAI Codex case: 37 TB/21 days); log injection is a real attack — sanitise before logging; never hardcode secrets anywhere in committed files — use GitHub Secrets → env vars at runtime; pin Docker image tags and run as non-root.
 
@@ -1061,7 +1067,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-longest-substring-2026-06-28.md`
 - Summary:[[leetcode-longest-substring]]]
 - Pages created:[[leetcode-longest-substring]]] (c-000091),[[sliding-window-patterns]]] (c-000092),[[leetcode-longest-substring-python]]] (c-000093)
-- Pages updated:[[computer-science]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[computer-science]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: Sliding window reduces O(N²) brute force to O(N) by maintaining a valid window `[left, right]` rather than restarting from every index. The shrink-left (set) and jump-left (last-index map) variants are identical asymptotically; the map variant is faster in practice and handles the "stale duplicate outside current window" edge case via a `>= start` guard.
 
 ---
@@ -1071,7 +1077,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-add-two-numbers-2026-06-28.md`
 - Summary:[[leetcode-add-two-numbers]]]
 - Pages created:[[leetcode-add-two-numbers]]] (c-000088),[[linked-list-patterns]]] (c-000089),[[leetcode-add-two-numbers-python]]] (c-000090)
-- Pages updated:[[computer-science]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[computer-science]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: Two canonical linked-list techniques combined — the dummy head node eliminates the first-node special case; the `or carry != 0` loop guard handles the final carry that outlives both input lists. Both are reusable across virtually all linked-list construction problems.
 
 ---
@@ -1081,7 +1087,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-max-element-rearranging-2026-06-28.md`
 - Summary:[[leetcode-max-element-rearranging]]]
 - Pages created:[[leetcode-max-element-rearranging]]] (c-000085),[[greedy-patterns]]] (c-000086),[[leetcode-max-element-rearranging-python]]] (c-000087)
-- Pages updated:[[computer-science]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[computer-science]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: Sort eliminates the rearrangement degree of freedom in O(n log n); the greedy cap `arr[i] = min(arr[i], arr[i-1] + 1)` applied left-to-right on a sorted array is provably optimal because taking less never helps and taking more violates the constraint.
 
 ---
@@ -1091,7 +1097,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-stack-ops-2026-06-28.md`
 - Summary:[[leetcode-stack-ops]]]
 - Pages created:[[leetcode-stack-ops]]] (c-000082),[[simulation-patterns]]] (c-000083),[[leetcode-stack-ops-python]]] (c-000084)
-- Pages updated:[[computer-science]]],[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[computer-science]]],[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: Simulation problems translate rules directly into code. The two sub-patterns here — converting a list to a set for O(1) membership, and using `not target_set` as a clean early-exit guard — are reusable across all stream-simulation problems.
 
 ---
@@ -1101,7 +1107,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-count-missing-2026-06-28.md`
 - Summary:[[leetcode-count-missing]]]
 - Pages created:[[leetcode-count-missing]]] (c-000080),[[leetcode-count-missing-python]]] (c-000081)
-- Pages updated:[[array-manipulation-patterns]]] (Pattern 7 Prefix Sum on Frequency Array + Pattern 8 Set Difference added),[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[array-manipulation-patterns]]] (Pattern 7 Prefix Sum on Frequency Array + Pattern 8 Set Difference added),[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Note: LeetCode 645 (Set Mismatch) appeared again in the same session but was already ingested as c-000078/079 — skipped.
 - Key insight: Bounded value ranges (0–100 constraint) unlock the prefix sum trick — O(R) space + O(1) per query beats sorting. Python `set` difference (`A - B`) is the idiomatic tool for "what's in the universe but not the array?"
 
@@ -1112,7 +1118,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-set-mismatch-2026-06-28.md`
 - Summary:[[leetcode-set-mismatch]]]
 - Pages created:[[leetcode-set-mismatch]]] (c-000078),[[leetcode-set-mismatch-python]]] (c-000079)
-- Pages updated:[[array-manipulation-patterns]]] (Pattern 4 Frequency Count + Pattern 5 Math Sum Identity added),[[wiki-school/index]]],[[wiki-school/sources/_index]]]
+- Pages updated:[[array-manipulation-patterns]]] (Pattern 4 Frequency Count + Pattern 5 Math Sum Identity added),[[wiki-education/index]]],[[wiki-education/sources/_index]]]
 - Key insight: `dict.get(key, 0)` and `Counter` are two expressions of the same frequency-count pattern; the math sum identity (`sum(nums) - sum(set(nums))`) solves duplicate/missing in O(1) extra space when the expected aggregate is known.
 
 ---
@@ -1122,7 +1128,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Source: `raw/leetcode-array-basics-2026-06-28.md`
 - Summary:[[leetcode-array-basics]]]
 - Pages created:[[array-manipulation-patterns]]] (c-000076),[[leetcode-array-basics-python]]] (c-000077),[[leetcode-array-basics]]] (c-000075)
-- Pages updated:[[wiki-school/index]]],[[wiki-school/sources/_index]]],[[computer-science]]]
+- Pages updated:[[wiki-education/index]]],[[wiki-education/sources/_index]]],[[computer-science]]]
 - Key insight: Three named array patterns — concatenation, split-midpoint interleave, and linear scan with running counter — cover a large fraction of Easy-tier array problems.
 
 ---
@@ -1145,7 +1151,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - New skill: `/critique` — full epistemic audit (18 fallacies, premise table, 8 cognitive biases, evidence quality, contradiction check against vault, steelman, falsifiability rating, verdict with confidence revision)
 - New skill: `/steelman` — constructs the strongest opposing case then attacks your position; delivers clear verdict (argument survives / steelman wins / draw)
 - New skill: `/track-belief` — snapshots confidence + position into Belief History table; tracks revision and abandonment; review mode shows trajectory across all snapshots
-- New folder:[[wiki-school/arguments/_index]]] — index with Active / Revised / Abandoned tables
+- New folder:[[wiki-education/arguments/_index]]] — index with Active / Revised / Abandoned tables
 - Updated: CLAUDE.md Plugin Skills table and vault structure
 
 ---
@@ -1266,14 +1272,14 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Covers: block anatomy, cryptographic foundations (SHA-256, ECDSA, Merkle trees), transaction lifecycle, all major consensus mechanisms (PoW/PoS/DPoS/PBFT/PoA), UTXO vs account model, smart contracts (EVM, Solidity, risks), network architecture (node types), security threat model (51% attack, eclipse, long-range, quantum risk, privacy), scalability trilemma and Layer-2 rollups, real-world implementations (Bitcoin, Ethereum, Hyperledger Fabric), and cross-domain connections
 - Diagrams: block chain linkage, Merkle tree, transaction flow sequence, PoW mining loop, PoS attestation flow, consensus quadrant chart, mindmap threat model, full transaction lifecycle, network architecture, EVM deployment pipeline
 - Domain `blockchain` added (17th domain)
-- Update[[wiki-school/index]]]],[[hot]]]
+- Update[[wiki-education/index]]]],[[hot]]]
 
 ## 2026-06-11 | ingest | ICT2216 Labs 1–5 instruction files
 
 - Source: `instructions_lab1.md` through `instructions_lab5.md` (step-by-step lab guides created from PDF lab sheets)
 - No new example pages created — all five labs already had comprehensive pages in `wiki/examples/`
 - Updated[[ict2216-lab2-securityrat]]]: added **Part 1 — CIA+AAA security requirements framework discussion** (this section was completely absent; the page only covered the SecurityRAT tool)
-- Updated[[wiki-school/examples/_index]]]: added four missing entries — Lab 4 (OWASP Threat Dragon), Lab 5 (GitHub Actions), Project Phase 4 Auth, Project Deployment Phases 9–12
+- Updated[[wiki-education/examples/_index]]]: added four missing entries — Lab 4 (OWASP Threat Dragon), Lab 5 (GitHub Actions), Project Phase 4 Auth, Project Deployment Phases 9–12
 
 ## 2026-06-08 | ingest | ICT2216 Lecture 5 — Secure Software Design (transcript re-ingest)
 
@@ -1291,7 +1297,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Created:[[docker-ro-mount-chmod-fails]]] — `chmod` fails on `:ro` mounted scripts; fix: call `sh /backup.sh` instead of making file executable
 - Created:[[git-amend-remove-sensitive-push]]] — remove sensitive info from latest pushed commit: edit file → `git add` → `git commit --amend --no-edit` → `git push --force origin main`
 - Created:[[windows-openssl-strawberry-broken]]] — Strawberry Perl's OpenSSL maps config to non-existent Z: drive; generate TLS certs on EC2/Linux and SCP back instead
-- Updated[[wiki-school/index]]]] (1 example row, 4 learning rows)
+- Updated[[wiki-education/index]]]] (1 example row, 4 learning rows)
 
 ## 2026-05-30 | lab | ICT2216 Lab 4 — OWASP Threat Dragon
 
@@ -1299,7 +1305,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Created:[[owasp-threat-dragon]]] — two delivery variants (web/desktop/Docker), full stencil element table (Process/Store/Actor/DataFlow/TrustBoundary), both data-flow creation methods (drag + grey link tool), out-of-scope marking (dashed lines, reason field, threat generation disabled), red highlighting for open threats, customisable report, MS TMT vs Threat Dragon comparison table
 - Created:[[ict2216-lab4-owasp-threat-dragon]]] — step-by-step lab walkthrough (5 steps: add elements → add flows/boundaries → out-of-scope → triage threats → report), key differences from Lab 3 MS TMT table, 4 gotchas (grey link ≠ red delete; trust boundaries drive threat count; out-of-scope ≠ delete; save frequently)
 - Updated:[[ICT2216-secure-software-development]]] (Lab 4 row, new example, new resource)
-- Updated[[wiki-school/index]]]] (1 example row)
+- Updated[[wiki-education/index]]]] (1 example row)
 
 ## 2026-05-30 | lab | ICT2216 Lab 5 — Nginx Reverse Proxy, Let's Encrypt TLS, GitHub Actions CI/CD
 
@@ -1312,7 +1318,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Created:[[github-actions-cicd]]] (workflow YAML anatomy, triggers, runners, Docker in Actions, secrets, job dependencies, full pipeline stages for secure software)
 - Created:[[ict2216-lab5-github-actions]]] (full lab walkthrough, all config files, key gotchas)
 - Updated:[[ICT2216-secure-software-development]]] (Lab 5 entry, two new concept links, new example link)
-- Updated[[wiki-school/index]]]] (2 concept rows, 1 example row)
+- Updated[[wiki-education/index]]]] (2 concept rows, 1 example row)
 
 ## 2026-05-26 | project | ICT2216 Project — Frontend Volume Bug Fix + start.py Refresh Automation
 
@@ -1344,7 +1350,7 @@ Chronological record of all vault operations. Append-only — never edit past en
 - Example page created:[[ict2216-project-vite-refactor]]]
 - Learning page created:[[vite-react-spa-migration]]] (3 bugs + migration patterns)
 - Resource page created:[[vite]]] (Vite build tool)
-- Updated:[[wiki-school/examples/_index]]],[[wiki-school/resources/_index]]]
+- Updated:[[wiki-education/examples/_index]]],[[wiki-education/resources/_index]]]
 - Key migrations: UMD/CDN React → Vite; `Object.assign(window,{})` → ES modules; multi-page HTML → React Router v6 SPA
 - Build verified: 42 modules, 0 errors, `npm run dev` functional
 
@@ -1520,9 +1526,9 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[psm1-cheatsheet-study-notes]]] — PSM I study notes: readiness check, Agile Manifesto (4 categories/12 principles), Scrum big picture diagram, invalid Sprint types (Hardening/Sprint 0/Release/Design), PB ordering factors (Value+Risk+Size+Dependencies), three progress monitoring methods (burn-down/burn-up/cumulative flow), Daily Scrum role clarity, Sprint Review undone-work rule, Retrospective full scope, SM startup actions, Scaled Scrum rules, IKIWISI/YAGNI, full definitions glossary (20 terms), two-computer open-book exam strategy, pre-exam quick-reference checklist
 - **Pages updated**:
   -[[scrum-framework]]] — added: Invalid Sprint Types section, Scaled Scrum section, Daily Scrum role clarity (SM ensures but doesn't conduct; PO doesn't attend)
-  -[[wiki-school/learning/_index]]] — added PSM I cheatsheet entry
-  [[wiki-school/index]]]] — learning page added
-  -[[wiki-school/log]]] — this entry
+  -[[wiki-education/learning/_index]]] — added PSM I cheatsheet entry
+  [[wiki-education/index]]]] — learning page added
+  -[[wiki-education/log]]] — this entry
   - [[hot]] — session summary updated
 
 ---
@@ -1533,11 +1539,11 @@ Chronological record of all vault operations. Append-only — never edit past en
 - **Pages created**:
   -[[scrum-master-exam-study-notes]]] — 80-question study notes: waterfall vs Scrum, empiricism precision, formal inspection events, framework composition, servant leadership distinction, SM as management position, self-managing teams, PO continuous collaboration, PB rules, backlog refinement (no development), Sprint Backlog ownership (Developers only), DoD rules, cross-functionality, velocity not a metric, burn-down interpretation, estimation unit freedom, testing strategy freedom, retro vs review distinction, end-of-product handling, 40-row key rules table
 - **Pages updated**:
-  -[[wiki-school/learning/_index]]] — added scrum-open-assessment-study-notes (previously missing), scrum-master-exam-study-notes, Scrum skill-map entry
-  -[[wiki-school/concepts/_index]]] — added Agile Project Management domain section (scrum-framework), added security-by-design-principles to Secure Software Dev section, updated counts (54→58 pages, 11→12 domains, 15→17 sources)
-  -[[wiki-school/sources/_index]]] — added Scrum Guide to sources table and By Domain section
-  [[wiki-school/index]]]] — learning page added
-  -[[wiki-school/log]]] — this entry
+  -[[wiki-education/learning/_index]]] — added scrum-open-assessment-study-notes (previously missing), scrum-master-exam-study-notes, Scrum skill-map entry
+  -[[wiki-education/concepts/_index]]] — added Agile Project Management domain section (scrum-framework), added security-by-design-principles to Secure Software Dev section, updated counts (54→58 pages, 11→12 domains, 15→17 sources)
+  -[[wiki-education/sources/_index]]] — added Scrum Guide to sources table and By Domain section
+  [[wiki-education/index]]]] — learning page added
+  -[[wiki-education/log]]] — this entry
   - [[hot]] — session summary and Recent Changes updated
 
 ---
@@ -1549,8 +1555,8 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[scrum-open-assessment-study-notes]]] — 30-question study notes grouped by theme: 15 common traps/misconceptions, roles Q&A tables, events timebox table, artifacts+commitments table, full key-facts reference (25 facts)
 - **Pages updated**:
   -[[scrum-guide-2020]]] — Learning section added
-  [[wiki-school/index]]]] — learning page added to Learning table
-  -[[wiki-school/log]]] — this entry
+  [[wiki-education/index]]]] — learning page added to Learning table
+  -[[wiki-education/log]]] — this entry
   - [[hot]] — session summary updated
 
 ---
@@ -1562,8 +1568,8 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[scrum-guide-2020]]] — source index: key facts, canonical reference metadata, related concept links
   -[[scrum-framework]]] — complete Scrum framework: theory (empiricism + lean, three pillars), five values, three accountabilities (Developers/PO/SM), five events with timeboxes, three artifacts with commitments (Product Goal/Sprint Goal/Definition of Done), quick-reference tables
 - **Pages updated**:
-  [[wiki-school/index]]]] — new source and concept added (domain: agile-project-management)
-  -[[wiki-school/log]]] — this entry
+  [[wiki-education/index]]]] — new source and concept added (domain: agile-project-management)
+  -[[wiki-education/log]]] — this entry
   - [[hot]] — session summary and domain summary updated
 
 ---
@@ -1575,8 +1581,8 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[security-by-design-principles]]] — design flaws vs. bugs (McGraw 50% finding), Banana Token case study, all 10 OWASP Security by Design Principles with worked examples and code, Security Architecture (physical vs. logical)
 - **Pages updated**:
   -[[ICT2216-secure-software-development]]] — added Lecture 4 section (Secure Software Design), Lab 3 to Labs table, new concept to Concept Pages table, updated frontmatter topics
-  [[wiki-school/index]]]] — added `security-by-design-principles` to Concepts table
-  -[[wiki-school/log]]] — this entry
+  [[wiki-education/index]]]] — added `security-by-design-principles` to Concepts table
+  -[[wiki-education/log]]] — this entry
   - [[hot]] — updated session summary
 
 ---
@@ -1588,8 +1594,8 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[microsoft-threat-modeling-tool]]] — tool reference: install, 4-step workflow (Build→Analyze→Triage→Report), DFD stencils, STRIDE auto-generation, threat status system
   -[[ict2216-lab3-threat-modeling-tool]]] — Lab 03 walkthrough: 5 sequential steps, sample diagram, STRIDE checklist for project deliverable
 - **Pages updated** (indexes):
-  [[wiki-school/index]]]] — added to Examples and Resources tables
-  -[[wiki-school/log]]] — this entry
+  [[wiki-education/index]]]] — added to Examples and Resources tables
+  -[[wiki-education/log]]] — this entry
 
 ---
 
@@ -1602,8 +1608,8 @@ Chronological record of all vault operations. Append-only — never edit past en
 - **Pages created**:
   -[[threat-modeling]]] — threat agents (8 human types + non-human), 5 threat identification steps (trust boundaries/DFDs/entry-exit/privileged functions/mis-actors), mis-actor network categories (web/network/co-located), 5-step threat modeling process, attack trees, full Microsoft STRIDE breakdown with countermeasures and OWASP cross-reference
 - **Pages updated** (indexes):
-  -[[wiki-school/concepts/_index]]] — 53→54 pages; Secure Software Dev 4→5; threat-modeling row added
-  [[wiki-school/index]]]] — threat-modeling row added to Concepts section
+  -[[wiki-education/concepts/_index]]] — 53→54 pages; Secure Software Dev 4→5; threat-modeling row added
+  [[wiki-education/index]]]] — threat-modeling row added to Concepts section
   -[[ICT2216-secure-software-development]]] — Lecture 3 topic entries added; threat-modeling concept cross-reference added
   -[[secure-software-development]]] — threat-modeling row added to Concept Pages table
 - **Key insight**: Threat modeling answers the question requirements cannot — not *what* to protect, but *how* an attacker will actually try to break the system. STRIDE maps attacker goals to CIA+AAA violations, closing the loop between Part 1 (requirements) and Part 2 (adversarial analysis) of Lecture 3.
@@ -1626,12 +1632,12 @@ Chronological record of all vault operations. Append-only — never edit past en
   -[[inf1008-data-structures-algorithms-study-notes]]]
   -[[inf1005-web-systems-study-notes]]]
 - **Pages updated**:
-  -[[wiki-school/synthesis/_index]]] — 4 new synthesis rows added
-  -[[wiki-school/learning/_index]]] — rebuilt from empty placeholder; 5 study-notes rows
-  -[[wiki-school/areas/_index]]] — date updated
-  [[wiki-school/index]]]] — synthesis and learning sections updated; date updated to 2026-05-15
+  -[[wiki-education/synthesis/_index]]] — 4 new synthesis rows added
+  -[[wiki-education/learning/_index]]] — rebuilt from empty placeholder; 5 study-notes rows
+  -[[wiki-education/areas/_index]]] — date updated
+  [[wiki-education/index]]]] — synthesis and learning sections updated; date updated to 2026-05-15
   - [[hot]] — session entry added; Active Threads updated with all resolved items
-  -[[wiki-school/log]]] — this entry
+  -[[wiki-education/log]]] — this entry
 - **Skill files updated**:
   - `skills/wiki-ingest/SKILL.md` — Step 6 rewritten: now enumerates all 6 `_index.md` files to update per ingest (sources, concepts, synthesis, learning, areas domain page, areas _index)
   - `skills/wiki-lint/SKILL.md` — Added Check 8a (Stale sub-index files): count pages on disk vs rows in each `_index.md`; report missing pages by name

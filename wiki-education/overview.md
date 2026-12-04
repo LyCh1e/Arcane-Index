@@ -29,15 +29,15 @@ A persistent, compounding knowledge base. Every source ingested, every question 
 
 | Folder | Purpose |
 |--------|---------|
-|[[wiki-school/sources/_index\|sources/]]] | Summaries of everything ingested — course notes, papers, articles |
-|[[wiki-school/concepts/_index\|concepts/]]] | Ideas, frameworks, models, and theories extracted from sources |
-|[[wiki-school/entities/_index\|entities/]]] | People, tools, technologies, organisations, methods |
-|[[wiki-school/learning/_index\|learning/]]] | Skills being developed and structured knowledge pathways |
+|[[wiki-education/sources/_index\|sources/]]] | Summaries of everything ingested — course notes, papers, articles |
+|[[wiki-education/concepts/_index\|concepts/]]] | Ideas, frameworks, models, and theories extracted from sources |
+|[[wiki-education/entities/_index\|entities/]]] | People, tools, technologies, organisations, methods |
+|[[wiki-education/learning/_index\|learning/]]] | Skills being developed and structured knowledge pathways |
 | [[wiki/goals/_index\|goals/]] | Personal and professional goals with progress tracking |
-|[[wiki-school/areas/_index\|areas/]]] | Knowledge domain overview pages — one per academic discipline |
-|[[wiki-school/synthesis/_index\|synthesis/]]] | Evolving "state of my understanding" pages across domains |
-|[[wiki-school/gaps/_index\|gaps/]]] | Open questions, contradictions, and missing knowledge |
-|[[wiki-school/resources/_index\|resources/]]] | Books, courses, tools worth returning to |
+|[[wiki-education/areas/_index\|areas/]]] | Knowledge domain overview pages — one per academic discipline |
+|[[wiki-education/synthesis/_index\|synthesis/]]] | Evolving "state of my understanding" pages across domains |
+|[[wiki-education/gaps/_index\|gaps/]]] | Open questions, contradictions, and missing knowledge |
+|[[wiki-education/resources/_index\|resources/]]] | Books, courses, tools worth returning to |
 
 ---
 
@@ -56,7 +56,7 @@ Academic knowledge base for SIT modules — 14 courses ingested across 11 domain
 - Areas pages: 11
 - Synthesis pages: 8
 - Study-notes pages: 5
-- Open gaps: resolved (see[[wiki-school/gaps/_index]]])
+- Open gaps: resolved (see[[wiki-education/gaps/_index]]])
 
 ---
 

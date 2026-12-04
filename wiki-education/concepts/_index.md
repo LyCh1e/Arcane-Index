@@ -377,4 +377,4 @@ IT Ethics ───────────────────────�
 |[[query-plans-and-slow-queries\|Query Plans and Slow Queries]]] | ict3113-pod-l9-database-request-time | high |
 |[[saga-pattern\|Saga Pattern]]] | ict3113-pod-l9-database-request-time | medium |
 
-> Other ICT3113 concept pages (performance-engineering, performance-metrics, queueing-theory, connection-pool-diagnosis and others) are listed in[[wiki-school/index]]].
+> Other ICT3113 concept pages (performance-engineering, performance-metrics, queueing-theory, connection-pool-diagnosis and others) are listed in[[wiki-education/index]]].

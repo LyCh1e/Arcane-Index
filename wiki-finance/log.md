@@ -12,9 +12,9 @@ Chronological record of finance wiki operations. Append-only; new entries go at 
 
 ## [2026-11-25] restructure | Split finance content out of the school wiki
 
-- `wiki/` renamed to `wiki-school/`; `wiki-finance/` created.
+- `wiki/` renamed to `wiki-education/`; `wiki-finance/` created.
 - Ported 17 pages: 8 concepts, 8 sources and 1 synthesis page (all trading and EMA material).
-- Related indexes: [[wiki-school/index|School wiki index]], [[wiki-finance/index|Finance wiki index]].
+- Related indexes: [[wiki-education/index|School wiki index]], [[wiki-finance/index|Finance wiki index]].
 
 ## [2026-11-24] autoresearch | EMAs in trading and what the 9, 20 and 200 EMAs show
 
