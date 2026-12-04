@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -267,8 +267,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "477d24468535af82",
+  "active": "aa21592bb12da3f9",
   "lastOpenFiles": [
+    "mods/README.md",
     "wiki-claude/examples/_index.md",
     "wiki-claude/synthesis/_index.md",
     "wiki-claude/entities/_index.md",
@@ -304,7 +305,6 @@
     "wiki-claude/arguments",
     "mods/savvy-progress/README.md",
     "mods/filetree/AGENTS.md",
-    "mods/blast-radius/README.md",
     "mods/blast-radius/screenshots/blast-radius-proceeded.png",
     "mods/blast-radius/screenshots/blast-radius-band.png",
     "mods/blast-radius/screenshots/blast-radius-cancelled.png",

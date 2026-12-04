@@ -22,32 +22,44 @@
 /* ── Wiki root & meta (steel blue) ── */
 .nav-folder-title[data-path="wiki-school"]  { color: #ffffff; }
 .nav-folder-title[data-path="wiki-finance"] { color: #ffffff; }
+.nav-folder-title[data-path="wiki-claude"] { color: #ffffff; }
 
 /* ── Mode E: Research ── */
 .nav-folder-title[data-path^="wiki-school/concepts"]     { color: var(--cb-blue); }
 .nav-folder-title[data-path^="wiki-finance/concepts"]     { color: var(--cb-blue); }
+.nav-folder-title[data-path^="wiki-claude/concepts"]     { color: var(--cb-blue); }
 .nav-folder-title[data-path^="wiki-school/synthesis"]    { color: var(--cb-yellow); }
 .nav-folder-title[data-path^="wiki-finance/synthesis"]    { color: var(--cb-yellow); }
+.nav-folder-title[data-path^="wiki-claude/synthesis"]    { color: var(--cb-yellow); }
 .nav-folder-title[data-path^="wiki-school/sources"]      { color: var(--cb-green); }
 .nav-folder-title[data-path^="wiki-finance/sources"]      { color: var(--cb-green); }
+.nav-folder-title[data-path^="wiki-claude/sources"]      { color: var(--cb-green); }
 .nav-folder-title[data-path^="wiki-school/examples"]     { color: var(--cb-purple); }
 .nav-folder-title[data-path^="wiki-finance/examples"]     { color: var(--cb-purple); }
+.nav-folder-title[data-path^="wiki-claude/examples"]     { color: var(--cb-purple); }
 .nav-folder-title[data-path^="wiki-school/entities"]     { color: var(--cb-pink); }
 .nav-folder-title[data-path^="wiki-finance/entities"]     { color: var(--cb-pink); }
+.nav-folder-title[data-path^="wiki-claude/entities"]     { color: var(--cb-pink); }
 .nav-folder-title[data-path^="wiki-school/cases"]        { color: var(--cb-purple); }
 .nav-folder-title[data-path^="wiki-finance/cases"]        { color: var(--cb-purple); }
+.nav-folder-title[data-path^="wiki-claude/cases"]        { color: var(--cb-purple); }
 .nav-folder-title[data-path^="wiki-school/gaps"]         { color: var(--cb-red); }
 .nav-folder-title[data-path^="wiki-finance/gaps"]         { color: var(--cb-red); }
+.nav-folder-title[data-path^="wiki-claude/gaps"]         { color: var(--cb-red); }
 .nav-folder-title[data-path^="wiki-school/arguments"]    { color: var(--cb-violet); }
 .nav-folder-title[data-path^="wiki-finance/arguments"]    { color: var(--cb-violet); }
+.nav-folder-title[data-path^="wiki-claude/arguments"]    { color: var(--cb-violet); }
 
 /* ── Mode D: Personal / Second Brain ── */
 .nav-folder-title[data-path^="wiki-school/areas"]        { color: var(--cb-gold); }
 .nav-folder-title[data-path^="wiki-finance/areas"]        { color: var(--cb-gold); }
+.nav-folder-title[data-path^="wiki-claude/areas"]        { color: var(--cb-gold); }
 .nav-folder-title[data-path^="wiki-school/learning"]     { color: var(--cb-teal); }
 .nav-folder-title[data-path^="wiki-finance/learning"]     { color: var(--cb-teal); }
+.nav-folder-title[data-path^="wiki-claude/learning"]     { color: var(--cb-teal); }
 .nav-folder-title[data-path^="wiki-school/resources"]    { color: var(--cb-orange); }
 .nav-folder-title[data-path^="wiki-finance/resources"]    { color: var(--cb-orange); }
+.nav-folder-title[data-path^="wiki-claude/resources"]    { color: var(--cb-orange); }
 
 /* ── De-emphasized ── */
 .nav-folder-title[data-path="_templates"]        { color: var(--cb-dim); opacity: 0.55; }
