@@ -77,7 +77,8 @@
               "title": "README"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -266,7 +267,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "3f41e16c8ccd1064",
+  "active": "aa21592bb12da3f9",
   "lastOpenFiles": [
     "wiki-education/sources/_index.md",
     "wiki-education/sources/vqsort-vectorized-quicksort-2022.md",
