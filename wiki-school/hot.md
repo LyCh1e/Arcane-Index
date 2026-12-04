@@ -10,6 +10,10 @@ tags: [meta, hot-cache]
 
 ## Last Updated
 
+2026-11-27 (check). **ICT3112 A2 weakened contracts:** comparing before and after each accepted repair, no existing `requires` changed; `gb_above_average_count` (L2), `count_char` and `replace_char` (m4) had postconditions weakened under `fix_contract`. m1 and m5 gained unreviewed contracts through repairs. Details in [[agent-verification-loop-unguarded-paths]].
+
+## Previous Session
+
 2026-11-27 (ingest). **Session: five ICT3112 loop-invariant slides ingested.** New: [[ict3112-loop-invariant-slides-finding-fixing]]. Updated: [[loop-invariants]] (new "Drawing the Data and the Four-Slot Template" section and a refined repair method), [[software-verification-validation]], ICT3112 study notes. Two plain-language guides were added: `study-notes/ICT3112 - Loop Invariants Simple Guide.md` and `study-notes/ICT3112 - Array Exercises Simple Guide.md`.
 
 **Key points:** draw the array, mark `i`, and write what holds in the visited and not-visited regions; the four slots are visited, not visited, other relations and bounds (always filled). A failing check gives a concrete state: a rejected real state means the candidate is too strong, and an accepted wrong state means it is too weak. Exit failures are either missing bounds or a missing partial result or witness. Re-check all three conditions after each repair.

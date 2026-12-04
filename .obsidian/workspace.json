@@ -63,8 +63,7 @@
               "title": "index"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -253,7 +252,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "aa21592bb12da3f9",
+  "active": "3f41e16c8ccd1064",
   "lastOpenFiles": [
     "wiki-finance/index.md",
     "wiki-school/index.md",

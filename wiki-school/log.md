@@ -10,6 +10,11 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2026-11-27] learning | ICT3112 A2: weakened-contract check
+
+- Pages updated: [[agent-verification-loop-unguarded-paths]], hot cache
+- Key insight: compare clauses per accepted repair; no existing `requires` changed, three postconditions weakened.
+
 ## [2026-11-27] ingest | ICT3112 Loop Invariant Slides: Drawing the Data and Repairing Candidates
 
 - Source: `raw/images/ict3112-loop-invariant-slides-2026-11-27.md` (five slide screenshots, images in `_attachments/images/`)

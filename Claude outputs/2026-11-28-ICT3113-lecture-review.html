@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICT3113 Performance Optimisation and Design: Lecture-by-Lecture Review</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-bg: #161826;
+  --color-surface: #232532;
+  --color-text: #e9e9ed;
+  --color-accent: #9184d9;
+  --color-accent-2: #a7a1db;
+  --color-divider: color-mix(in srgb, #e9e9ed 16%, transparent);
+
+  --color-neutral-100: #f3f5fe;
+  --color-neutral-200: #e4e7f5;
+  --color-neutral-300: #cfd3e5;
+  --color-neutral-400: #b2b6ca;
+  --color-neutral-500: #9397ab;
+  --color-neutral-600: #75798c;
+  --color-neutral-700: #595d6c;
+  --color-neutral-800: #3f424d;
+  --color-neutral-900: #292b31;
+
+  --color-accent-100: #f5f4ff;
+  --color-accent-200: #e7e5fe;
+  --color-accent-300: #d2cefd;
+  --color-accent-400: #b5abfc;
+  --color-accent-500: #968ae0;
+  --color-accent-600: #796cbf;
+  --color-accent-700: #5d5294;
+  --color-accent-800: #423a6a;
+  --color-accent-900: #2b2741;
+
+  --font-heading: "Inter", system-ui, sans-serif;
+  --font-heading-weight: 500;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --space-1: 2.8px; --space-2: 5.6px; --space-3: 8.4px; --space-4: 11.2px; --space-6: 16.8px; --space-8: 22.4px;
+  --radius-sm: 4px; --radius-md: 8px; --radius-lg: 14px;
+  --shadow-sm: 0 0 0 1px #3f424d;
+  --shadow-md: 0 0 0 1px #595d6c, 0 6px 18px rgba(0,0,0,0.55);
+  --shadow-lg: 0 0 0 1px #9397ab, 0 16px 40px rgba(0,0,0,0.65);
+}
+body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-size: 15px; line-height: 1.55; font-weight: 400; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 var(--space-2); }
+h1 { font-size: 42px; } h2 { font-size: 32px; } h3 { font-size: 25px; } h4 { font-size: 20px; } h5 { font-size: 16px; } h6 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+p { margin: 0 0 var(--space-3); }
+a { color: var(--color-accent); text-underline-offset: 3px; }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
+.hr { height: 1px; border: 0; margin: var(--space-4) 0; background: linear-gradient(to right, transparent, var(--color-divider) 48px, var(--color-divider) calc(100% - 48px), transparent); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; text-decoration: none; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 14px; line-height: 1.2; color: var(--color-text); background: transparent; border: 1px solid transparent; padding: var(--space-2) calc(var(--space-3) * 1.2); border-radius: var(--radius-md); font: inherit; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-primary { color: var(--color-accent); border-color: var(--color-accent); }
+.btn-primary:hover { background: color-mix(in srgb, var(--color-accent) 12%, transparent); }
+.btn-primary:active { background: color-mix(in srgb, var(--color-accent) 22%, transparent); }
+.btn-secondary { border-color: var(--color-divider); }
+.btn-secondary:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
+.btn-secondary:active { background: color-mix(in srgb, var(--color-text) 14%, transparent); }
+.btn-ghost { color: var(--color-accent); padding-inline: var(--space-1); }
+.btn-ghost:hover { background: color-mix(in srgb, var(--color-accent) 10%, transparent); }
+.btn-ghost:active { background: color-mix(in srgb, var(--color-accent) 18%, transparent); }
+.card { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-surface); }
+.card-kicker { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent); }
+
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+a { color: var(--color-accent-300); }
+a:hover { color: var(--color-accent-200); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.page { min-height: 100vh; background: radial-gradient(120% 40% at 0% 0%, var(--color-neutral-900), transparent 70%); }
+.wrap { max-width: 720px; margin: 0 auto; }
+
+.topnav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.topnav-inner { display: flex; align-items: center; gap: 4px; padding: 6px 12px 6px 20px; }
+.brand { font-family: var(--font-heading); font-weight: 500; font-size: 15px; margin-right: auto; min-width: 0; line-height: 1.25; display: flex; flex-direction: column; }
+.brand small { font-size: 12px; font-weight: 400; color: var(--color-neutral-300); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.navlink { min-height: 40px; font-size: 14px; padding: 0 10px; gap: 6px; color: var(--color-text); }
+.navlink.is-active { color: var(--color-accent); }
+.navlink .count { font-variant-numeric: tabular-nums; color: var(--color-neutral-300); font-size: 12px; }
+.readbar { height: 2px; background: var(--color-neutral-800); }
+.readbar > div { height: 100%; width: 0; background: var(--color-accent); box-shadow: 0 0 8px var(--color-accent); transition: width .1s linear; }
+
+.intro { padding: 36px 20px 12px; display: flex; flex-direction: column; gap: 12px; }
+.kicker { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent); }
+h1 { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: 32px; line-height: 1.12; letter-spacing: -.02em; text-wrap: pretty; }
+.lede { margin: 0; font-size: 16px; line-height: 1.55; color: var(--color-neutral-200); max-width: 56ch; text-wrap: pretty; }
+.meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--color-neutral-300); padding-top: 4px; }
+.meta span { display: flex; align-items: center; gap: 6px; }
+.toc { display: flex; flex-direction: column; gap: 2px; padding-top: 12px; }
+.toc .btn { justify-content: flex-start; min-height: 40px; font-size: 14px; color: var(--color-text); text-align: left; }
+.toc .btn.skip { color: var(--color-accent); }
+.toc .num { color: var(--color-accent); font-size: 12px; width: 20px; flex: none; text-align: left; }
+
+.rule { height: 1px; margin: 0 20px; background: linear-gradient(90deg, transparent, var(--color-neutral-700) 48px, var(--color-neutral-700) calc(100% - 48px), transparent); }
+
+.topic { padding: 28px 20px; display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 56px; }
+.topic-head { display: flex; align-items: baseline; gap: 12px; }
+.topic-head .num { font-size: 12px; color: var(--color-accent); font-variant-numeric: tabular-nums; }
+.topic h2 { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: 22px; line-height: 1.25; text-wrap: pretty; }
+.topic p { margin: 0; font-size: 16px; line-height: 1.65; text-wrap: pretty; }
+.topic ul, .topic ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 16px; line-height: 1.55; }
+.topic li::marker { color: var(--color-accent); font-weight: 600; }
+.topic strong { font-weight: 600; }
+.term { color: var(--color-accent-200); background: var(--color-accent-900); padding: 1px 4px; border-radius: 3px; }
+.block { padding: 16px; gap: 10px; box-shadow: var(--shadow-sm); }
+.block p { font-size: 14px; line-height: 1.55; color: var(--color-neutral-200); }
+
+.quiz { padding: 40px 20px 28px; display: flex; flex-direction: column; gap: 18px; scroll-margin-top: 52px; }
+.quiz-head { display: flex; flex-direction: column; gap: 10px; }
+.quiz h2 { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: 28px; line-height: 1.15; letter-spacing: -.01em; }
+.quiz-intro { margin: 0; font-size: 15px; line-height: 1.55; color: var(--color-neutral-200); text-wrap: pretty; }
+.segments { display: grid; gap: 3px; padding-top: 6px; max-width: 420px; }
+.seg-btn { height: 6px; border: none; padding: 0; border-radius: 2px; background: var(--color-neutral-700); cursor: pointer; }
+.seg-btn.is-picked { background: var(--color-accent); }
+.seg-btn.is-right { background: var(--good); }
+.seg-btn.is-wrong { background: var(--bad); }
+.progress { font-size: 12px; color: var(--color-neutral-300); font-variant-numeric: tabular-nums; }
+.lock { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--color-neutral-200); }
+.lock i { color: var(--color-accent); font-size: 18px; }
+.qlist { display: flex; flex-direction: column; gap: 14px; transition: opacity .3s; }
+.qlist.is-locked { opacity: .4; pointer-events: none; }
+.qcard { padding: 18px 16px 14px; gap: 14px; box-shadow: var(--shadow-sm); scroll-margin-top: 64px; }
+.qmeta { display: flex; align-items: baseline; gap: 10px; font-size: 12px; }
+.qmeta .qn { color: var(--color-accent); font-variant-numeric: tabular-nums; }
+.qmeta .qs { color: var(--color-neutral-300); }
+.qtext { margin: 0; font-size: 17px; line-height: 1.4; font-weight: 500; text-wrap: pretty; }
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opt { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 10px 12px; min-height: 52px; border-radius: var(--radius-md); border: none; background: transparent; color: var(--color-text); font: inherit; font-size: 15px; line-height: 1.4; cursor: pointer; box-shadow: inset 0 0 0 1px var(--color-neutral-700); transition: box-shadow .15s, background .15s, opacity .2s; }
+.opt:hover:not(:disabled) { box-shadow: inset 0 0 0 1px var(--color-accent); background: color-mix(in srgb, var(--color-accent) 7%, transparent); }
+.opt:active:not(:disabled) { background: color-mix(in srgb, var(--color-accent) 16%, transparent); }
+.opt:disabled { cursor: default; }
+.opt .badge { width: 28px; height: 28px; flex: none; border-radius: 6px; display: grid; place-items: center; font-size: 12px; font-weight: 500; background: var(--color-neutral-800); color: var(--color-neutral-200); transition: background .15s; }
+.opt .label { flex: 1; text-wrap: pretty; }
+.opt i { font-size: 18px; font-style: normal; }
+.opt.is-selected { box-shadow: inset 0 0 0 1px var(--color-accent); background: color-mix(in srgb, var(--color-accent) 12%, transparent); }
+.opt.is-selected .badge { background: var(--color-accent-800); color: var(--color-accent-100); }
+.opt.is-correct { box-shadow: inset 0 0 0 1px var(--good); background: color-mix(in oklch, var(--good) 12%, transparent); color: var(--good); }
+.opt.is-correct .badge { background: var(--good); color: var(--color-bg); }
+.opt.is-wrong { box-shadow: inset 0 0 0 1px var(--bad); background: color-mix(in oklch, var(--bad) 12%, transparent); color: var(--bad); }
+.opt.is-wrong .badge { background: var(--bad); color: var(--color-bg); }
+.opt.is-dim { opacity: .5; }
+.feedback { display: flex; flex-direction: column; gap: 6px; padding-top: 4px; }
+.feedback-title { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; }
+.feedback-title.good { color: var(--good); }
+.feedback-title.bad { color: var(--bad); }
+.feedback-title i { font-style: normal; }
+.feedback p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--color-neutral-200); text-wrap: pretty; }
+.feedback .btn { align-self: flex-start; font-size: 13px; margin-left: -4px; min-height: 36px; }
+.pending { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--color-neutral-300); padding: 4px 0; }
+.wide-btn { width: 100%; min-height: 48px; font-size: 15px; }
+
+.results { padding: 12px 20px 40px; display: flex; flex-direction: column; gap: 24px; scroll-margin-top: 52px; }
+.results .rule { margin: 0; }
+.score-line { display: flex; align-items: baseline; gap: 8px; }
+.score { font-family: var(--font-heading); font-weight: 500; font-size: 64px; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.score-of { font-size: 22px; color: var(--color-neutral-400); }
+.results h3 { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: 15px; color: var(--color-neutral-200); }
+.byrow { display: grid; grid-template-columns: 150px minmax(0,1fr) 32px; align-items: center; gap: 12px; background: none; border: none; padding: 6px 0; color: var(--color-text); font: inherit; font-size: 14px; text-align: left; cursor: pointer; min-height: 36px; width: 100%; }
+.byrow:hover span:first-child { color: var(--color-accent); }
+.byrow .track { height: 4px; border-radius: 2px; background: var(--color-neutral-800); overflow: hidden; display: block; }
+.byrow .fill { display: block; height: 100%; border-radius: 2px; background: var(--color-accent); }
+.byrow .fill.full { background: var(--good); }
+.byrow .sc { text-align: right; font-variant-numeric: tabular-nums; color: var(--color-neutral-300); font-size: 13px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips .btn { min-height: 40px; font-size: 13px; font-variant-numeric: tabular-nums; }
+
+footer { padding: 24px 20px 40px; display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--color-neutral-400); }
+footer span { margin-right: auto; }
+footer .btn { font-size: 12px; min-height: 36px; }
+
+[hidden] { display: none !important; }
+
+:root { --good: oklch(0.8 0.12 160); --bad: oklch(0.74 0.14 22); }
+
+
+:root {
+  --color-accent: #f3a44f;
+  --color-accent-100: color-mix(in srgb, #f3a44f 12%, white);
+  --color-accent-200: color-mix(in srgb, #f3a44f 28%, white);
+  --color-accent-300: color-mix(in srgb, #f3a44f 45%, white);
+  --color-accent-400: color-mix(in srgb, #f3a44f 65%, white);
+  --color-accent-500: #f3a44f;
+  --color-accent-600: color-mix(in srgb, #f3a44f 82%, black);
+  --color-accent-700: color-mix(in srgb, #f3a44f 65%, black);
+  --color-accent-800: color-mix(in srgb, #f3a44f 50%, black);
+  --color-accent-900: color-mix(in srgb, #f3a44f 28%, black);
+}
+
+
+.key {
+  color: color-mix(in srgb, var(--color-accent) 70%, white); background: color-mix(in srgb, var(--color-accent) 16%, transparent);
+  font-family: ui-monospace, Menlo, monospace; font-weight: 600; font-size: 0.9em;
+  padding: 1px 7px; border-radius: 5px; white-space: nowrap;
+}
+.topic sub, .topic sup { font-size: 0.68em; }
+.key sub, .key sup { font-size: 0.74em; }
+
+.formula-block {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px;
+  background: color-mix(in srgb, var(--color-accent) 10%, var(--color-surface)); border: 1px solid color-mix(in srgb, var(--color-accent) 35%, transparent);
+  border-radius: var(--radius-md); padding: 12px 16px;
+  font-family: ui-monospace, Menlo, monospace; font-size: 1.05rem; font-weight: 600;
+  color: color-mix(in srgb, var(--color-accent) 75%, white); text-align: center; line-height: 1.35;
+}
+.formula-block .flabel {
+  width: 100%; font-family: var(--font-heading); font-weight: 600; font-size: 0.72rem;
+  text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-neutral-300);
+}
+.formula-block sub, .formula-block sup { font-size: 0.62em; }
+.frac { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; vertical-align: middle; margin: 0 3px; line-height: 1.15; font-size: 0.92em; }
+.frac .num { padding: 0 4px 2px; border-bottom: 1.6px solid currentColor; }
+.frac .den { padding: 2px 4px 0; }
+
+.topic table { width: 100%; border-collapse: collapse; margin: 2px 0; font-size: 0.9rem; }
+.topic th, .topic td { border-bottom: 1px solid var(--color-divider); padding: 7px 8px; text-align: left; }
+.topic th { color: var(--color-accent); font-weight: 600; }
+
+.callout-warn, .callout-tip, .callout-example {
+  display: flex; flex-direction: column; gap: 6px; padding: 11px 14px; border-left: 3px solid;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--color-surface);
+  font-size: 0.9rem; line-height: 1.55;
+}
+.callout-warn .label, .callout-tip .label, .callout-example .label { font-weight: 700; display: block; }
+.callout-warn { border-color: var(--warn); } .callout-warn .label, .callout-warn strong { color: var(--warn); }
+.callout-tip { border-color: var(--tip); } .callout-tip .label, .callout-tip strong { color: var(--tip); }
+.callout-example { border-color: var(--ex); } .callout-example .label, .callout-example strong { color: var(--ex); }
+:root { --warn: #f0b429; --tip: #7dd3fc; --ex: #34d399; }
+
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="topnav">
+    <div class="wrap topnav-inner">
+      <span class="brand"><span data-course="code"></span><small data-course="name"></small></span>
+      <button class="btn btn-ghost navlink" id="nav-notes">Notes</button>
+      <button class="btn btn-ghost navlink" id="nav-quiz">Quiz <span class="count" id="nav-count"></span></button>
+    </div>
+    <div class="readbar"><div id="readbar"></div></div>
+  </nav>
+
+  <main class="wrap">
+    <header class="intro">
+      <span class="kicker"><span data-course="name"></span> &middot; Study &amp; Quiz</span>
+      <h1>ICT3113 Performance Optimisation and Design: Lecture-by-Lecture Review</h1>
+      <p class="lede">Key points from every lecture, Lec 01 to Lec 10, with the worked examples your lecturer used. Then a 30-question quiz, three per lecture, written to test application rather than recall.</p>
+      <div class="meta">
+        <span><span aria-hidden="true">&#9201;</span><span id="meta-time"></span> min read</span>
+        <span><span aria-hidden="true">&#128209;</span><span id="meta-topics"></span> topics</span>
+        <span><span aria-hidden="true">&#10067;</span><span id="meta-qs"></span> questions</span>
+      </div>
+      <div class="toc" id="toc"></div>
+    </header>
+    <div class="rule" style="margin-top:12px"></div>
+
+<section class="topic" id="sec-1"><div class="topic-head"><span class="num">01</span><h2>Lec 01 · Performance engineering</h2></div>
+<p>Performance engineering is <strong>measuring, modelling and optimising</strong> how software behaves under load. The work runs as one loop:</p>
+<ul>
+<li><strong>Measure</strong>: latency, throughput, utilisation and the workload driving them.</li>
+<li><strong>Model</strong>: queueing and execution models that predict where the limit is.</li>
+<li><strong>Optimise</strong>: indexing, caching, concurrency and algorithmic change, each <em>verified by measurement</em>.</li>
+<li><strong>Deploy</strong>: container resource limits are capacity planning enforced in configuration.</li>
+</ul>
+<p>The same methods carry over to new workloads: an LLM inference server is modelled as a queue, an agent loop as an execution model, and container limits as capacity planning.</p>
+<div class="callout-example"><span class="label">&#9998; Demonstration &mdash; cache hit-rate arithmetic</span><span>Hit 2 ms, miss 50 ms. At 90% hits the mean is 0.9 &times; 2 + 0.1 &times; 50 = <span class="key">6.8 ms</span>; at 99% it is 0.99 &times; 2 + 0.01 &times; 50 = <span class="key">2.48 ms</span>. A nine-point change in hit rate cuts mean latency by about 2.7&times;, because the misses dominate.</span></div>
+<div class="callout-warn"><span class="label">&#9888; Golden rule</span><span>Optimise only when (1) a bottleneck has been identified <em>by measurement</em>, (2) the gain justifies the cost, and (3) the fix can be verified with numbers. Otherwise you may have moved the bottleneck, not removed it.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-2"><div class="topic-head"><span class="num">02</span><h2>Lec 02 · Metrics and modelling</h2></div>
+<p>Good metrics are <strong>L</strong>inear, <strong>R</strong>eliable, <strong>R</strong>epeatable, <strong>E</strong>asy to measure, <strong>C</strong>onsistent and <strong>I</strong>ndependent (Mars Climate Orbiter: a consistency failure in units). Metrics fall into three classes: outcome (<strong>R</strong>), demand (<strong>&lambda;</strong>, counted at the entrance) and supply (<strong>X</strong> at the exit, <strong>U</strong> at the device).</p>
+<div class="formula-block"><span class="flabel">Response time and the Utilisation Law</span>R = W + S &nbsp;&nbsp;&nbsp; U = X &times; S</div>
+<ul>
+<li><strong>Service time</strong> counts only the time the server is actively working on <em>your</em> request. Queueing, pauses and interruptions are all wait.</li>
+<li><strong>&lambda; versus X:</strong> U = &lambda;S holds only when the system is stable (X = &lambda;). When it is overloaded, X &lt; &lambda; and you must use U = XS.</li>
+<li><strong>Percentiles:</strong> the mean is pulled up by outliers (example: mean 298 ms, p50 111 ms, p90 120 ms). A p90 or p99 SLO commits to the tail.</li>
+<li><strong>SLI / SLO / SLA:</strong> the metric measured / the target / the contract with consequences.</li>
+</ul>
+<div class="formula-block"><span class="flabel">Fan-out: one request triggers N backend calls, each slow 1% of the time</span>P(at least one slow) = 1 &minus; 0.99<sup>N</sup></div>
+<p>At N = 100 that is about <span class="key">63%</span>: most page loads hit somebody's tail.</p>
+<div class="callout-warn"><span class="label">&#9888; Watch out</span><span>R grows non-linearly with U. At low U, R &asymp; S; as U approaches 1, R grows without bound. Interactive systems are planned to run below 70&ndash;80%.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-3"><div class="topic-head"><span class="num">03</span><h2>Lec 03 · Workload and queues</h2></div>
+<p>A workload has three parts: <strong>transaction types</strong>, the <strong>arrival rate</strong> of each and the <strong>service demand</strong> of each. Estimate it with a decomposition chain:</p>
+<div class="formula-block"><span class="flabel">Decomposition chain</span>population &rarr; &times; active fraction &rarr; &times; actions &rarr; &divide; window = &lambda; &rarr; &times; S = U &rarr; &divide; U<sub>target</sub> = servers</div>
+<div class="callout-example"><span class="label">&#9998; Worked example &mdash; flash sale</span><span>500,000 users, 4% in the first minute: 20,000 &divide; 60 s &asymp; 333 arrivals/s. Six requests each gives 2,000 req/s. Each server does 100 req/s, so at a 70% target each takes 70 req/s: &lceil;2,000 &divide; 70&rceil; = <span class="key">29 servers</span>. The daily average is only 40 req/s, a 50&times; peak ratio.</span></div>
+<ul>
+<li><strong>Design for the peak</strong>, read the business calendar, and watch for a peak inside the peak (Taylor Swift: the queue <em>is</em> the product).</li>
+<li><strong>Little's Law</strong> N = X &times; R holds for any stable system and for any subsystem (N<sub>queue</sub> = X &times; W).</li>
+<li><strong>M/M/1:</strong> R = S / (1 &minus; &rho;), W = &rho;/(1 &minus; &rho;) &times; S, stable only if &rho; &lt; 1.</li>
+</ul>
+<div class="callout-warn"><span class="label">&#9888; Observation-boundary trap</span><span>Compute &lambda; as arrivals &divide; the whole window. Arrivals at t = 0, 2, 9, 12 in a 20 s window give &lambda; = 4/20 = 0.2/s, so 1/&lambda; = 5 s, even though the mean observed gap is 4 s.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-4"><div class="topic-head"><span class="num">04</span><h2>Lec 04 · Modelling II</h2></div>
+<p>Lec 04 adds multi-server queues, the operational laws and variability.</p>
+<div class="formula-block"><span class="flabel">Operational laws</span>X<sub>k</sub> = V<sub>k</sub>X &nbsp;&nbsp; D<sub>k</sub> = V<sub>k</sub>S<sub>k</sub> &nbsp;&nbsp; U<sub>k</sub> = X D<sub>k</sub> &nbsp;&nbsp; X &le; c / D &nbsp;&nbsp; R &ge; &Sigma;D<sub>k</sub></div>
+<ul>
+<li><strong>Capacity bottleneck</strong> = the device with the <em>lowest ceiling c/D</em>, not the largest demand. Running case: API (c = 3, D = 148 ms) ceiling 20.3 tps; DB (c = 1, D = 78 ms) <span class="key">12.8 tps</span>; storage 125 tps. The DB is the bottleneck.</li>
+<li><strong>Congestion hotspot</strong> = where queueing actually builds. Variability can put it somewhere other than the bottleneck.</li>
+<li><strong>One fast server beats c slow ones</strong> on latency; many servers are chosen for fault tolerance and scaling, not for queueing.</li>
+<li><strong>Closed systems:</strong> N = X(R + Z), so R = N/X &minus; Z. Once X sits at the ceiling, extra users turn into extra R.</li>
+</ul>
+<div class="formula-block"><span class="flabel">Kingman (G/G/1)</span>W &asymp; <span class="frac"><span class="num">&rho;</span><span class="den">1 &minus; &rho;</span></span> &times; <span class="frac"><span class="num">C<sub>a</sub><sup>2</sup> + C<sub>s</sub><sup>2</sup></span><span class="den">2</span></span> &times; S</div>
+<p>At &rho; = 0.8 and S = 100 ms, the wait is 0 ms (regular), 400 ms (Markov) or 1,000 ms (C<sub>s</sub><sup>2</sup> = 4), with the same hardware and the same mean. The running case had C<sub>s</sub><sup>2</sup> &asymp; 34 at the DB. Moving report queries to a replica took p95 from 3.48 s to <span class="key">0.44 s</span>.</p>
+<div class="callout-tip"><span class="label">&#128161; Four Sources</span><span>Demand (D = VS), Capacity (X &le; c/D), Variability (Kingman), Population (R = N/X &minus; Z). Name the binding source before you fix anything.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-5"><div class="topic-head"><span class="num">05</span><h2>Lec 05 · Bounds and lost work</h2></div>
+<p>This lecture works from <em>estimates</em>, before the system exists.</p>
+<ul>
+<li><strong>Throughput upper bound:</strong> X<sub>0</sub> &lt; 1 / D<sub>b</sub>, where D<sub>b</sub> is the <em>largest demand</em>. Checkout example: product DB D = 3 &times; 12 = 36 ms (more than payment at 25 ms), so X<sub>0</sub> &lt; <span class="key">27.8 req/s</span>, about 19 req/s at the 70% rule. Lower bound on response time: R<sub>0</sub> &ge; &Sigma;D = <span class="key">80 ms</span>.</li>
+<li><strong>Background load:</strong> device k can take (Capacity &minus; b(k)) / D(k) new requests per second. Compare devices in their own units, then take the smallest.</li>
+</ul>
+<div class="callout-example"><span class="label">&#9998; Worked example &mdash; background load</span><span>CPU 100% / 0.5% = <span class="key">200/s</span>; memory (8 &minus; 2) GB / 10 KB = 600,000/s; Disk1 (500 &minus; 50) GB / 20 MB = 22,500/s; Disk2 (2,000 &minus; 500) GB / 100 KB = 15,000,000/s. The CPU binds at 200 req/s.</span></div>
+<div class="formula-block"><span class="flabel">Execution models (Smith &amp; Williams)</span>sequence: add &nbsp;&nbsp; parallel: max &nbsp;&nbsp; branch: &Sigma; p &times; t</div>
+<p>Example: 10 ms deciding, then a 30 ms async call in parallel with building a response (0.5 &times; 12 + 0.4 &times; 25 + 0.1 &times; 40 = 20 ms): 10 + max(30, 20) = <span class="key">40 ms</span>.</p>
+<div class="formula-block"><span class="flabel">Erlang B recursion (capacity m; arrivals that find all m busy are lost)</span>B(0) = 1 &nbsp;&nbsp; B(m) = <span class="frac"><span class="num">&rho; B(m&minus;1)</span><span class="den">m + &rho; B(m&minus;1)</span></span></div>
+<ul>
+<li><strong>Router:</strong> &rho; = 300/500 = 0.6, target &lt; 10<sup>&minus;6</sup>. B(7) &asymp; 3.0 &times; 10<sup>&minus;6</sup> fails and B(8) &asymp; 2.3 &times; 10<sup>&minus;7</sup> passes, so <span class="key">m = 8</span>.</li>
+<li><strong>Connection pool:</strong> &rho; = 7 &times; 0.1 = 0.7, need B &lt; 10<sup>&minus;3</sup>. B(5) &asymp; 7.0 &times; 10<sup>&minus;4</sup>, so <span class="key">m = 5</span>.</li>
+</ul>
+<div class="callout-warn"><span class="label">&#9888; Watch out</span><span>Erlang B assumes lost jobs go away. If they retry, the offered load rises. Do not confuse it with M/M/c, where jobs wait in an infinite queue instead of being lost.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-6"><div class="topic-head"><span class="num">06</span><h2>Lec 06 · JMeter recap</h2></div>
+<p>A JMeter Thread Group sets <strong>Number of Threads</strong>, <strong>Ramp-up Period</strong> and <strong>Loop Count</strong>. The HTTP Request sampler points at the endpoint. Real runs use non-GUI mode: <span class="key">jmeter -n -t plan.jmx -l results.csv -e -o report</span>.</p>
+<div class="formula-block"><span class="flabel">Little's Law for test plans</span>L = &lambda; &times; W = <span class="frac"><span class="num">N<sub>users</sub></span><span class="den">ramp-up</span></span> &times; session time &nbsp;&nbsp; (cap at N<sub>users</sub>)</div>
+<ul>
+<li><strong>Example 1:</strong> 100 users in 5 s, 10 s sessions: L = 20 &times; 10 = 200, <em>capped at 100</em>.</li>
+<li><strong>Example 3:</strong> 20 users/s, 500 s sessions, no total given: L = 10,000.</li>
+<li><strong>Inverse:</strong> ramp-up = N<sub>users</sub> &times; W / L when you need a target concurrency.</li>
+<li><strong>Timers:</strong> Constant Timer adds a fixed think time; Gaussian Random Timer varies it around an average to model real pacing.</li>
+</ul>
+<div class="formula-block"><span class="flabel">APDEX with threshold T</span>APDEX = <span class="frac"><span class="num">satisfied + 0.5 &times; tolerating</span><span class="den">total</span></span> &nbsp;&nbsp; satisfied &le; T &lt; tolerating &le; 4T</div>
+<div class="callout-warn"><span class="label">&#9888; Watch out</span><span>Verify the endpoint in a browser before loading it, and keep the load generator off the machine being measured.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-7"><div class="topic-head"><span class="num">07</span><h2>Lec 07 · Performance testing</h2></div>
+<p>A load test tells you whether you <em>meet</em> the requirement; a stress test tells you <em>what happens when you don't</em>. A requirement needs a workload and a measurement method (Bondi's fields), e.g. 95% of <span class="key">POST /orders</span> within 200 ms at 5 req/s.</p>
+<table>
+<tr><th>Test</th><th>Question it answers</th></tr>
+<tr><td>Load</td><td>Do we meet the SLO at the design load?</td></tr>
+<tr><td>Stress</td><td>Where is the knee and how does it fail?</td></tr>
+<tr><td>Soak</td><td>Do resources leak over hours? (report the <em>slope</em>)</td></tr>
+<tr><td>Regression</td><td>Did Build B get slower than Build A?</td></tr>
+<tr><td>Benchmark</td><td>Which option is better under the same load?</td></tr>
+<tr><td>Pipe-clean</td><td>Is the test measuring the right thing at all?</td></tr>
+</table>
+<ul>
+<li><strong>Closed loop</strong> (thread group) caps throughput by itself and hides overload; <strong>open loop</strong> keeps arriving, so the queue builds the way real traffic would.</li>
+<li><strong>Read a stress table by column:</strong> knee from p95, ceiling from thr, failure mode from err, and cpu_pct against 100/c %.</li>
+<li><strong>Serialisation signature:</strong> 8 cores, S = 64 ms. The ceiling should be c/S = 125 req/s, but it plateaus near 1/S &asymp; 15.6 req/s with CPU &asymp; 12.5%. Little's Law gives about one request in service: a lock or a single worker.</li>
+</ul>
+<div class="callout-warn"><span class="label">&#9888; Demo 6</span><span>100% "success" at 39 ms against an expected 360 ms, and zero orders created. The test was timing an error path. Always pipe-clean, and assert on the response body, not just the status code.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-8"><div class="topic-head"><span class="num">08</span><h2>Lec 08 · Docker and cloud native</h2></div>
+<p>Industry session (Dell). <strong>Cloud native</strong> answers <em>how</em> (architecture); <strong>cloud computing</strong> answers <em>where</em> (pooled, elastic, pay-as-you-go infrastructure). Cloud native development exploits the cloud delivery model.</p>
+<ul>
+<li><strong>Traits</strong> (the why): scalability, loose coupling, resilience, manageability, observability.</li>
+<li><strong>Elements</strong> (the how): containers, service meshes, microservices, immutable infrastructure, declarative APIs.</li>
+<li><strong>Monolith limits:</strong> one deployment unit, tight coupling, stack lock-in, low fault tolerance, scaling limits. Microservices split it, each with its own database, and create a <em>new</em> problem: a sprawl of services, each needing its own runtime and dependencies.</li>
+<li><strong>Container:</strong> a standard unit packing the app, language runtime, libraries and configuration. It abstracts the app from where it runs. Docker (2013) set the standard: <em>build once, run anywhere</em>.</li>
+</ul>
+<table>
+<tr><th>VM stack</th><th>Container stack</th></tr>
+<tr><td>Infrastructure &rarr; hypervisor &rarr; a guest OS per app</td><td>Infrastructure &rarr; one host OS &rarr; container runtime &rarr; apps</td></tr>
+<tr><td>Heavier; stronger isolation</td><td>Lightweight, shared kernel, higher density</td></tr>
+</table>
+<div class="callout-tip"><span class="label">&#128161; Complementary, not rivals</span><span>Containers commonly run inside a VM's guest OS, the usual production set-up. Benefits to remember: consistency, predictability, portability, isolation, resource efficiency, separation of responsibility ("it works on my machine" goes away).</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-9"><div class="topic-head"><span class="num">09</span><h2>Lec 09 · Database request time</h2></div>
+<p>At the database tier, response time = pool wait + <strong>hold time</strong>. A pool of c connections serves at most <span class="key">c / hold</span> requests per second.</p>
+<div class="formula-block"><span class="flabel">Hold time</span>hold &asymp; N<sub>queries</sub> &times; t&#772;<sub>query</sub> + other time while borrowed</div>
+<table>
+<tr><th>Cause</th><th>Instrument</th><th>Fix</th></tr>
+<tr><td>1. Too many queries (N+1)</td><td>Query log</td><td>One LEFT JOIN (eager load)</td></tr>
+<tr><td>2. Too slow per query</td><td>EXPLAIN ANALYZE</td><td>Index, histogram, rewrite (no DATE(col), match types, keyset paging)</td></tr>
+<tr><td>3. Other work while holding</td><td>Pool metrics</td><td>Short transactions around the slow call (saga)</td></tr>
+</table>
+<div class="callout-example"><span class="label">&#9998; Worked case &mdash; GET /customers/{id}/summary</span><span>c = 10, hold 480 ms, 4 queries totalling 10 ms, DB CPU 22%, pool full. Ceiling 10/0.48 = 20.8 req/s. 470 ms (98%) of the hold is other work: cause 3. Moving it out gives hold = 10 ms and a ceiling of 1,000 req/s, but each request still takes about 480 ms.</span></div>
+<ul>
+<li><strong>A bigger pool is the last knob:</strong> 30 connections clear 40 req/s but leave the cause and the latency untouched, and add load once the DB is the limit.</li>
+<li><strong>Which queries to tune:</strong> rank by runs/s &times; time per run. 500/s &times; 5 ms = 2.5 s/s beats 0.01/s &times; 3 s.</li>
+<li><strong>Saga:</strong> reserve (UNPAID &rarr; PROCESSING), call the provider with an <em>idempotency key</em>, finalise (PAID), with compensations on failure. Hold 305 ms &rarr; 8 ms.</li>
+</ul>
+<div class="callout-warn"><span class="label">&#9888; Watch out</span><span>Going straight to the query plan cannot reveal causes 1 or 3. After any fix, the knee moves to the next resource, so stress test again.</span></div>
+
+</section>
+<div class="rule"></div>
+<section class="topic" id="sec-10"><div class="topic-head"><span class="num">10</span><h2>Lec 10 · AI agents and the harness</h2></div>
+<p>A model alone takes text in and gives text out: one call, no memory, no actions, no feedback. <strong>Agent = model + harness.</strong> Only <em>think</em> calls the model; act, observe, check and stop are ordinary code.</p>
+<table>
+<tr><th></th><th>Chatbot</th><th>Workflow</th><th>Agent</th></tr>
+<tr><td>Chooses next step</td><td>User</td><td>Fixed program logic</td><td>The model</td></tr>
+<tr><td>Executes action</td><td>User</td><td>Software</td><td>Software</td></tr>
+</table>
+<ol>
+<li><strong>Agentic loop:</strong> calls the model repeatedly, stops on completion or a step limit.</li>
+<li><strong>Tools:</strong> a description plus code. An informative error (listing valid column names) steers the next step better than <span class="key">Error.</span></li>
+<li><strong>Instructions:</strong> the system prompt is resent at <em>every</em> call.</li>
+<li><strong>Context and memory:</strong> context is resent in full each call (demo: 188 + 248 + 274 + 340 + 404 = 1,454 tokens).</li>
+<li><strong>Environment:</strong> an <em>enforced</em> path check beats an instruction the model may ignore.</li>
+<li><strong>Verification:</strong> check against the harness's own record, not by asking the model if it is sure.</li>
+</ol>
+<div class="formula-block"><span class="flabel">Instruction cost</span>instruction tokens &times; steps &nbsp;&nbsp; (1,500 &times; 12 = 18,000; halving saves 9,000)</div>
+<div class="callout-tip"><span class="label">&#128161; Same model, different harness, different behaviour</span><span>Demo: llama3.2 alone guessed column names; inside a harness it listed files, read the file and returned the verified p95 of <span class="key">1,163.7 ms</span> in five steps.</span></div>
+</section>
+<div class="rule"></div>
+
+
+    <section class="quiz" id="quiz">
+      <div class="quiz-head">
+        <span class="kicker">Check your understanding</span>
+        <h2>Quiz &middot; <span id="quiz-count"></span> questions</h2>
+        <p class="quiz-intro" id="quiz-intro"></p>
+        <div class="segments" id="segments"></div>
+        <span class="progress" id="progress"></span>
+      </div>
+      <div class="lock" id="lock" hidden><span aria-hidden="true">&#128274;</span>Finish reading the notes above to unlock the quiz.</div>
+      <div class="qlist" id="qlist"></div>
+      <button class="btn btn-primary wide-btn" id="submit" hidden><span aria-hidden="true">&#10003;</span><span></span></button>
+      <div class="pending" id="pending" hidden><span aria-hidden="true" style="font-size:18px">&#8987;</span><span></span></div>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <div class="rule"></div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span class="kicker">Your result</span>
+        <div class="score-line"><span class="score" id="score"></span><span class="score-of">/ <span id="score-of"></span></span></div>
+        <p class="lede" id="verdict"></p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h3 style="margin-bottom:4px">By topic</h3>
+        <div id="bytopic"></div>
+      </div>
+      <div id="missed-wrap" style="display:flex;flex-direction:column;gap:10px">
+        <h3>Review missed &middot; <span id="missed-count"></span></h3>
+        <div class="chips" id="missed"></div>
+      </div>
+      <button class="btn btn-primary wide-btn" id="retake"><span aria-hidden="true">&#8635;</span>Retake quiz</button>
+    </section>
+
+    <footer>
+      <span><span data-course="code"></span> <span data-course="name"></span></span>
+      <button class="btn btn-ghost" id="to-top"><span aria-hidden="true">&#8593;</span>Top</button>
+    </footer>
+  </main>
+</div>
+
+<script>
+const CONFIG = {
+  "courseCode": "ICT3113",
+  "courseName": "ICT3113 Performance Optimisation and Design: Lecture-by-Lecture Review",
+  "readTime": 12,
+  "storageKey": "44000ea8",
+  "feedback": "each",
+  "gateQuiz": false
+};
+const SECTIONS = ["Lec 01 \u00b7 Performance engineering", "Lec 02 \u00b7 Metrics and modelling", "Lec 03 \u00b7 Workload and queues", "Lec 04 \u00b7 Modelling II", "Lec 05 \u00b7 Bounds and lost work", "Lec 06 \u00b7 JMeter recap", "Lec 07 \u00b7 Performance testing", "Lec 08 \u00b7 Docker and cloud native", "Lec 09 \u00b7 Database request time", "Lec 10 \u00b7 AI agents and the harness"];
+const QUESTIONS = [
+  {
+    "s": 0,
+    "q": "Which pairing of a classical optimisation technique and its effect is correct?",
+    "o": [
+      "Caching: service time falls whatever the hit rate",
+      "Indexing: an O(n) scan becomes an O(log n) lookup",
+      "Concurrency: throughput keeps rising with every thread",
+      "Algorithmic: O(n log n) code is replaced by O(n\u00b2) code"
+    ],
+    "a": 1,
+    "e": "Indexing avoids full scans (O(n) \u2192 O(log n)). Caching's benefit depends on the hit rate, concurrency helps only until a resource saturates, and algorithmic change goes from O(n\u00b2) to O(n log n), not the reverse."
+  },
+  {
+    "s": 0,
+    "q": "Cache hits take 2 ms and misses 50 ms. Raising the hit rate from 90% to 99% changes mean latency from\u2026",
+    "o": [
+      "6.8 ms to 6.12 ms, only a 10% gain",
+      "5.2 ms to 2.48 ms, roughly 2.1\u00d7 faster",
+      "6.8 ms to 0.68 ms, a 10\u00d7 gain overall",
+      "6.8 ms to 2.48 ms, roughly 2.7\u00d7 faster"
+    ],
+    "a": 3,
+    "e": "0.9\u00d72 + 0.1\u00d750 = 6.8 ms; 0.99\u00d72 + 0.01\u00d750 = 2.48 ms. The misses dominate the mean, so a small change in hit rate has a large effect."
+  },
+  {
+    "s": 0,
+    "q": "How should container resource requests and limits be understood?",
+    "o": [
+      "As capacity planning enforced in configuration: a performance decision",
+      "As a security boundary isolating containers from the host kernel only",
+      "As a deployment detail with no measurable effect on response times",
+      "As a licensing limit set by the container runtime vendor per host"
+    ],
+    "a": 0,
+    "e": "Requests and limits are capacity planning written into configuration: getting them wrong is a performance decision, not a configuration detail."
+  },
+  {
+    "s": 1,
+    "q": "A request waits 4 ms for a lock, runs 6 ms, is paused 3 ms by a GC triggered by another thread, then runs 2 ms. What are S and W?",
+    "o": [
+      "S = 11 ms, W = 4 ms",
+      "S = 6 ms, W = 9 ms",
+      "S = 8 ms, W = 7 ms",
+      "S = 15 ms, W = 0 ms"
+    ],
+    "a": 2,
+    "e": "Service time counts only the time the server is actively working on this request: 6 + 2 = 8 ms. The lock wait and the GC pause are both wait: 4 + 3 = 7 ms."
+  },
+  {
+    "s": 1,
+    "q": "Requests arrive at 12/s but the server only completes 10/s; each takes S = 0.1 s. What is its utilisation?",
+    "o": [
+      "120%, using U = \u03bb \u00d7 S with \u03bb = 12/s",
+      "83%, using U = X \u00f7 \u03bb, which is 10 \u00f7 12",
+      "100%, using U = X \u00d7 S with X = 10/s",
+      "60%, using U = (\u03bb \u2212 X) \u00d7 S \u00d7 3 servers"
+    ],
+    "a": 2,
+    "e": "The system is overloaded, so X < \u03bb and U = \u03bbS no longer applies. The general law U = XS gives 10 \u00d7 0.1 = 1.0: the server is fully busy, and utilisation cannot exceed 100%."
+  },
+  {
+    "s": 1,
+    "q": "A page fans out to 50 backends, each slow on 1% of calls. Roughly what share of page loads hit at least one slow call?",
+    "o": [
+      "About 39%",
+      "About 50%",
+      "About 1%",
+      "About 61%"
+    ],
+    "a": 0,
+    "e": "1 \u2212 0.99^50 \u2248 0.395. Not 50 \u00d7 1% = 50% (that double-counts overlaps) and not 1% (that ignores fan-out)."
+  },
+  {
+    "s": 2,
+    "q": "In a 20 s window, requests arrive at t = 0, 2, 9 and 12 s. What is \u03bb?",
+    "o": [
+      "0.25 requests/s",
+      "0.33 requests/s",
+      "0.40 requests/s",
+      "0.20 requests/s"
+    ],
+    "a": 3,
+    "e": "\u03bb = arrivals \u00f7 whole window = 4/20 = 0.2/s. 0.25/s comes from 1 \u00f7 the mean observed gap (4 s), and 0.33/s from dividing by 12 s; both ignore the observation boundary."
+  },
+  {
+    "s": 2,
+    "q": "An M/M/1 server has S = 100 ms. Load grows so \u03c1 rises from 0.8 to 0.9. What happens to mean response time?",
+    "o": [
+      "It rises 12.5%, from 500 ms to 562 ms",
+      "It doubles, from 500 ms to 1,000 ms",
+      "It rises from 400 ms to 900 ms",
+      "It stays near 100 ms until \u03c1 hits 1.0"
+    ],
+    "a": 1,
+    "e": "R = S/(1 \u2212 \u03c1): 0.1/0.2 = 500 ms, then 0.1/0.1 = 1,000 ms. A 12.5% rise in load doubles R. 400 \u2192 900 ms is the wait W, not R."
+  },
+  {
+    "s": 2,
+    "q": "Flash sale: 500,000 users, 4% arrive in the first minute, 6 requests each. Each server does 100 req/s and you plan at 70%. How many servers?",
+    "o": [
+      "29 servers",
+      "20 servers",
+      "5 servers",
+      "34 servers"
+    ],
+    "a": 0,
+    "e": "20,000/60 s \u2248 333 arrivals/s \u00d7 6 = 2,000 req/s. At 70 req/s per server: \u23082,000/70\u2309 = 29. 20 ignores the headroom; 5 forgets the 6 requests; 34 adds 70% to the load instead of dividing by the 70% target."
+  },
+  {
+    "s": 3,
+    "q": "API tier: 3 servers, D = 148 ms. Database: 1 server, D = 78 ms. Storage: 2 nodes, D = 16 ms. Which is the capacity bottleneck?",
+    "o": [
+      "The API tier, as its 148 ms demand is largest",
+      "The database, with a ceiling of about 12.8 tps",
+      "The API tier, with a ceiling of about 6.8 tps",
+      "Storage, with a ceiling of 62.5 transactions/s"
+    ],
+    "a": 1,
+    "e": "Ceilings are c/D: API 3/0.148 = 20.3 tps, DB 1/0.078 = 12.8 tps, storage 2/0.016 = 125 tps. The lowest ceiling binds. The largest demand is not the bottleneck when server counts differ."
+  },
+  {
+    "s": 3,
+    "q": "An M/M/1-like queue at \u03c1 = 0.8 and S = 100 ms waits about 400 ms. With the same \u03c1 and S but C\u209b\u00b2 = 4 (C\u2090\u00b2 = 1), Kingman predicts W \u2248\u2026",
+    "o": [
+      "1,600 ms",
+      "2,000 ms",
+      "1,000 ms",
+      "500 ms"
+    ],
+    "a": 2,
+    "e": "Variability term (1 + 4)/2 = 2.5, utilisation term 0.8/0.2 = 4: W \u2248 4 \u00d7 2.5 \u00d7 100 = 1,000 ms. 1,600 multiplies the M/M/1 wait by C\u209b\u00b2; 2,000 forgets to halve."
+  },
+  {
+    "s": 3,
+    "q": "A closed test with Z = 5 s gives X = 50 tps at N = 300, and X is already at the bottleneck ceiling. Doubling N to 600 gives R \u2248\u2026",
+    "o": [
+      "2 s",
+      "1 s",
+      "12 s",
+      "7 s"
+    ],
+    "a": 3,
+    "e": "R = N/X \u2212 Z. At N = 300: 300/50 \u2212 5 = 1 s. X cannot rise, so at N = 600: 600/50 \u2212 5 = 7 s. The extra users all appear as response time; 12 s forgets to subtract the think time."
+  },
+  {
+    "s": 4,
+    "q": "Database server with background load: CPU D 0.5% (b 0, cap 100%); memory 10 KB (b 2 GB, cap 8 GB); Disk1 20 MB (b 50 GB, cap 500 GB). What bounds the system?",
+    "o": [
+      "Disk1, at 22,500 requests/s",
+      "Memory, at 800,000 requests/s",
+      "Disk1, at 25,000 requests/s",
+      "The CPU, at 200 requests/s"
+    ],
+    "a": 3,
+    "e": "Use (capacity \u2212 background) \u00f7 demand per device: CPU 100/0.5 = 200/s, memory 6 GB/10 KB = 600,000/s, Disk1 450 GB/20 MB = 22,500/s. The smallest wins. 800,000 and 25,000 forget to subtract the background load."
+  },
+  {
+    "s": 4,
+    "q": "A request spends 10 ms deciding, then makes a 15 ms async call while building a response: 50% take 12 ms, 40% take 25 ms, 10% take 40 ms. Estimated service time?",
+    "o": [
+      "25 ms",
+      "45 ms",
+      "30 ms",
+      "50 ms"
+    ],
+    "a": 2,
+    "e": "The branches give 0.5\u00d712 + 0.4\u00d725 + 0.1\u00d740 = 20 ms. That runs in parallel with the 15 ms call, so take the max: 10 + max(15, 20) = 30 ms. 45 ms adds them in sequence; 50 ms uses the worst branch."
+  },
+  {
+    "s": 4,
+    "q": "A router receives 300 pkt/s and serves 500 pkt/s. How many buffers keep the loss probability below 10\u207b\u2076 (Erlang B)?",
+    "o": [
+      "7 buffers",
+      "8 buffers",
+      "2 buffers",
+      "6 buffers"
+    ],
+    "a": 1,
+    "e": "\u03c1 = 300/500 = 0.6. B(7, 0.6) \u2248 3.0 \u00d7 10\u207b\u2076 is still above the target; B(8, 0.6) \u2248 2.3 \u00d7 10\u207b\u2077 is below it. Take the smallest m that passes: 8."
+  },
+  {
+    "s": 5,
+    "q": "60 users ramp up over 20 s, and each session lasts 15 s. How many concurrent users should the Thread Group reproduce?",
+    "o": [
+      "45 concurrent users",
+      "60 concurrent users",
+      "300 concurrent users",
+      "4 concurrent users"
+    ],
+    "a": 0,
+    "e": "L = \u03bb \u00d7 W = (60/20) \u00d7 15 = 45, which is below the cap of 60 total users. 60 assumes everyone overlaps; 300 multiplies the ramp-up by the session time; 4 is 60/15."
+  },
+  {
+    "s": 5,
+    "q": "With T = 500 ms, 70 of 100 samples finish within 500 ms, 20 take 0.5\u20132 s and 10 take over 2 s. What is the APDEX score?",
+    "o": [
+      "0.70",
+      "0.80",
+      "0.90",
+      "0.85"
+    ],
+    "a": 1,
+    "e": "Tolerating is T < r \u2264 4T, i.e. up to 2 s. APDEX = (70 + 0.5 \u00d7 20)/100 = 0.80. 0.70 drops the tolerating half-credit; 0.90 gives them full credit."
+  },
+  {
+    "s": 5,
+    "q": "You need 50 concurrent users from 200 total users whose sessions last 10 s. What Ramp-up Period should you set?",
+    "o": [
+      "40 seconds",
+      "10 seconds",
+      "2.5 seconds",
+      "4 seconds"
+    ],
+    "a": 0,
+    "e": "Ramp-up = N_users \u00d7 W / L = 200 \u00d7 10 / 50 = 40 s. Check: \u03bb = 200/40 = 5 users/s, and 5 \u00d7 10 = 50 concurrent."
+  },
+  {
+    "s": 6,
+    "q": "A test reports 100% success at 39 ms per request, the model predicted about 360 ms, and no orders appear in the database. What went wrong?",
+    "o": [
+      "It is a soak test, so caches warmed and latency fell",
+      "Load stayed below the knee, so no queueing showed",
+      "The closed-loop generator capped throughput early",
+      "No pipe-clean: the test is timing a fast error path"
+    ],
+    "a": 3,
+    "e": "This is Lec 07 Demo 6. The fast time and zero orders mean the requests were failing quickly while the status check still passed. A pipe-clean (one request, check the body) catches it."
+  },
+  {
+    "s": 6,
+    "q": "Under real overload, what does a closed-loop JMeter Thread Group do?",
+    "o": [
+      "Keeps sending at a fixed rate, so the queue and response time grow without bound",
+      "Fails every request immediately once the server reaches 100% CPU utilisation",
+      "Holds throughput near the ceiling and understates the latency real traffic would see",
+      "Adds threads automatically until the error rate rises above the configured limit"
+    ],
+    "a": 2,
+    "e": "Each virtual user waits for its response before sending again, so arrivals slow down when the server does. That self-throttling hides overload; an open-loop generator keeps arriving, as real traffic would."
+  },
+  {
+    "s": 6,
+    "q": "On an 8-core box with S = 64 ms, a stress test plateaus at 15.6 req/s with cpu_pct \u2248 12.5%. What is the best reading?",
+    "o": [
+      "The CPU is saturated, so adding cores will raise the ceiling past 15.6 req/s",
+      "The test stopped too early; the true ceiling is c/S and has not been reached",
+      "Requests are serialised: a lock or a single worker lets one run at a time",
+      "The load generator is the limit, since 12.5% CPU means the server sits idle"
+    ],
+    "a": 2,
+    "e": "c/S = 125 req/s is the ceiling if all cores worked. The plateau at 1/S = 15.6 req/s, with one core's worth of CPU (100/8 = 12.5%), means about one request in service (Little: 15.6 \u00d7 0.064 \u2248 1)."
+  },
+  {
+    "s": 7,
+    "q": "In the container stack, what replaces the per-application guest operating system of the VM stack?",
+    "o": [
+      "A thin hypervisor booting a mini kernel for each app",
+      "A guest OS shared by every container through a VM",
+      "A service mesh sidecar that virtualises the OS calls",
+      "A container runtime running on one shared host OS"
+    ],
+    "a": 3,
+    "e": "VM stack: infrastructure \u2192 hypervisor \u2192 a guest OS per app. Container stack: infrastructure \u2192 one OS \u2192 container runtime \u2192 apps, sharing the kernel, which makes containers lighter."
+  },
+  {
+    "s": 7,
+    "q": "Which statement about containers and VMs matches the Dell session?",
+    "o": [
+      "They are complementary: containers commonly run inside a VM's guest OS",
+      "Containers replace VMs, because a hypervisor cannot host a container runtime",
+      "VMs achieve higher density, because every VM shares a single host kernel",
+      "Containers isolate more strongly, because each carries its own guest OS"
+    ],
+    "a": 0,
+    "e": "The slides show containers running on a guest OS inside a VM, the common production set-up. Containers win on density and weight (shared kernel); VMs on isolation."
+  },
+  {
+    "s": 7,
+    "q": "How does the session distinguish cloud native from cloud computing?",
+    "o": [
+      "Cloud native is the where (providers); cloud computing is the how",
+      "Cloud native is the how (architecture); cloud computing is the where",
+      "Cloud native means running only on public clouds such as AWS or GCP",
+      "They are the same idea, differing only in pay-as-you-go billing"
+    ],
+    "a": 1,
+    "e": "Cloud native is an approach to building apps (containers, microservices, declarative APIs) that exploits the cloud computing delivery model (pooling, elasticity, pay-as-you-go)."
+  },
+  {
+    "s": 8,
+    "q": "Pool of 10, hold time 480 ms, 4 queries totalling 10 ms, DB CPU 22%, pool full at 18 req/s. What is the cause and the right fix?",
+    "o": [
+      "Other work while holding the connection; move it out of the transaction",
+      "Pool too small; raise it to 30, which lifts the ceiling to 62.5 req/s",
+      "N+1 queries; merge the 4 queries into one LEFT JOIN to cut the hold",
+      "Slow queries; add an index, since the plan must be reading too many rows"
+    ],
+    "a": 0,
+    "e": "470 of the 480 ms (98%) is not database work: cause 3, found from pool metrics. A bigger pool clears the target but leaves the cause and the latency untouched; the queries themselves take only 10 ms."
+  },
+  {
+    "s": 8,
+    "q": "After that fix, hold time drops from 480 ms to 10 ms. Before, requests waited 310 ms for a connection. What is the response time now?",
+    "o": [
+      "About 10 ms, because the hold time was the whole request time",
+      "About 480 ms: the pool wait goes, the 470 ms of other work stays",
+      "About 790 ms, because the wait plus hold time is unchanged",
+      "About 320 ms: the 310 ms wait remains and the hold drops to 10 ms"
+    ],
+    "a": 1,
+    "e": "The 10 ms is only how long the connection is borrowed. The ceiling rises to 10/0.01 = 1,000 req/s, so the 310 ms wait disappears, but the 470 ms of other work still happens in every request."
+  },
+  {
+    "s": 8,
+    "q": "Query A runs 500 times/s at 5 ms each. Query B runs 0.01 times/s at 3 s each. Which should you tune first, and why?",
+    "o": [
+      "B: at 3 s per run it is 600 times slower than A, so it dominates",
+      "B: one slow query can block the pool, so it costs more than A does",
+      "A: it costs 2.5 s of database time per second, against 0.03 s for B",
+      "A: it runs most often, so frequency alone decides the tuning order"
+    ],
+    "a": 2,
+    "e": "Rank by runs/s \u00d7 time per run: A = 500 \u00d7 0.005 = 2.5 s/s; B = 0.01 \u00d7 3 = 0.03 s/s. Frequency alone is not the rule; it is the product."
+  },
+  {
+    "s": 9,
+    "q": "A 800-token system prompt is sent on every call of a 15-step agent run. Cutting it to 500 tokens saves how many input tokens per run?",
+    "o": [
+      "300 tokens",
+      "12,000 tokens",
+      "7,500 tokens",
+      "4,500 tokens"
+    ],
+    "a": 3,
+    "e": "Instructions are resent at every call: (800 \u2212 500) \u00d7 15 = 4,500. 300 counts one call only; 12,000 is the original total; 7,500 is the new total."
+  },
+  {
+    "s": 9,
+    "q": "A harness rejects the path ../private/notes.txt before the tool runs. Which component is this, and why is it preferred?",
+    "o": [
+      "Instructions: a system prompt the model reliably obeys at every step",
+      "The environment: an enforced check that the model cannot ignore",
+      "Verification: it asks the model whether it is sure before it accepts",
+      "Tools: the description warns the model which folders to stay out of"
+    ],
+    "a": 1,
+    "e": "The environment controls where actions run and what they can reach. Code enforces the restriction, whereas the model may ignore an instruction such as 'only read the data folder'."
+  },
+  {
+    "s": 9,
+    "q": "A developer's script loops over 20 files, calling an LLM to summarise each, in an order fixed in code. What is it?",
+    "o": [
+      "A workflow: program logic, not the model, chooses each next step",
+      "An agent: it calls a model repeatedly and software takes the actions",
+      "A chatbot: the model only ever turns text in into text that comes out",
+      "An agent: no user is involved, so the model must be choosing the steps"
+    ],
+    "a": 0,
+    "e": "The deciding question is who chooses the next step. Here predetermined code does, so it is a workflow, even though it calls a model many times. In an agent, the model chooses."
+  }
+];
+
+(() => {
+  const N = QUESTIONS.length;
+  const KEY = 'studyquiz-' + CONFIG.courseCode + '-' + CONFIG.storageKey;
+  const EACH = CONFIG.feedback !== 'end';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  let state = { answers: Array(N).fill(null), submitted: false, maxRead: 0 };
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (s && Array.isArray(s.answers) && s.answers.length === N) state = { ...state, ...s };
+  } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+
+  const scrollToId = (id) => {
+    const el = $(id);
+    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 60, behavior: 'smooth' });
+  };
+
+  document.querySelectorAll('[data-course="code"]').forEach((el) => (el.textContent = CONFIG.courseCode));
+  document.querySelectorAll('[data-course="name"]').forEach((el) => (el.textContent = CONFIG.courseName));
+  document.title = CONFIG.courseCode + ' · Study & Quiz';
+  $('meta-time').textContent = CONFIG.readTime;
+  $('meta-topics').textContent = SECTIONS.length;
+  $('meta-qs').textContent = N;
+  $('quiz-count').textContent = N;
+  $('score-of').textContent = N;
+  $('quiz-intro').textContent = EACH
+    ? 'Pick an answer to see whether you’re right and why. Your score appears at the bottom once all ' + N + ' are answered.'
+    : 'Answer all ' + N + ', then submit at the bottom to see your score and explanations.';
+
+  $('toc').innerHTML = SECTIONS.map((name, i) =>
+    `<button class="btn btn-ghost" data-go="sec-${i + 1}"><span class="num">${String(i + 1).padStart(2, '0')}</span>${esc(name)}</button>`
+  ).join('') + '<button class="btn btn-ghost skip" data-go="quiz"><span aria-hidden="true">↓</span>Skip to the quiz</button>';
+
+  const segs = $('segments');
+  segs.style.gridTemplateColumns = `repeat(${N}, minmax(0,1fr))`;
+  segs.style.maxWidth = Math.min(420, N * 21) + 'px';
+  segs.innerHTML = QUESTIONS.map((_, i) => `<button class="seg-btn" data-go="q-${i + 1}" aria-label="Go to question ${i + 1}"></button>`).join('');
+
+  $('qlist').innerHTML = QUESTIONS.map((q, qi) => `
+    <div class="card qcard" id="q-${qi + 1}">
+      <div class="qmeta"><span class="qn">Q${qi + 1}</span><span class="qs">${esc(SECTIONS[q.s])}</span></div>
+      <p class="qtext">${esc(q.q)}</p>
+      <div class="opts">${q.o.map((o, i) => `
+        <button class="opt" data-q="${qi}" data-o="${i}"><span class="badge">${'ABCDEFGH'[i]}</span><span class="label">${esc(o)}</span><i></i></button>`).join('')}
+      </div>
+      <div class="feedback" hidden>
+        <div class="feedback-title"><i></i><span></span></div>
+        <p>${esc(q.e)}</p>
+        <button class="btn btn-ghost" data-go="sec-${q.s + 1}"><span aria-hidden="true">↩</span>Review “${esc(SECTIONS[q.s])}”</button>
+      </div>
+    </div>`).join('');
+
+  function render() {
+    const { answers, submitted } = state;
+    const answered = answers.filter((a) => a !== null).length;
+    const correct = answers.reduce((n, a, i) => n + (a === QUESTIONS[i].a ? 1 : 0), 0);
+    const done = EACH ? answered === N : submitted;
+    const left = N - answered;
+    const locked = CONFIG.gateQuiz && state.maxRead < 0.98;
+
+    $('nav-count').textContent = answered + '/' + N;
+    $('progress').textContent = EACH ? `${answered} of ${N} answered · ${correct} correct` : `${answered} of ${N} answered`;
+    $('lock').hidden = !locked;
+    $('qlist').classList.toggle('is-locked', locked);
+
+    QUESTIONS.forEach((q, qi) => {
+      const card = $('q-' + (qi + 1));
+      const chosen = answers[qi];
+      const revealed = (EACH && chosen !== null) || submitted;
+      card.querySelectorAll('.opt').forEach((btn, i) => {
+        btn.className = 'opt';
+        btn.disabled = revealed;
+        const icon = btn.querySelector('i');
+        icon.textContent = '';
+        if (revealed) {
+          if (i === q.a) { btn.classList.add('is-correct'); icon.textContent = '✓'; }
+          else if (i === chosen) { btn.classList.add('is-wrong'); icon.textContent = '✕'; }
+          else btn.classList.add('is-dim');
+        } else if (i === chosen) btn.classList.add('is-selected');
+      });
+      const fb = card.querySelector('.feedback');
+      fb.hidden = !revealed;
+      if (revealed) {
+        const right = chosen === q.a;
+        const t = fb.querySelector('.feedback-title');
+        t.className = 'feedback-title ' + (right ? 'good' : 'bad');
+        t.querySelector('i').textContent = right ? '✓' : 'ℹ';
+        t.querySelector('span').textContent = right ? 'Correct' : chosen === null ? 'Not answered' : 'Not quite';
+      }
+      const seg = segs.children[qi];
+      seg.className = 'seg-btn';
+      if (chosen !== null) seg.classList.add(EACH || submitted ? (chosen === q.a ? 'is-right' : 'is-wrong') : 'is-picked');
+    });
+
+    const submit = $('submit');
+    submit.hidden = EACH || submitted;
+    submit.querySelector('span').textContent = left === 0 ? 'Submit answers' : `Submit answers · ${left} unanswered`;
+    const pending = $('pending');
+    pending.hidden = !(EACH && !done);
+    pending.querySelector('span').textContent = `${left} question${left === 1 ? '' : 's'} left — your score appears here when you’re done.`;
+
+    $('results').hidden = !done;
+    if (done) {
+      const pct = N ? correct / N : 0;
+      $('score').textContent = correct;
+      $('verdict').textContent = pct >= 0.9 ? 'Excellent — you’ve got this down. Retake in a couple of days to lock it in.'
+        : pct >= 0.7 ? 'Solid. A quick pass over the weaker topic below will close the gaps.'
+        : pct >= 0.5 ? 'A good start. Rework the examples in the notes, then retake.'
+        : 'Worth another read. Go through the notes again, then try again.';
+      $('bytopic').innerHTML = SECTIONS.map((name, s) => {
+        const idx = QUESTIONS.map((q, i) => (q.s === s ? i : -1)).filter((i) => i >= 0);
+        const c = idx.filter((i) => answers[i] === QUESTIONS[i].a).length;
+        const w = idx.length ? (c / idx.length) * 100 : 0;
+        return `<button class="byrow" data-go="sec-${s + 1}"><span>${esc(name)}</span><span class="track"><span class="fill${idx.length && c === idx.length ? ' full' : ''}" style="width:${w}%"></span></span><span class="sc">${c}/${idx.length}</span></button>`;
+      }).join('');
+      const missed = QUESTIONS.map((q, i) => (answers[i] !== q.a ? i : -1)).filter((i) => i >= 0);
+      $('missed-wrap').hidden = missed.length === 0;
+      $('missed-count').textContent = missed.length;
+      $('missed').innerHTML = missed.map((i) => `<button class="btn btn-secondary" data-go="q-${i + 1}">Q${i + 1}</button>`).join('');
+    }
+  }
+
+  function onScroll() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = h > 4 ? Math.min(1, window.scrollY / h) : 1;
+    $('readbar').style.width = (pct * 100).toFixed(1) + '%';
+    const quiz = $('quiz');
+    const inQuiz = quiz.getBoundingClientRect().top < 160;
+    $('nav-notes').classList.toggle('is-active', !inQuiz && $('sec-1').getBoundingClientRect().top < 160);
+    $('nav-quiz').classList.toggle('is-active', inQuiz);
+    const notesRead = Math.min(1, (window.scrollY + window.innerHeight) / (quiz.offsetTop + 120));
+    if (notesRead > state.maxRead) {
+      const wasLocked = CONFIG.gateQuiz && state.maxRead < 0.98;
+      state.maxRead = notesRead;
+      save();
+      if (wasLocked && state.maxRead >= 0.98) render();
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const opt = e.target.closest('.opt');
+    if (opt && !opt.disabled) {
+      const qi = +opt.dataset.q;
+      state.answers[qi] = +opt.dataset.o;
+      save(); render();
+      return;
+    }
+    const go = e.target.closest('[data-go]');
+    if (go) scrollToId(go.dataset.go);
+  });
+  $('nav-notes').addEventListener('click', () => scrollToId('sec-1'));
+  $('nav-quiz').addEventListener('click', () => scrollToId('quiz'));
+  $('to-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  $('submit').addEventListener('click', () => { state.submitted = true; save(); render(); setTimeout(() => scrollToId('results'), 50); });
+  $('retake').addEventListener('click', () => { state.answers = Array(N).fill(null); state.submitted = false; save(); render(); scrollToId('quiz'); });
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+
+  render();
+  onScroll();
+})();
+
+</script>
+</body>
+</html>
