@@ -2,13 +2,22 @@
 type: meta
 status: established
 title: "Operation Log"
-updated: 2026-11-27
+updated: 2026-12-05
 tags: [meta, log]
 ---
 
 # Operation Log
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-05] autoresearch | Claude Code Mods
+
+- Rounds: 2
+- Sources found: 2 source pages (mods documentation; announcement and coverage), plus three reference mods
+- Pages created: [[claude-code-mods]], [[claude-code-mods-docs]], [[claude-code-mods-announcement]], [[claude-code-mods-reference-set]]
+- Synthesis: [[research-claude-code-mods]]
+- Also: three mods copied to `mods/` (savvy-progress, filetree, blast-radius) as a local marketplace `arcane-index-mods`; new skill `skills/mod-maker/` for a guided mod design walkthrough (revised the same day: pattern-picking phase removed; every mod must be standalone)
+- Key finding: a mod is a plugin whose `($, e, next)` hooks run inside Claude Code and can observe, rewrite or answer events and draw panes and bands; it is unsandboxed and does not run in claude.ai chats.
 
 ## [2026-11-27] learning | ICT3112 A2: weakened-contract check
 

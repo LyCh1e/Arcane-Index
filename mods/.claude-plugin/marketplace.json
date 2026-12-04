@@ -5,6 +5,6 @@
   "plugins": [
     { "name": "savvy-progress", "description": "Progress bar above the prompt and a live panel of subagents (by johnnyvizz, MIT).", "source": "./savvy-progress" },
     { "name": "filetree", "description": "IDE-style file tree pane with git status and shimmer on files Claude touches (by Kurt Buhler, MIT).", "source": "./filetree" },
-    { "name": "blast-radius", "description": "Holds risky shell commands and shows what they would change, with Proceed and Cancel (Anthropic sample, Apache-2.0).", "source": "./blast-radius" }
+    { "name": "blast-radius", "description": "Holds risky shell commands and shows what they would change, with Proceed and Cancel (Anthropic sample, Apache-2.0). Installs from GitHub; ./blast-radius is a reference copy.", "source": { "source": "git-subdir", "url": "https://github.com/anthropics/claude-code-playground.git", "path": "claude-code/mods/blast-radius" } }
   ]
 }

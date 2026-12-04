@@ -156,6 +156,8 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[pdqsort-peters-2021\|Pattern-defeating Quicksort (Peters, 2021)]]] | paper | computer-science | 2026-10-31 |
 |[[vqsort-vectorized-quicksort-2022\|Vectorized and Performance-Portable Quicksort (vqsort)]]] | paper | computer-science | 2026-10-31 |
 |[[sorting-lower-bound-decision-tree\|Sorting Lower Bound Course Materials]]] | lecture-notes | computer-science | 2026-10-31 |
+|[[claude-code-mods-docs\|Claude Code Documentation — Mods (Overview and Reference)]] | documentation | ai-engineering | 2026-12-05 |
+|[[claude-code-mods-announcement\|Customize Claude Code with Mods — Announcement and Coverage]] | article | ai-engineering | 2026-12-05 |
 
 ## Concepts
 
@@ -342,6 +344,7 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[non-comparison-sorting\|Non-Comparison Sorting: Counting, Radix, Bucket]]] | computer-science | medium |
 |[[comparison-sort-lower-bound\|Comparison Sort Lower Bound]]] | computer-science | medium |
 |[[simd-and-parallel-sorting\|SIMD and Parallel Sorting: vqsort and ips4o]]] | computer-science | high |
+|[[claude-code-mods\|Claude Code Mods]] | ai-engineering | medium |
 
 ## Examples
 
@@ -403,6 +406,7 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[ict3112-frama-c-lab3-pointers-run\|ICT3112 Frama-C Lab 3 Folder — Pointer Examples and Exercises, Run Results]]] | lab | ICT3112 / formal-verification |[[acsl-contract-strength-and-pointer-memory\|ACSL Contracts: Strength and Pointer Memory]]] |
 |[[ict3112-frama-c-lab3-loops-run\|ICT3112 Frama-C Lab 3 — Loops: Run Results and Tested Failure Claims]]] | lab | ICT3112 / formal-verification |[[loop-invariants\|Loop Invariants]]] |
 |[[inf2005-acw3-mod-dav-fs-proppatch-dos\|INF2005 ACW3 — CVE-2026-93546 mod_dav_fs PROPPATCH Worker-Crash DoS]]] | project | INF2005 / cyber-security |[[webdav-proppatch-namespace-overflow\|WebDAV PROPPATCH Namespace Overflow]]] |
+|[[claude-code-mods-reference-set\|Claude Code Mods — Reference Set (savvy-progress, filetree, blast-radius)]] | reference | ai-engineering / claude-code |[[claude-code-mods\|Claude Code Mods]] |
 
 ## Entities
 
@@ -487,6 +491,7 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[research-distributed-ledger-technology\|Research: Distributed Ledger Technology]]] | blockchain | established |
 |[[research-hedera-network\|Research: Hedera Network]]] | blockchain | established |
 |[[research-sorting-algorithms\|Research: Sorting Algorithms]]] | computer-science | developing |
+|[[research-claude-code-mods\|Research: Claude Code Mods]] | ai-engineering | developing |
 
 ## Gaps
 

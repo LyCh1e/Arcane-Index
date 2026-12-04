@@ -184,6 +184,7 @@ Add to the project's `.vscode/tasks.json`:
 | `/daily-notes` | Reads `study-notes/index.md` for the module list, generates a dated session worksheet per module under `study-notes/daily-reads/` |
 | `/writer [mode]` | Structured writing agent — three modes: **academic** (essays, lit reviews, thesis), **report** (technical, findings, lab, incident), **proposal** (project, grant, research). Reads wiki for context first, outlines before drafting, enforces British English. |
 | `/editor` | Structured editing agent — three-phase review: **grammar & mechanics** (subject–verb, tense, punctuation, British English compliance), **vocabulary & register** (precision, nominalisation, colloquialism), **flow & continuity** (structural coherence, paragraph logic, gap detection, repetition). Produces an annotated edit report with priority action list and overall rating. |
+| `/mod-maker` | Guided design and build of a Claude Code mod (pane, band, spinner restyle, `/command` or tool-call guard): six-phase walkthrough with the user. Every mod it makes is standalone: it can coexist with other mods but never depends on them. Writes a design brief to `wiki-school/examples/`, then scaffolds, tests and validates the mod in `mods/<name>/`. Mods run only in Claude Code (CLI, Desktop Code tab, VS Code), not in claude.ai chats. |
 
 ## Writing Style
 

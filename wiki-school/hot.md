@@ -2,13 +2,19 @@
 type: meta
 status: established
 title: "Hot Cache"
-updated: 2026-11-27
+updated: 2026-12-05
 tags: [meta, hot-cache]
 ---
 
 # Recent Context
 
 ## Last Updated
+
+2026-12-05 (autoresearch). **Claude Code mods.** New: [[research-claude-code-mods]], [[claude-code-mods]], [[claude-code-mods-reference-set]], [[claude-code-mods-docs]], [[claude-code-mods-announcement]]. Three reference mods are in `mods/` (blast-radius guard, savvy-progress band and pane, filetree pane app) as the local marketplace `arcane-index-mods`. New skill: `skills/mod-maker/`, a six-phase design walkthrough (discover, check it should be a mod, sketch the surface, design events and safety, confirm a brief, then build and test). Every mod it makes is standalone: it may coexist with other mods but never depends on them, and the mods in `mods/` are reading material, not templates.
+
+**Key points:** a mod is a plugin with `hooks/hooks.json` pointing to a module that exports `register(on, options)`. Each hook gets `($, e, next)` and observes (`next(e)`), rewrites (`next({...e})`) or answers (`{ deny }`). Drawing happens in `ui.render` at render sites (`Pane`, `AbovePrompt`, `Spinner`, …). A hook has 10 s of its own time, but awaiting `$` calls is free, which is how a tool call can be held. Mods are unsandboxed, need Claude Code v2.1.287+, and run in the CLI, the Desktop Code tab and VS Code, not in claude.ai chats.
+
+## Previous Session
 
 2026-11-27 (check). **ICT3112 A2 weakened contracts:** comparing before and after each accepted repair, no existing `requires` changed; `gb_above_average_count` (L2), `count_char` and `replace_char` (m4) had postconditions weakened under `fix_contract`. m1 and m5 gained unreviewed contracts through repairs. Details in [[agent-verification-loop-unguarded-paths]].
 
