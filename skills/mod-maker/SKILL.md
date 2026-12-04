@@ -5,7 +5,7 @@ description: Designs and builds a Claude Code mod (pane, band above the prompt, 
 
 # mod-maker: Guided Design and Build of a Claude Code Mod
 
-You design a mod **with** the user before writing any code. The walkthrough has six phases.
+You design a mod **with** the user before writing any code. The walkthrough has six phases. The skill does not write to the wiki: the design brief stays in the chat, and only the mod itself is written, in `mods/<name>/`.
 
 **Every mod is standalone.** A mod must do its whole job with no other mod installed. It may work alongside other mods (for example by keeping their bands beneath its own or leaving their panes alone), but it must never depend on one: no required tool, command, namespace, state or event from another mod. The mods in `mods/` are reading material for how the API is used, not templates to map a design onto or components to build on. Each phase ends with a short batched question (AskUserQuestion when available, otherwise plain text) and a one-paragraph recap of what was decided. Do not move on until the user confirms or says "your call".
 
@@ -17,7 +17,7 @@ Write all prose in British English (vault rule). Code identifiers keep their API
    - In Claude Code: you can build, load with `--plugin-dir` and test.
    - Elsewhere: say so in one sentence. Run the design phases (1–5) and write the design brief, then offer to write the files for the user to load later in Claude Code.
 2. **Load the API knowledge.** In Claude Code, load the built-in `plugin-authoring` skill for the exact API before Phase 6. Treat the type declarations Claude Code writes into the mod's directory (or `anthropics/claude-code/mods/types/claude-code.d.ts`) as the source of truth for event names and props. Never guess a prop.
-3. **Read the vault context.** Read `wiki-school/concepts/claude-code-mods.md`. When you need to see how an API call is used in practice, read the relevant part of a mod in `mods/`, but design the new mod from the user's job story, not from an existing mod.
+3. **Read the vault context.** Read `wiki-claude/concepts/claude-code-mods.md`. When you need to see how an API call is used in practice, read the relevant part of a mod in `mods/`, but design the new mod from the user's job story, not from an existing mod.
 
 ## Phase 1: Discover the Problem
 
@@ -72,9 +72,9 @@ Then settle:
 
 ## Phase 5: Confirm the Design Brief
 
-Write `wiki-school/examples/mod-<name>-design.md` from `references/design-brief-template.md` (job story, mock-ups, render sites with fallbacks, standalone check, event table, state, settings, safety review, test plan). Show the user a summary and ask: **build it, change something, or stop here?**
+Show the user the design brief in the chat, using the headings in `references/design-brief-template.md` (job story, mock-ups, render sites with fallbacks, standalone check, event table, state, settings, safety review, test plan). Do not save it as a file or a wiki page. Ask: **build it, change something, or stop here?**
 
-## Phase 6: Build, Test and File
+## Phase 6: Build and Test
 
 Only after approval:
 1. **Scaffold** `mods/<name>/` using the API snippets in `references/patterns.md` where they fit: `.claude-plugin/plugin.json`, `hooks/hooks.json`, `hooks/register.(js|tsx)`, and `types/index.d.ts` if `$.state` is used. Keep the mod in one file unless it grows past about 600 lines; then split it into modules.
@@ -83,7 +83,6 @@ Only after approval:
 4. **Validate:** `claude plugin validate mods/<name>`, and read the `hooks:` and `calls:` lines back to the user.
 5. **Try it:** `claude --plugin-dir mods/<name>` on its own first, confirm `/plugin` shows `mods active · <name>`, and ask the user to try the job story. Then try it with the user's other mods installed to check they coexist. Iterate on what they report.
 6. **Register:** add the mod to `mods/.claude-plugin/marketplace.json` and to the table in `mods/README.md`.
-7. **File back to the wiki:** update the design page to `status: established` with a "Lessons" section (bugs with non-obvious causes, limits hit), append to `wiki-school/learning/claude-code-mods.md`, and update `wiki-school/index.md`, `log.md` and `hot.md`.
 
 ## Rules
 

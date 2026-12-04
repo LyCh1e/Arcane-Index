@@ -1,4 +1,4 @@
-﻿---
+---
 type: index
 status: established
 title: "Entities Index"
@@ -12,7 +12,6 @@ People, organisations, technologies, tools, methods, and datasets referenced acr
 
 | Note | Category | Related Concepts |
 |------|----------|-----------------|
-|[[agentic-ai-foundation-aaif\|Agentic AI Foundation (AAIF)]]] | organisation |[[mcp-model-context-protocol]]] |
 |[[graphrag-microsoft\|GraphRAG (Microsoft Research)]]] | technology |[[retrieval-augmented-generation]]],[[rag-architectures]]] |
 |[[llmlingua\|LLMLingua (Microsoft Research)]]] | technology |[[context-compression-llm]]],[[prompt-compression]]] |
 |[[nick-szabo\|Nick Szabo]]] | person |[[blockchain-technology]]] |
@@ -40,7 +39,6 @@ People, organisations, technologies, tools, methods, and datasets referenced acr
 
 | Entity | Related Concepts |
 |---|---|
-|[[agentic-ai-foundation-aaif\|Agentic AI Foundation (AAIF)]]] |[[mcp-model-context-protocol]]],[[mcp-security]]] |
 
 ### Methods & Frameworks
 *(none yet)*

@@ -10,6 +10,13 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2026-12-05] reorganise | Claude pages moved to wiki-claude
+
+- Created `wiki-claude/` (same layout as this wiki) and moved 14 pages there: the Claude Code mods set, the MCP set, [[agentic-ai-foundation-aaif]], [[anthropic-building-effective-agents]] and [[anthropic-effective-context-engineering]]
+- Their rows were removed from this wiki's `index.md` and sub-indexes and added to [[wiki-claude/index|the Claude wiki index]]
+- Routing rule updated in `CLAUDE.md`; SessionStart, PostCompact and auto-commit hooks now include `wiki-claude/`
+- Kept here: coursework that uses Claude ([[claude-cli-tool-use-and-frama-c-zero-goals]]) and general AI concepts
+
 ## [2026-12-05] autoresearch | Claude Code Mods
 
 - Rounds: 2

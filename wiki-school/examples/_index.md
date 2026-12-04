@@ -1,4 +1,4 @@
-﻿---
+---
 type: meta
 status: established
 title: "Examples Index"

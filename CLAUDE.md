@@ -16,6 +16,8 @@ This vault demonstrates the LLM Wiki pattern — a persistent, compounding knowl
 raw/                source documents — immutable, Claude reads but never modifies
 wiki-school/        Claude-generated knowledge base — coursework, software, security, blockchain, ML
 wiki-finance/       Claude-generated knowledge base — trading, markets, indicators, personal finance
+wiki-claude/        Claude-generated knowledge base — Claude, Claude Code, mods, plugins, skills, MCP, Anthropic guides
+mods/               Claude Code mods (local marketplace `arcane-index-mods`)
   concepts/         deep concept and theory pages
   sources/          source index pages (one per ingested file)
   examples/         real-world examples and ingested lab sessions
@@ -33,10 +35,12 @@ _attachments/       images and PDFs referenced by wiki pages
 
 ## Two Wikis: Routing Rule
 
-The vault holds two separate wikis with an identical folder layout (`concepts/`, `sources/`, `examples/`, `learning/`, `synthesis/`, `areas/`, `resources/`, `entities/`, `gaps/`, `arguments/`, plus `index.md`, `hot.md`, `log.md`). They cross-link through their `index.md` files.
+The vault holds three separate wikis with an identical folder layout (`concepts/`, `sources/`, `examples/`, `learning/`, `synthesis/`, `areas/`, `resources/`, `entities/`, `gaps/`, `arguments/`, plus `index.md`, `hot.md`, `log.md`). They cross-link through their `index.md` files.
 
 - **Finance, trading, markets, instruments, indicators, investing** → `wiki-finance/`
-- **Everything else (coursework, software, security, AI, blockchain as technology)** → `wiki-school/`
+- **Claude, Claude Code, mods, plugins, skills, settings hooks, MCP, Anthropic's products and guides** → `wiki-claude/`
+- **Everything else (coursework, software, security, general AI and LLM concepts, blockchain as technology)** → `wiki-school/`
+- **Overlaps:** coursework comes first. A module lecture, lab or assignment that uses Claude stays in `wiki-school/` and links to the relevant `wiki-claude/` pages.
 
 Each wiki keeps its own `index.md`, `hot.md` and `log.md`. Read the matching wiki's `hot.md` first. In the Layer 1 snippet and the skills below, read `wiki/` as the wiki that matches the topic.
 
@@ -71,7 +75,7 @@ in the command prompt so that you can access it via a local host server.
 
 ### Reading from the wiki
 When you need context not in this project:
-1. Read `wiki-school/hot.md` (coursework and software) or `wiki-finance/hot.md` (finance) first — recent context, ~500 words
+1. Read `wiki-school/hot.md` (coursework and software), `wiki-finance/hot.md` (finance) or `wiki-claude/hot.md` (Claude, Claude Code, MCP) first — recent context, ~500 words
 2. If not enough, read that wiki's `index.md` for the full catalogue
 3. Drill into `<wiki>/concepts/<page>.md` for specifics
 4. With the information found try to solve what the user is asking for
@@ -184,7 +188,7 @@ Add to the project's `.vscode/tasks.json`:
 | `/daily-notes` | Reads `study-notes/index.md` for the module list, generates a dated session worksheet per module under `study-notes/daily-reads/` |
 | `/writer [mode]` | Structured writing agent — three modes: **academic** (essays, lit reviews, thesis), **report** (technical, findings, lab, incident), **proposal** (project, grant, research). Reads wiki for context first, outlines before drafting, enforces British English. |
 | `/editor` | Structured editing agent — three-phase review: **grammar & mechanics** (subject–verb, tense, punctuation, British English compliance), **vocabulary & register** (precision, nominalisation, colloquialism), **flow & continuity** (structural coherence, paragraph logic, gap detection, repetition). Produces an annotated edit report with priority action list and overall rating. |
-| `/mod-maker` | Guided design and build of a Claude Code mod (pane, band, spinner restyle, `/command` or tool-call guard): six-phase walkthrough with the user. Every mod it makes is standalone: it can coexist with other mods but never depends on them. Writes a design brief to `wiki-school/examples/`, then scaffolds, tests and validates the mod in `mods/<name>/`. Mods run only in Claude Code (CLI, Desktop Code tab, VS Code), not in claude.ai chats. |
+| `/mod-maker` | Guided design and build of a Claude Code mod (pane, band, spinner restyle, `/command` or tool-call guard): six-phase walkthrough with the user. Every mod it makes is standalone: it can coexist with other mods but never depends on them. Shows the design brief in the chat for approval, then scaffolds, tests and validates the mod in `mods/<name>/`. It does not write to the wiki. Mods run only in Claude Code (CLI, Desktop Code tab, VS Code), not in claude.ai chats. |
 
 ## Writing Style
 

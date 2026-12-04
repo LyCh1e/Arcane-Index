@@ -1,19 +1,6 @@
----
-type: example
-title: "Mod Design: <name>"
-domain: ai-engineering
-status: developing
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags:
-  - claude-code
-  - mods
-  - design
-related:
-  - "[[claude-code-mods]]"
----
-
 # Mod Design: <name>
+
+The headings for the design brief shown in the chat in Phase 5. Not saved as a file.
 
 ## Job Story
 
@@ -74,7 +61,3 @@ Default focus: ___  How it closes: ___
 - [ ] Unit tests with `claude-code/testing`
 - [ ] `claude plugin validate` reviewed with the user
 - [ ] Tried live in: ___
-
-## Lessons
-
-(Filled in after the build.)

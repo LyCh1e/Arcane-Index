@@ -34,12 +34,7 @@ Course notes, papers, books, articles, and any material ingested into this vault
 |[[INF2001-intro-software-engineering\|INF2001 Introduction to Software Engineering]]] | course notes | software-engineering | 2026-05-30 |
 |[[INF2004-embedded-systems-programming\|INF2004 Embedded Systems Programming]]] | course notes | embedded-systems | 2026-05-23 |
 |[[fowler-practical-test-pyramid\|The Practical Test Pyramid — Martin Fowler]]] | article | software-engineering | 2026-05-21 |
-|[[anthropic-mcp-launch-2024\|MCP Launch Announcement — Anthropic]]] | article | ai-engineering | 2026-06-23 |
-|[[mcp-spec-2025-11-25\|MCP Specification Nov 2025]]] | reference | ai-engineering | 2026-06-23 |
-|[[mcp-first-year-2025\|MCP: The First Year — Anthropic]]] | article | ai-engineering | 2026-06-23 |
-|[[anthropic-building-effective-agents\|Building Effective Agents — Anthropic]]] | article | ai-engineering | 2026-06-23 |
 |[[aws-agentic-ai-patterns-2025\|Agentic AI Patterns and Workflows on AWS]]] | reference | ai-engineering | 2026-06-23 |
-|[[anthropic-effective-context-engineering\|Effective Context Engineering — Anthropic]]] | article | ai-engineering | 2026-06-21 |
 |[[acon-context-compression-agents\|Context Compression for AI Agents — Acon]]] | article | ai-engineering | 2026-06-21 |
 |[[factory-ai-compression-evaluation-2025\|LLM Compression Evaluation — Factory AI]]] | article | ai-engineering | 2026-06-21 |
 |[[kv-cache-compression-review-2025\|KV Cache Compression: A Review]]] | article | ai-engineering | 2026-06-21 |
@@ -166,12 +161,7 @@ Course notes, papers, books, articles, and any material ingested into this vault
 
 | Source | Concepts |
 |---|---|
-|[[anthropic-mcp-launch-2024\|MCP Launch — Anthropic]]] |[[mcp-model-context-protocol]]] |
-|[[mcp-spec-2025-11-25\|MCP Spec Nov 2025]]] |[[mcp-model-context-protocol]]],[[mcp-security]]] |
-|[[mcp-first-year-2025\|MCP: The First Year]]] |[[mcp-model-context-protocol]]] |
-|[[anthropic-building-effective-agents\|Building Effective Agents]]] |[[ai-workflows]]],[[ai-workflow-orchestration]]] |
 |[[aws-agentic-ai-patterns-2025\|Agentic AI Patterns — AWS]]] |[[ai-workflows]]],[[ai-workflow-orchestration]]] |
-|[[anthropic-effective-context-engineering\|Effective Context Engineering]]] |[[context-compression-llm]]] |
 |[[acon-context-compression-agents\|Context Compression for Agents]]] |[[context-compression-llm]]],[[kv-cache-compression]]] |
 |[[factory-ai-compression-evaluation-2025\|LLM Compression Evaluation]]] |[[prompt-compression]]],[[kv-cache-compression]]] |
 |[[kv-cache-compression-review-2025\|KV Cache Compression Review]]] |[[kv-cache-compression]]] |

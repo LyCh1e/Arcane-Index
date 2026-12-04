@@ -39,6 +39,16 @@
     },
     "wiki-finance/arguments": {
       "textColor": "#e53935"
+    },
+    "wiki-claude": {
+      "isBold": true,
+      "textColor": "#ffffff"
+    },
+    "wiki-claude/examples": {
+      "textColor": "#8979c3"
+    },
+    "wiki-claude/arguments": {
+      "textColor": "#e53935"
     }
   },
   "presets": {

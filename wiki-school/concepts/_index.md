@@ -46,8 +46,6 @@ tags: [index, concepts]
 |[[ai-workflow-orchestration\|AI Workflow Orchestration Tools]]] | autoresearch | high |
 |[[retrieval-augmented-generation\|Retrieval-Augmented Generation (RAG)]]] | autoresearch | high |
 |[[rag-architectures\|RAG Architectures]]] | autoresearch | high |
-|[[mcp-model-context-protocol\|Model Context Protocol (MCP)]]] | autoresearch | high |
-|[[mcp-security\|MCP Security]]] | autoresearch | high |
 |[[context-compression-llm\|Context Compression for LLMs]]] | autoresearch | high |
 |[[kv-cache-compression\|KV Cache Compression]]] | autoresearch | medium |
 |[[prompt-compression\|Prompt Compression]]] | autoresearch | medium |

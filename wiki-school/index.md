@@ -13,7 +13,8 @@ Master catalogue of the school wiki. Updated on every ingest.
 ## Related wikis
 
 - [[wiki-finance/index|Finance wiki index]] — trading, markets, indicators and other finance material (split out on 2026-11-25)
-- Routing rule: coursework, software, security, blockchain-as-technology and machine learning stay here; finance content goes to `wiki-finance/`.
+- [[wiki-claude/index|Claude wiki index]]: Claude, Claude Code, mods, plugins, skills, MCP and Anthropic's guides (split out on 2026-12-05)
+- Routing rule: coursework, software, security, blockchain-as-technology, machine learning and general AI concepts stay here; finance content goes to `wiki-finance/`; Claude, Claude Code, MCP and Anthropic material goes to `wiki-claude/`. Coursework comes first: a module lab or lecture that uses Claude stays here.
 
 ## Meta
 
@@ -72,16 +73,11 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[overleaf-learn-latex-30min\|Overleaf — Learn LaTeX in 30 Minutes]]] | web-article | academic-writing | 2026-07-12 |
 |[[emonts-latex-best-practices\|Patrick Emonts — LaTeX Best Practices]]] | blog-post | academic-writing | 2026-07-12 |
 |[[acon-context-compression-agents\|ACON: Optimising Context Compression for Long-Horizon LLM Agents]]] | paper | ai-engineering | 2026-06-21 |
-|[[anthropic-effective-context-engineering\|Effective Context Engineering for AI Agents (Anthropic)]]] | article | ai-engineering | 2026-06-21 |
 |[[factory-ai-compression-evaluation-2025\|Evaluating Context Compression for AI Agents (Factory.ai, 2025)]]] | article | ai-engineering | 2026-06-21 |
 |[[kv-cache-compression-review-2025\|KV Cache Compression for Inference Efficiency in LLMs: A Review]]] | paper | ai-engineering | 2026-06-21 |
-|[[anthropic-building-effective-agents\|Building Effective Agents — Anthropic]]] | article | ai-engineering | 2026-06-23 |
 |[[aws-agentic-ai-patterns-2025\|Agentic AI Patterns and Workflows on AWS]]] | reference | ai-engineering | 2026-06-23 |
 |[[humanloop-rag-architectures-2025\|8 RAG Architectures You Should Know — Humanloop]]] | article | ai-engineering | 2026-06-23 |
 |[[pinecone-rag-guide\|Retrieval-Augmented Generation — Pinecone]]] | reference | ai-engineering | 2026-06-23 |
-|[[anthropic-mcp-launch-2024\|Introducing the Model Context Protocol — Anthropic]]] | article | ai-engineering | 2026-06-23 |
-|[[mcp-spec-2025-11-25\|MCP 2025-11-25 Specification Release]]] | article | ai-engineering | 2026-06-23 |
-|[[mcp-first-year-2025\|One Year of MCP — MCP Blog Anniversary Post]]] | article | ai-engineering | 2026-06-23 |
 |[[ICT2216-lecture6-secure-implementation\|ICT2216 Lecture 6 — Secure Software Implementation]]] | course | secure-software-development | 2026-06-25 |
 |[[airbyte-data-mapping-guide\|What is Data Mapping? — Airbyte]]] | article | data-engineering | 2026-06-25 |
 |[[atlan-data-mapping-guide\|What is Data Mapping? Steps, Techniques & More — Atlan]]] | article | data-engineering | 2026-06-25 |
@@ -156,8 +152,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[pdqsort-peters-2021\|Pattern-defeating Quicksort (Peters, 2021)]]] | paper | computer-science | 2026-10-31 |
 |[[vqsort-vectorized-quicksort-2022\|Vectorized and Performance-Portable Quicksort (vqsort)]]] | paper | computer-science | 2026-10-31 |
 |[[sorting-lower-bound-decision-tree\|Sorting Lower Bound Course Materials]]] | lecture-notes | computer-science | 2026-10-31 |
-|[[claude-code-mods-docs\|Claude Code Documentation — Mods (Overview and Reference)]] | documentation | ai-engineering | 2026-12-05 |
-|[[claude-code-mods-announcement\|Customize Claude Code with Mods — Announcement and Coverage]] | article | ai-engineering | 2026-12-05 |
 
 ## Concepts
 
@@ -280,8 +274,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[ai-workflow-orchestration\|AI Workflow Orchestration Tools]]] | ai-engineering | high |
 |[[retrieval-augmented-generation\|Retrieval-Augmented Generation (RAG)]]] | ai-engineering | high |
 |[[rag-architectures\|RAG Architectures]]] | ai-engineering | high |
-|[[mcp-model-context-protocol\|Model Context Protocol (MCP)]]] | ai-engineering | high |
-|[[mcp-security\|MCP Security]]] | ai-engineering | high |
 |[[fido-passkeys-passwordless\|FIDO, Passkeys, and Passwordless Authentication]]] | secure-software-development | high |
 |[[data-mapping\|Data Mapping]]] | data-engineering | high |
 |[[kubernetes\|Kubernetes]]] | devops | high |
@@ -344,7 +336,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[non-comparison-sorting\|Non-Comparison Sorting: Counting, Radix, Bucket]]] | computer-science | medium |
 |[[comparison-sort-lower-bound\|Comparison Sort Lower Bound]]] | computer-science | medium |
 |[[simd-and-parallel-sorting\|SIMD and Parallel Sorting: vqsort and ips4o]]] | computer-science | high |
-|[[claude-code-mods\|Claude Code Mods]] | ai-engineering | medium |
 
 ## Examples
 
@@ -406,7 +397,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[ict3112-frama-c-lab3-pointers-run\|ICT3112 Frama-C Lab 3 Folder — Pointer Examples and Exercises, Run Results]]] | lab | ICT3112 / formal-verification |[[acsl-contract-strength-and-pointer-memory\|ACSL Contracts: Strength and Pointer Memory]]] |
 |[[ict3112-frama-c-lab3-loops-run\|ICT3112 Frama-C Lab 3 — Loops: Run Results and Tested Failure Claims]]] | lab | ICT3112 / formal-verification |[[loop-invariants\|Loop Invariants]]] |
 |[[inf2005-acw3-mod-dav-fs-proppatch-dos\|INF2005 ACW3 — CVE-2026-93546 mod_dav_fs PROPPATCH Worker-Crash DoS]]] | project | INF2005 / cyber-security |[[webdav-proppatch-namespace-overflow\|WebDAV PROPPATCH Namespace Overflow]]] |
-|[[claude-code-mods-reference-set\|Claude Code Mods — Reference Set (savvy-progress, filetree, blast-radius)]] | reference | ai-engineering / claude-code |[[claude-code-mods\|Claude Code Mods]] |
 
 ## Entities
 
@@ -415,7 +405,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[accenture-pte-ltd\|Accenture PTE LTD]]] | company |
 |[[deepseek\|DeepSeek]]] | company |
 |[[llmlingua\|LLMLingua]]] | tool |
-|[[agentic-ai-foundation-aaif\|Agentic AI Foundation (AAIF)]]] | organisation |
 |[[graphrag-microsoft\|GraphRAG (Microsoft Research)]]] | tool |
 
 ## Learning
@@ -472,7 +461,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[rest-api-cross-stack\|REST APIs Across the Full Stack: Android ↔ Express ↔ HTTP]]] | mobile-development / web-development | established |
 |[[research-blockchain-technology\|Research: Blockchain Technology]]] | blockchain | developing |
 |[[research-context-compression-llm\|Research: Context Compression of Chats with LLMs]]] | ai-engineering | developing |
-|[[research-mcp-servers\|Research: MCP Servers (Model Context Protocol)]]] | ai-engineering | developing |
 |[[research-ai-workflows\|Research: AI Workflows]]] | ai-engineering | developing |
 |[[research-rag\|Research: Retrieval-Augmented Generation (RAG)]]] | ai-engineering | developing |
 |[[research-data-mapping\|Research: Data Mapping]]] | data-engineering | developing |
@@ -491,7 +479,6 @@ Master catalogue of the school wiki. Updated on every ingest.
 |[[research-distributed-ledger-technology\|Research: Distributed Ledger Technology]]] | blockchain | established |
 |[[research-hedera-network\|Research: Hedera Network]]] | blockchain | established |
 |[[research-sorting-algorithms\|Research: Sorting Algorithms]]] | computer-science | developing |
-|[[research-claude-code-mods\|Research: Claude Code Mods]] | ai-engineering | developing |
 
 ## Gaps
 

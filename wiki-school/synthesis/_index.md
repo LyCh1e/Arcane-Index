@@ -1,4 +1,4 @@
-﻿---
+---
 type: index
 status: established
 title: "Synthesis Index"
@@ -22,7 +22,6 @@ Evolving "state of my understanding" pages — where disparate concepts, sources
 |[[rest-api-cross-stack\|REST APIs Across the Full Stack: Android ↔ Express ↔ HTTP]]] | mobile-development / web-development | 2026-05-15 | established |
 |[[research-blockchain-technology\|Research: Blockchain Technology]]] | blockchain | 2026-06-12 | developing |
 |[[research-context-compression-llm\|Research: Context Compression of Chats with LLMs]]] | ai-engineering | 2026-06-21 | developing |
-|[[research-mcp-servers\|Research: MCP Servers (Model Context Protocol)]]] | ai-engineering | 2026-06-23 | developing |
 |[[research-rag\|Research: Retrieval-Augmented Generation (RAG)]]] | ai-engineering | 2026-06-23 | developing |
 |[[research-ai-workflows\|Research: AI Workflows]]] | ai-engineering | 2026-06-23 | developing |
 |[[research-data-mapping\|Research: Data Mapping]]] | data-engineering | 2026-06-25 | developing |
