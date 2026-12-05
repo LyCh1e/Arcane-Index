@@ -13,7 +13,7 @@ tags:
   - stop-loss
   - risk-management
 created: 2026-11-19
-updated: 2026-11-24
+updated: 2026-12-05
 status: developing
 related:
   - "[[candlestick-charts-and-patterns]]"
@@ -66,3 +66,8 @@ The [[stock-prediction-neural-network]] already computes 12 indicators as model 
 - [[ema-9-20-200-roles]] — what the 9, 20 and 200 EMAs show
 - [[moving-average-trading-evidence]] — what backtests say about moving-average rules
 - [[research-emas-in-trading]] — research summary
+- [[simple-moving-average]] — SMA formula, lag and uses
+- [[bollinger-bands]] — full Bollinger Band page with %B, BandWidth, squeeze and evidence
+- [[donchian-channels]] — Donchian channels and the Turtle breakout systems (ATR-based N sizing)
+- [[volume-indicators]] — OBV, A/D Line, CMF, MFI and VWAP
+- [[research-sma-bollinger-donchian-volume]] — research summary for those four

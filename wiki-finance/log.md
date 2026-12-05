@@ -2,13 +2,22 @@
 type: meta
 status: established
 title: "Finance Operation Log"
-updated: 2026-11-25
+updated: 2026-12-05
 tags: [meta, log, finance]
 ---
 
 # Finance Operation Log
 
 Chronological record of finance wiki operations. Append-only; new entries go at the TOP. Entries before 2026-11-25 were ported from the school wiki log.
+
+## [2026-12-05] autoresearch | SMA, Bollinger Bands, Donchian Channels and volume indicators
+
+- Rounds: 3
+- Sources found: 7 source pages (about 20 pages read or skimmed across 10 searches and 11 fetches)
+- Pages created: [[concepts/simple-moving-average]], [[concepts/bollinger-bands]], [[concepts/donchian-channels]], [[concepts/volume-indicators]], [[entities/john-bollinger]], [[entities/richard-donchian]], [[sources/indicator-reference-definitions-2026-12-05]], [[sources/turtle-rules-and-donchian-history]], [[sources/irwin-brorsen-1985-donchian-system]], [[sources/kurth-et-al-2026-is-trend-still-your-friend]], [[sources/lento-gradojevic-wright-2007-bollinger-bands]], [[sources/ni-et-al-2020-bollinger-bands-taiwan-50]], [[sources/wang-et-al-2015-technical-rules-chinese-market]]
+- Pages updated: [[concepts/technical-indicators-and-risk-sizing]] (See also), `wiki-finance/index.md`, `wiki-finance/hot.md`
+- Synthesis: [[synthesis/research-sma-bollinger-donchian-volume]]
+- Key finding: The four tools cover trend, volatility, breakout and participation; their definitions are settled, but costed evidence for profits is weak and has decayed, with slow trend signals surviving better than fast ones and volume indicators barely tested.
 
 ## [2026-11-25] restructure | Split finance content out of the school wiki
 
