@@ -14,6 +14,7 @@ Master catalogue of the finance and trading wiki. Updated on every finance inges
 
 - [[wiki-education/index|Education wiki index]] — coursework, software engineering, security, blockchain, machine learning and everything else
 - [[wiki-claude/index|Claude wiki index]]: Claude, Claude Code, mods, plugins, skills, MCP and Anthropic's guides
+- [[wiki-job-interview/index|Job interview wiki index]]: technical assessments, aptitude tests and interview preparation
 - Routing rule: anything about markets, trading, instruments, indicators, investing or personal finance is filed here; Claude, Claude Code, MCP and Anthropic material is filed in `wiki-claude/`; everything else is filed in `wiki-education/`.
 
 ## Meta

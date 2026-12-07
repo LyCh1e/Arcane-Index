@@ -10,6 +10,10 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2026-12-07] link | Job interview wiki added
+
+- Added a link to [[wiki-job-interview/index|the job interview wiki]] under Related wikis in this wiki's index
+
 ## [2026-12-05] reorganise | wiki-school renamed to wiki-education
 
 - The folder `wiki-school/` is now `wiki-education/`. Every path and link that named it was updated across the vault, including past entries in this log; only the folder name changed in those entries.

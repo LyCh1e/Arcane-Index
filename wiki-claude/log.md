@@ -10,6 +10,10 @@ tags: [meta, log, claude]
 
 Chronological record of all Claude wiki operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2026-12-07] link | Job interview wiki added
+
+- Added a link to [[wiki-job-interview/index|the job interview wiki]] under Related wikis in this wiki's index
+
 ## [2026-12-05] reorganise | Claude wiki created
 
 - Created `wiki-claude/` with the same folder layout as `wiki-education/` and `wiki-finance/`

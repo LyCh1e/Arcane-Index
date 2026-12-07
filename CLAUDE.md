@@ -17,6 +17,7 @@ raw/                source documents — immutable, Claude reads but never modif
 wiki-education/        Claude-generated knowledge base — coursework, software, security, blockchain, ML
 wiki-finance/       Claude-generated knowledge base — trading, markets, indicators, personal finance
 wiki-claude/        Claude-generated knowledge base — Claude, Claude Code, mods, plugins, skills, MCP, Anthropic guides
+wiki-job-interview/ Claude-generated knowledge base — technical assessments, aptitude tests, interview preparation
 mods/               Claude Code mods (local marketplace `arcane-index-mods`)
   concepts/         deep concept and theory pages
   sources/          source index pages (one per ingested file)
@@ -33,12 +34,13 @@ _templates/         Obsidian Templater templates
 _attachments/       images and PDFs referenced by wiki pages
 ```
 
-## Two Wikis: Routing Rule
+## Four Wikis: Routing Rule
 
-The vault holds three separate wikis with an identical folder layout (`concepts/`, `sources/`, `examples/`, `learning/`, `synthesis/`, `areas/`, `resources/`, `entities/`, `gaps/`, `arguments/`, plus `index.md`, `hot.md`, `log.md`). They cross-link through their `index.md` files.
+The vault holds four separate wikis with an identical folder layout (`concepts/`, `sources/`, `examples/`, `learning/`, `synthesis/`, `areas/`, `resources/`, `entities/`, `gaps/`, `arguments/`, plus `index.md`, `hot.md`, `log.md`). They cross-link through their `index.md` files.
 
 - **Finance, trading, markets, instruments, indicators, investing** → `wiki-finance/`
 - **Claude, Claude Code, mods, plugins, skills, settings hooks, MCP, Anthropic's products and guides** → `wiki-claude/`
+- **Job applications, interview preparation, online assessments, aptitude tests, practice question sets** → `wiki-job-interview/`
 - **Everything else (coursework, software, security, general AI and LLM concepts, blockchain as technology)** → `wiki-education/`
 - **Overlaps:** coursework comes first. A module lecture, lab or assignment that uses Claude stays in `wiki-education/` and links to the relevant `wiki-claude/` pages.
 
@@ -75,7 +77,7 @@ in the command prompt so that you can access it via a local host server.
 
 ### Reading from the wiki
 When you need context not in this project:
-1. Read `wiki-education/hot.md` (coursework and software), `wiki-finance/hot.md` (finance) or `wiki-claude/hot.md` (Claude, Claude Code, MCP) first — recent context, ~500 words
+1. Read `wiki-education/hot.md` (coursework and software), `wiki-finance/hot.md` (finance), `wiki-claude/hot.md` (Claude, Claude Code, MCP) or `wiki-job-interview/hot.md` (interviews and assessments) first — recent context, ~500 words
 2. If not enough, read that wiki's `index.md` for the full catalogue
 3. Drill into `<wiki>/concepts/<page>.md` for specifics
 4. With the information found try to solve what the user is asking for

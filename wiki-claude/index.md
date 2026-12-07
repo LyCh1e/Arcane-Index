@@ -14,6 +14,7 @@ Master catalogue of the Claude wiki: Claude and Claude Code, mods, plugins and s
 
 - [[wiki-education/index|Education wiki index]]: coursework, software engineering, security, blockchain, machine learning and general AI concepts
 - [[wiki-finance/index|Finance wiki index]]: trading, markets, indicators, investing and personal finance
+- [[wiki-job-interview/index|Job interview wiki index]]: technical assessments, aptitude tests and interview preparation
 - Routing rule: anything about Claude, Claude Code, mods, plugins, skills, MCP or Anthropic's products and guidance is filed here. Coursework comes first: a module lab or lecture that uses Claude stays in `wiki-education/` and links here. General AI and LLM concepts (RAG, context compression, prompt injection, agent frameworks) stay in `wiki-education/`.
 
 ## Meta

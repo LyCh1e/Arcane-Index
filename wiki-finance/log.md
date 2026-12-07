@@ -10,6 +10,10 @@ tags: [meta, log, finance]
 
 Chronological record of finance wiki operations. Append-only; new entries go at the TOP. Entries before 2026-11-25 were ported from the school wiki log.
 
+## [2026-12-07] link | Job interview wiki added
+
+- Added a link to [[wiki-job-interview/index|the job interview wiki]] under Related wikis in this wiki's index
+
 ## [2026-12-05] autoresearch | SMA, Bollinger Bands, Donchian Channels and volume indicators
 
 - Rounds: 3

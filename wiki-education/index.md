@@ -14,6 +14,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 
 - [[wiki-finance/index|Finance wiki index]] — trading, markets, indicators and other finance material (split out on 2026-11-25)
 - [[wiki-claude/index|Claude wiki index]]: Claude, Claude Code, mods, plugins, skills, MCP and Anthropic's guides (split out on 2026-12-05)
+- [[wiki-job-interview/index|Job interview wiki index]]: technical assessments, aptitude tests and interview preparation
 - Routing rule: coursework, software, security, blockchain-as-technology, machine learning and general AI concepts stay here; finance content goes to `wiki-finance/`; Claude, Claude Code, MCP and Anthropic material goes to `wiki-claude/`. Coursework comes first: a module lab or lecture that uses Claude stays here.
 
 ## Meta
