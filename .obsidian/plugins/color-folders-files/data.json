@@ -49,6 +49,16 @@
     },
     "wiki-claude/arguments": {
       "textColor": "#e53935"
+    },
+    "wiki-job-interview": {
+      "isBold": true,
+      "textColor": "#ffffff"
+    },
+    "wiki-job-interview/examples": {
+      "textColor": "#8979c3"
+    },
+    "wiki-job-interview/arguments": {
+      "textColor": "#e53935"
     }
   },
   "presets": {
