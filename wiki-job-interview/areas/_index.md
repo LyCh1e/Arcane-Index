@@ -10,3 +10,4 @@
 | [[coding-problems\|Coding Problems]] | coding-problems |
 | [[data-science\|Data Science and ML]] | data-science |
 | [[security-testing\|Security and Testing]] | security-testing |
+| [[company-research\|Company Research]] | company-research |

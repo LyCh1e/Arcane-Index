@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Job Interview Wiki Index"
-updated: 2026-12-07
+updated: 2026-12-12
 tags: [meta, index, job-interview]
 ---
 
@@ -25,18 +25,35 @@ Master catalogue of the job interview wiki: technical assessments, aptitude test
 
 ## Areas
 
-- [[aptitude]] · [[web]] · [[database]] · [[programming]] · [[dsa]] · [[coding-problems]] · [[data-science]] · [[security-testing]]
+- [[aptitude]] · [[web]] · [[database]] · [[programming]] · [[dsa]] · [[coding-problems]] · [[data-science]] · [[security-testing]] · [[company-research]]
 
 ## Sources
 - [[Technical Assessment Practice Set 2026-12-07]]
+- [[AUMOVIO FY2025 Results Press Release]]
+- [[AUMOVIO Q3 2026 Results]]
+- [[EDB NTU AUMOVIO Corporate Lab Phase 2 Release]]
+- [[Continental Automotive Singapore R&D Expansions 2012-2018]]
+- [[AUMOVIO R&D Restructuring January 2026]]
+- [[Glassdoor Continental Singapore Interview Reviews]]
+- [[AUMOVIO Careers and Values Pages]]
+- [[AUMOVIO Software and Cloud Products]]
+- [[AUMOVIO Order Wins and News 2026]]
 
 ## Synthesis
 - [[Assessment Traps and Patterns]]
+- [[Research AUMOVIO Singapore and Germany]]
 
 ## Learning
 - [[Job Interview Study Notes]]
+- [[AUMOVIO Interview Preparation]]
 
 ## Entities
+- [[AUMOVIO]]
+- [[AUMOVIO Germany]]
+- [[AUMOVIO Singapore]]
+- [[AUMOVIO-NTU Corporate Lab]]
+- [[Continental AG]]
+- [[Elektrobit]]
 - [[HackerEarth]]
 - [[Qlik Sense]]
 - [[Tableau]]
@@ -66,6 +83,9 @@ Master catalogue of the job interview wiki: technical assessments, aptitude test
 - [[REST API Fundamentals]]
 - [[SQL Permissions Joins and Window Functions]]
 - [[Security and Test Automation]]
+- [[Software-Defined Vehicle]]
+- [[Zone Control Units and Server-Zone Architecture]]
+- [[Digital Key and CCC Standard]]
 - [[Sorting Algorithms]]
 - [[Tabular ML Pipeline]]
 - [[Tree Hashing for Unique Subtrees]]

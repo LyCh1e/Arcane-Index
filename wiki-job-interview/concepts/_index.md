@@ -10,6 +10,7 @@
 | Coding Problems | 3 |
 | Data Science and ML | 5 |
 | Security and Testing | 1 |
+| Company Research | 3 |
 
 ## Aptitude
 
@@ -61,3 +62,9 @@
 ## Security and Testing
 
 - [[Security and Test Automation]]
+
+## Company Research
+
+- [[Software-Defined Vehicle]]
+- [[Zone Control Units and Server-Zone Architecture]]
+- [[Digital Key and CCC Standard]]

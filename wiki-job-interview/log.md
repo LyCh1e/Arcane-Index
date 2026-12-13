@@ -1,12 +1,27 @@
 ---
 title: "Job Interview Operation Log"
-updated: 2026-12-07
+updated: 2026-12-12
 tags: [meta, log, job-interview]
 ---
 
 # Operation Log (Job Interview)
 
 Chronological record of all job interview wiki operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-12] autoresearch | AUMOVIO round 2: culture, software products, latest news
+
+- Rounds: 1 (follow-up to the 2026-12-10 research)
+- Pages created: [[AUMOVIO Careers and Values Pages]], [[AUMOVIO Software and Cloud Products]], [[AUMOVIO Order Wins and News 2026]], [[Zone Control Units and Server-Zone Architecture]], [[Digital Key and CCC Standard]], [[Elektrobit]]
+- Pages updated: [[AUMOVIO]], [[AUMOVIO Interview Preparation]], [[Research AUMOVIO Singapore and Germany]], [[company-research]]
+- Key finding: AUMOVIO's app-development work is visible in the CoSmA digital key (phone wallet plus SaaS backend) and its AWS development platform; it announced over €3 bn of zone control unit orders on 10 December 2026.
+
+## [2026-12-10] autoresearch | AUMOVIO Singapore and Germany
+
+- Rounds: 2
+- Sources found: 6 source pages (from ~40 search results and 3 fetched pages)
+- Pages created: [[AUMOVIO]], [[AUMOVIO Singapore]], [[AUMOVIO Germany]], [[AUMOVIO-NTU Corporate Lab]], [[Continental AG]], [[Software-Defined Vehicle]], [[AUMOVIO Interview Preparation]], [[company-research]], [[AUMOVIO FY2025 Results Press Release]], [[AUMOVIO Q3 2026 Results]], [[EDB NTU AUMOVIO Corporate Lab Phase 2 Release]], [[Continental Automotive Singapore R&D Expansions 2012-2018]], [[AUMOVIO R&D Restructuring January 2026]], [[Glassdoor Continental Singapore Interview Reviews]]
+- Synthesis: [[Research AUMOVIO Singapore and Germany]]
+- Key finding: AUMOVIO is raising margins through cost cuts while sales fall; the 2026 R&D job cuts include both Singapore and Germany, yet Singapore still posts AI, LLM and robotics internships.
 
 ## [2026-12-07] reorganise | Added to the Arcane-Index vault as `wiki-job-interview/`
 
