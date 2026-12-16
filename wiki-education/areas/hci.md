@@ -4,7 +4,7 @@ status: established
 title: "Human-Computer Interaction"
 domain: hci
 source: [[sources/INF2002-human-computer-interaction]]
-updated: 2026-05-15
+updated: 2026-12-16
 tags: [area, hci]
 ---
 
@@ -26,6 +26,7 @@ The study of how people interact with computer systems and how to design interfa
 |------|---------------|
 |[[hci-fundamentals\|HCI Fundamentals]]] | Norman's Seven Stages of Action, Gulf of Execution/Evaluation, affordances, signifiers, feedback, conceptual models; Gestalt principles (proximity, similarity, closure, figure/ground); Fitts' Law (movement time); colour theory; typography; WCAG accessibility guidelines |
 |[[needfinding-and-task-analysis\|Needfinding & Task Analysis]]] | Needfinding methods (interviews, surveys, observation, contextual enquiry, diary studies), affinity diagramming, personas, scenarios, task analysis (HTA — Hierarchical Task Analysis), storyboarding; low-fi vs high-fi prototyping; usability evaluation (heuristic evaluation, cognitive walkthrough, A/B testing, think-aloud protocols) |
+| [[ui-animation-principles\|UI Animation Principles]] | Motion as feedback: when to animate, how fast, and how to respect reduced-motion settings |
 
 ---
 

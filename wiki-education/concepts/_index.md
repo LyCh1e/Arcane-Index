@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Concepts Index"
-updated: 2026-06-25
+updated: 2026-12-16
 tags: [index, concepts]
 ---
 
@@ -21,7 +21,7 @@ tags: [index, concepts]
 | Secure Software Development | 8 |
 | Computer Architecture | 3 |
 | Operating Systems | 5 |
-| Web Development | 5 |
+| Web Development | 7 |
 | Mobile Development | 2 |
 | HCI | 2 |
 | Agile Project Management | 1 |
@@ -186,6 +186,8 @@ tags: [index, concepts]
 |[[javascript-fundamentals\|JavaScript Fundamentals]]] | INF1005 | high |
 |[[server-side-web-development\|Server-Side Web Development (PHP, Node.js, Databases)]]] | INF1005 | high |
 |[[web-security-and-devops\|Web Security and DevOps]]] | INF1005 | high |
+| [[component-library-distribution-models\|Component Library Distribution Models]] | shadcn/ui, Radix Themes | medium |
+| [[ui-animation-principles\|UI Animation Principles]] | Emil Kowalski's skills, Base UI | medium |
 |[[nginx-reverse-proxy-and-tls\|Nginx Reverse Proxy and TLS]]] | ICT2216 | medium |
 
 **Synthesis**:[[web-security-ssdlc-bridge\|Attack Patterns ↔ SSDLC Process]]] ·[[rest-api-cross-stack\|REST API Cross-Stack]]]

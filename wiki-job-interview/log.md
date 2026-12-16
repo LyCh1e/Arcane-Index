@@ -1,12 +1,19 @@
 ---
 title: "Job Interview Operation Log"
-updated: 2026-12-12
+updated: 2026-12-16
 tags: [meta, log, job-interview]
 ---
 
 # Operation Log (Job Interview)
 
 Chronological record of all job interview wiki operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-16] autoresearch | DBS Bank technology internship
+
+- Rounds: 2
+- Pages created: [[DBS Bank]], [[DBS Financial Results 2025-2026]], [[DBS AI and Technology Strategy]], [[DBS PRIDE Values]], [[DBS Technology Resilience 2023 Outages]], [[DBS Technology Internship and Interview Reviews]], [[DBS Interview Preparation]]
+- Synthesis: [[Research DBS Bank Technology Internship]]
+- Key finding: DBS runs technology like a tech company (microservices, 2,000+ AI models, "AI-enabled bank with a heart") but has put resilience first since the 2023 outages; WMT and GFM use Java Spring Boot, React and REST, which matches the user's internship.
 
 ## [2026-12-12] autoresearch | AUMOVIO round 2: culture, software products, latest news
 

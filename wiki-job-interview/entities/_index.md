@@ -10,3 +10,4 @@
 - [[AUMOVIO-NTU Corporate Lab]]
 - [[Continental AG]]
 - [[Elektrobit]]
+- [[DBS Bank]]

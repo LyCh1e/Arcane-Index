@@ -4,7 +4,7 @@ status: established
 title: "Web Development"
 domain: web-development
 source: [[sources/INF1005-web-systems-technologies]]
-updated: 2026-05-14
+updated: 2026-12-16
 tags: [area, web-development]
 ---
 
@@ -31,6 +31,8 @@ The full web stack from network fundamentals to modern frameworks. The Internet 
 |[[javascript-fundamentals\|JavaScript Fundamentals]]] | Types, closures, DOM, events, async/await, Fetch API, ES6 modules, browser APIs |
 |[[server-side-web-development\|Server-Side Development]]] | PHP, LAMP stack, MySQL/PDO, Node.js, Express, REST API, WebSockets, NoSQL |
 |[[web-security-and-devops\|Web Security & DevOps]]] | CIA/STRIDE, XSS/SQLi/CSRF defences, TLS, bcrypt, CI/CD, hosting, DNS records |
+| [[component-library-distribution-models\|Component Library Distribution Models]] | Headless, packaged and open-code libraries; [[shadcn-ui]] compared with [[radix-themes]] |
+| [[ui-animation-principles\|UI Animation Principles]] | When to animate, easing, duration, performance and reduced motion; tools include [[base-ui]], [[magic-ui]] and [[number-flow]] |
 
 ---
 

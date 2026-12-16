@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Sources Index"
-updated: 2026-11-27
+updated: 2026-12-16
 tags: [index, sources]
 ---
 
@@ -69,6 +69,11 @@ Course notes, papers, books, articles, and any material ingested into this vault
 |[[inf2005-csf-digital-forensics\|INF2005 CSF — System and Network Forensics]]] | lecture-notes | cyber-security | 2026-11-02 |
 |[[inf2005-csf-iot-security\|INF2005 CSF — IoT Security: Introduction to Attack and Exploits]]] | lecture-notes | cyber-security | 2026-11-13 |
 |[[inf2005-week10-tutorial-scanning-packet-analysis\|INF2005 Week 10 Tutorial — Network Scanning and Packet Analysis]]] | tutorial | cyber-security | 2026-11-22 |
+| [[shadcn-ui-repository\|shadcn/ui Repository]] | repository | web-development | 2026-12-16 |
+| [[radix-themes-repository\|Radix Themes Repository]] | repository | web-development | 2026-12-16 |
+| [[base-ui-repository\|Base UI Repository]] | repository | web-development | 2026-12-16 |
+| [[magic-ui-repository\|Magic UI Repository]] | repository | web-development | 2026-12-16 |
+| [[number-flow-repository\|NumberFlow Repository]] | repository | web-development | 2026-12-16 |
 
 ## By Domain
 

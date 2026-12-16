@@ -2,13 +2,31 @@
 type: meta
 status: established
 title: "Operation Log"
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [meta, log]
 ---
 
 # Operation Log
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-16] ingest | Base UI, Magic UI, NumberFlow and Emil Kowalski's skills
+
+- Sources: `raw/articles/base-ui-repository-2026-12-16.md`, `raw/articles/magic-ui-repository-2026-12-16.md`, `raw/articles/number-flow-repository-2026-12-16.md`, `raw/articles/emil-kowalski-skills-repository-2026-12-16.md`
+- Summaries: [[base-ui-repository]], [[magic-ui-repository]], [[number-flow-repository]]; in the Claude wiki, [[emil-kowalski-skills-repository]]
+- Pages created: [[base-ui]], [[magic-ui]], [[number-flow]], [[ui-animation-principles]]; in the Claude wiki, [[emil-kowalski-design-skills]]
+- Pages updated: [[component-library-distribution-models]], [[shadcn-ui]], [[web-development]], [[hci]], the index and the sub-indexes
+- Key insight: decide whether something should animate from how often it is seen, before choosing an easing or a duration.
+- Study notes: no tracked module matched; unchanged.
+
+## [2026-12-16] ingest | shadcn/ui and Radix Themes repositories
+
+- Sources: `raw/articles/shadcn-ui-repository-2026-12-16.md`, `raw/articles/radix-themes-repository-2026-12-16.md`
+- Summaries: [[shadcn-ui-repository]], [[radix-themes-repository]]
+- Pages created: [[shadcn-ui]], [[radix-themes]], [[component-library-distribution-models]]; in the Claude wiki, [[ui-library-claude-skills]]
+- Pages updated: [[web-development]], the index and the sources, concepts, resources and areas sub-indexes
+- Key insight: Radix Themes ships finished components as a package, while shadcn/ui copies the source into the project and has used Base UI by default since July 2026.
+- Study notes: no tracked module matched; unchanged.
 
 ## [2026-12-07] link | Job interview wiki added
 

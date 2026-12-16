@@ -2,13 +2,25 @@
 type: meta
 status: established
 title: "Hot Cache"
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [meta, hot-cache]
 ---
 
 # Recent Context
 
 ## Last Updated
+
+2026-12-16 (ingest). **Base UI, Magic UI and NumberFlow ingested, with Emil Kowalski's animation rules.** New: [[base-ui]], [[magic-ui]], [[number-flow]], [[ui-animation-principles]] and three source pages. Updated: [[component-library-distribution-models]], [[shadcn-ui]].
+
+**Key points:** Base UI is unstyled and is the default foundation of shadcn/ui; Magic UI is a shadcn registry for landing pages; NumberFlow animates numbers formatted with `Intl.NumberFormat`. Do not animate keyboard actions or anything seen 100 times a day, use `ease-out` for entrances, and keep most interface motion under 300 ms.
+
+## Previous Session
+
+2026-12-16 (ingest). **shadcn/ui and Radix Themes ingested.** New: [[shadcn-ui-repository]], [[radix-themes-repository]], [[shadcn-ui]], [[radix-themes]], [[component-library-distribution-models]]. Updated: [[web-development]].
+
+**Key points:** Radix Themes is an npm package themed through one `Theme` provider; shadcn/ui copies Tailwind-styled source into the project. shadcn/ui has used Base UI by default since 2 July 2026, and `-b radix` selects Radix. Base UI uses `render` where Radix uses `asChild`. The Claude skills are described in [[ui-library-claude-skills]].
+
+## Previous Session
 
 2026-12-05 (reorganise). **This wiki was renamed from `wiki-school/` to `wiki-education/`.** All paths and links were updated. The routing is unchanged: coursework, software, security, blockchain as technology, machine learning and general AI concepts are filed here.
 

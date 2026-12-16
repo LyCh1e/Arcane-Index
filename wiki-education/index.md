@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Education Wiki Index"
-updated: 2026-11-27
+updated: 2026-12-16
 tags: [meta, index]
 ---
 
@@ -153,6 +153,11 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[pdqsort-peters-2021\|Pattern-defeating Quicksort (Peters, 2021)]]] | paper | computer-science | 2026-10-31 |
 |[[vqsort-vectorized-quicksort-2022\|Vectorized and Performance-Portable Quicksort (vqsort)]]] | paper | computer-science | 2026-10-31 |
 |[[sorting-lower-bound-decision-tree\|Sorting Lower Bound Course Materials]]] | lecture-notes | computer-science | 2026-10-31 |
+| [[shadcn-ui-repository\|shadcn/ui Repository]] | repository | web-development | 2026-12-16 |
+| [[radix-themes-repository\|Radix Themes Repository]] | repository | web-development | 2026-12-16 |
+| [[base-ui-repository\|Base UI Repository]] | repository | web-development | 2026-12-16 |
+| [[magic-ui-repository\|Magic UI Repository]] | repository | web-development | 2026-12-16 |
+| [[number-flow-repository\|NumberFlow Repository]] | repository | web-development | 2026-12-16 |
 
 ## Concepts
 
@@ -337,6 +342,8 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[non-comparison-sorting\|Non-Comparison Sorting: Counting, Radix, Bucket]]] | computer-science | medium |
 |[[comparison-sort-lower-bound\|Comparison Sort Lower Bound]]] | computer-science | medium |
 |[[simd-and-parallel-sorting\|SIMD and Parallel Sorting: vqsort and ips4o]]] | computer-science | high |
+| [[component-library-distribution-models\|Component Library Distribution Models]] | web-development | medium |
+| [[ui-animation-principles\|UI Animation Principles]] | web-development | medium |
 
 ## Examples
 
@@ -504,5 +511,10 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[frama-c\|Frama-C (WP plugin) and ACSL]]] | tool |
 |[[fake-indexeddb\|fake-indexeddb]]] | tool |
 |[[hoare-logic-workbench\|Hoare Logic Workbench — davidsanan.github.io/Hoare-Logic]]] | interactive tool |
+| [[shadcn-ui\|shadcn/ui]] | tool |
+| [[radix-themes\|Radix Themes]] | tool |
+| [[base-ui\|Base UI]] | tool |
+| [[magic-ui\|Magic UI]] | tool |
+| [[number-flow\|NumberFlow]] | tool |
 
 - [[agent-verification-loop-unguarded-paths]] — learning, ICT3112 A2 (2026-11-26)

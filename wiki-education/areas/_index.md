@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Areas Index"
-updated: 2026-05-24
+updated: 2026-12-16
 tags: [index, areas]
 ---
 
@@ -20,7 +20,7 @@ Domain overview pages — one per academic discipline or knowledge area. Each ar
 |[[secure-software-development\|Secure Software Development]]] | 5 | ICT2216 | 2026-05-15 |
 |[[computer-architecture\|Computer Architecture]]] | 3 | ICT1011 | 2026-05-15 |
 |[[operating-systems\|Operating Systems]]] | 5 | ICT1012 | 2026-05-14 |
-|[[web-development\|Web Development]]] | 5 | INF1005 | 2026-05-14 |
+|[[web-development\|Web Development]]] | 7 | INF1005, shadcn/ui, Radix Themes, Base UI, Magic UI, NumberFlow | 2026-12-16 |
 |[[mobile-development\|Mobile Development]]] | 3 | INF2007, INF1009 | 2026-05-15 |
 |[[hci\|Human-Computer Interaction]]] | 2 | INF2002 | 2026-05-15 |
 |[[agile-project-management\|Agile Project Management]]] | 1 | Scrum Guide 2020 | 2026-05-21 |

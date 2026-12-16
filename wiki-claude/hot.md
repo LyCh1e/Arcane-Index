@@ -2,13 +2,21 @@
 type: meta
 status: established
 title: "Claude Hot Cache"
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [meta, hot-cache, claude]
 ---
 
 # Recent Context (Claude)
 
 ## Last Updated
+
+2026-12-16 (skills). **Twenty-five more skills were added to `skills/`:** 22 from Emil Kowalski (see [[emil-kowalski-design-skills]]; start with `/ask-emil`), the official `magic-ui`, and `base-ui` and `number-flow`, which were written for this vault. Library skills are listed in [[ui-library-claude-skills]].
+
+## Previous Session
+
+2026-12-16 (skills). **Three user interface skills were added to `skills/`:** `shadcn` and `migrate-radix-to-base` (official, from `shadcn-ui/ui`) and `radix-themes` (written for this vault). See [[ui-library-claude-skills]]. Loading `shadcn` in Claude Code runs `npx shadcn@latest info --json`. The shadcn MCP server is set up per project with `npx shadcn@latest mcp init --client claude`, not in this vault.
+
+## Previous Session
 
 2026-12-05 (reorganise). **The Claude wiki was created.** Fourteen pages moved here from `wiki-education/`: the Claude Code mods set ([[research-claude-code-mods]], [[claude-code-mods]], [[claude-code-mods-reference-set]], [[claude-code-mods-docs]], [[claude-code-mods-announcement]]), the MCP set ([[research-mcp-servers]], [[mcp-model-context-protocol]], [[mcp-security]], [[mcp-spec-2025-11-25]], [[mcp-first-year-2025]], [[anthropic-mcp-launch-2024]], [[agentic-ai-foundation-aaif]]) and Anthropic's agent guides ([[anthropic-building-effective-agents]], [[anthropic-effective-context-engineering]]).
 

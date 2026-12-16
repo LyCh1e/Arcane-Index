@@ -40,6 +40,13 @@ bash bin/setup-multi-agent.sh
 | `critique` | /critique, critique this, find flaws in, review my reasoning, pick this apart |
 | `steelman` | /steelman, steelman this, devil's advocate, strongest opposing view, argue against this |
 | `track-belief` | /track-belief, track my belief, snapshot my position, I've changed my mind on, show belief history |
+| `shadcn` | shadcn/ui, components.json, add a component, presets, registries |
+| `migrate-radix-to-base` | migrate from Radix, move to Base UI |
+| `radix-themes` | Radix Themes, @radix-ui/themes |
+| `base-ui` | Base UI, @base-ui/react |
+| `magic-ui` | Magic UI, @magicui components |
+| `number-flow` | NumberFlow, animated numbers |
+| `ask-emil` | which animation or interface-polish skill to use (22 skills by Emil Kowalski) |
 
 ## Key Conventions
 

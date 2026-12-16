@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Job Interview Wiki Index"
-updated: 2026-12-12
+updated: 2026-12-16
 tags: [meta, index, job-interview]
 ---
 
@@ -38,14 +38,21 @@ Master catalogue of the job interview wiki: technical assessments, aptitude test
 - [[AUMOVIO Careers and Values Pages]]
 - [[AUMOVIO Software and Cloud Products]]
 - [[AUMOVIO Order Wins and News 2026]]
+- [[DBS Financial Results 2025-2026]]
+- [[DBS AI and Technology Strategy]]
+- [[DBS PRIDE Values]]
+- [[DBS Technology Resilience 2023 Outages]]
+- [[DBS Technology Internship and Interview Reviews]]
 
 ## Synthesis
 - [[Assessment Traps and Patterns]]
 - [[Research AUMOVIO Singapore and Germany]]
+- [[Research DBS Bank Technology Internship]]
 
 ## Learning
 - [[Job Interview Study Notes]]
 - [[AUMOVIO Interview Preparation]]
+- [[DBS Interview Preparation]]
 
 ## Entities
 - [[AUMOVIO]]
@@ -53,6 +60,7 @@ Master catalogue of the job interview wiki: technical assessments, aptitude test
 - [[AUMOVIO Singapore]]
 - [[AUMOVIO-NTU Corporate Lab]]
 - [[Continental AG]]
+- [[DBS Bank]]
 - [[Elektrobit]]
 - [[HackerEarth]]
 - [[Qlik Sense]]

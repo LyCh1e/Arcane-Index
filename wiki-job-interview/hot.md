@@ -2,13 +2,15 @@
 type: meta
 status: established
 title: "Job Interview Hot Cache"
-updated: 2026-12-12
+updated: 2026-12-16
 tags: [meta, hot-cache, job-interview]
 ---
 
 # Recent Context (Job Interview)
 
 ## Last Updated
+
+2026-12-16 (DBS research). Added [[Research DBS Bank Technology Internship]] and [[DBS Interview Preparation]] for an upcoming profile and skills session with Tom (DBS) about the 2027 technology internship. The division is not yet known (WMT, GFMT or CBG). Key hooks: Java Spring Boot and REST match the user's internship; DBS's "AI-enabled bank with a heart" strategy and 2,000+ models match Learnix; resilience has been central since the 2023 outages. The DBS (May start, 24+ weeks) and AUMOVIO (3 May 2027) start dates overlap.
 
 2026-12-12 (AUMOVIO round 2). Interview prep for the **App Development Intern** offer: Singapore (May–August 2027), then Germany (September 2027 – February 2028), then Singapore (March–April 2028). Added [[AUMOVIO Careers and Values Pages]] (four values: Ahead of the Curve, Reliable – No Matter What, Stronger Together, Committed to Win), [[AUMOVIO Software and Cloud Products]] (CoSmA digital key and SaaS backend, AWS vECU platform, [[Elektrobit]] / PlaxidityX) and [[AUMOVIO Order Wins and News 2026]] (over €3 bn of zone control unit orders announced 10 December 2026). [[AUMOVIO Interview Preparation]] now maps your stories to the values. A mock interview is in progress; Round 2 (Learnix deep-dive) is next.
 

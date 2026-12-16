@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Claude Wiki Index"
-updated: 2026-12-05
+updated: 2026-12-16
 tags: [meta, index, claude]
 ---
 
@@ -34,6 +34,7 @@ Master catalogue of the Claude wiki: Claude and Claude Code, mods, plugins and s
 |[[mcp-first-year-2025\|One Year of MCP — MCP Blog Anniversary Post]] | article | ai-engineering | 2026-06-23 |
 |[[claude-code-mods-docs\|Claude Code Documentation — Mods (Overview and Reference)]] | documentation | ai-engineering | 2026-12-05 |
 |[[claude-code-mods-announcement\|Customize Claude Code with Mods — Announcement and Coverage]] | article | ai-engineering | 2026-12-05 |
+| [[emil-kowalski-skills-repository\|Emil Kowalski's Skills Repository]] | repository | ai-engineering | 2026-12-16 |
 
 ## Concepts
 
@@ -72,4 +73,7 @@ _No pages yet._
 
 ## Resources
 
-_No pages yet._
+| Page | Type | Domain |
+|------|------|--------|
+| [[ui-library-claude-skills\|Claude Skills for User Interface Libraries]] | skills | ai-engineering |
+| [[emil-kowalski-design-skills\|Emil Kowalski's Design Skills]] | skills | ai-engineering |

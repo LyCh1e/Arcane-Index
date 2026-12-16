@@ -768,6 +768,161 @@
         "wiki-job-interview/log.md",
         "wiki-job-interview/overview.md"
       ]
+    },
+    "raw/articles/shadcn-ui-repository-2026-12-16.md": {
+      "hash": "2776171367aff9d07dfda773e01c8d3c",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/shadcn-ui-repository.md",
+        "wiki-education/resources/shadcn-ui.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md"
+      ]
+    },
+    "raw/articles/radix-themes-repository-2026-12-16.md": {
+      "hash": "589125722c3a0e36ce1ac34633c918b4",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/radix-themes-repository.md",
+        "wiki-education/resources/radix-themes.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md"
+      ]
+    },
+    "raw/articles/base-ui-repository-2026-12-16.md": {
+      "hash": "721060302e4b7e4f4f81e56f59aa2c4c",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/base-ui-repository.md",
+        "wiki-education/resources/base-ui.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-education/areas/hci.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-education/resources/shadcn-ui.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md",
+        "wiki-claude/sources/_index.md",
+        "wiki-claude/resources/_index.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ]
+    },
+    "raw/articles/magic-ui-repository-2026-12-16.md": {
+      "hash": "f2fb76820d8f50a613ca7253e0ae036e",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/magic-ui-repository.md",
+        "wiki-education/resources/magic-ui.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-education/areas/hci.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-education/resources/shadcn-ui.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md",
+        "wiki-claude/sources/_index.md",
+        "wiki-claude/resources/_index.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ]
+    },
+    "raw/articles/number-flow-repository-2026-12-16.md": {
+      "hash": "95731af3cac1ee4a2eeba6a4e5bc47c4",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/number-flow-repository.md",
+        "wiki-education/resources/number-flow.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-education/areas/hci.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-education/resources/shadcn-ui.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md",
+        "wiki-claude/sources/_index.md",
+        "wiki-claude/resources/_index.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ]
+    },
+    "raw/articles/emil-kowalski-skills-repository-2026-12-16.md": {
+      "hash": "1a7e84a66a70e69c9cbfd2a1ff48f8e8",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-claude/sources/emil-kowalski-skills-repository.md",
+        "wiki-claude/resources/emil-kowalski-design-skills.md",
+        "wiki-education/concepts/ui-animation-principles.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/web-development.md",
+        "wiki-education/areas/hci.md",
+        "wiki-education/concepts/component-library-distribution-models.md",
+        "wiki-education/resources/shadcn-ui.md",
+        "wiki-claude/index.md",
+        "wiki-claude/hot.md",
+        "wiki-claude/log.md",
+        "wiki-claude/sources/_index.md",
+        "wiki-claude/resources/_index.md",
+        "wiki-claude/resources/ui-library-claude-skills.md"
+      ]
     }
   },
   "address_map": {
@@ -926,7 +1081,22 @@
     "wiki/examples/ict3112-array-exercises-worked.md": "c-000160",
     "wiki/examples/ict3112-loop-invariant-exercises-worked.md": "c-000161",
     "wiki/concepts/select-store-axioms.md": "c-000162",
-    "wiki-education/sources/ict3112-loop-invariant-slides-finding-fixing.md": "c-000163"
+    "wiki-education/sources/ict3112-loop-invariant-slides-finding-fixing.md": "c-000163",
+    "wiki-education/sources/shadcn-ui-repository.md": "c-000178",
+    "wiki-education/sources/radix-themes-repository.md": "c-000179",
+    "wiki-education/resources/shadcn-ui.md": "c-000180",
+    "wiki-education/resources/radix-themes.md": "c-000181",
+    "wiki-education/concepts/component-library-distribution-models.md": "c-000182",
+    "wiki-claude/resources/ui-library-claude-skills.md": "c-000183",
+    "wiki-education/sources/base-ui-repository.md": "c-000184",
+    "wiki-education/sources/magic-ui-repository.md": "c-000185",
+    "wiki-education/sources/number-flow-repository.md": "c-000186",
+    "wiki-claude/sources/emil-kowalski-skills-repository.md": "c-000187",
+    "wiki-education/resources/base-ui.md": "c-000188",
+    "wiki-education/resources/magic-ui.md": "c-000189",
+    "wiki-education/resources/number-flow.md": "c-000190",
+    "wiki-education/concepts/ui-animation-principles.md": "c-000191",
+    "wiki-claude/resources/emil-kowalski-design-skills.md": "c-000192"
   },
   "INF2005 Cyber Security Fundamentals - Social Engineering.md": {
     "ingested_at": "2026-10-16",

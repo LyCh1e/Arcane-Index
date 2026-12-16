@@ -40,6 +40,33 @@ The following Obsidian community plugins ship with this vault as pre-installed b
 
 ---
 
+## shadcn/ui Skills
+
+**Author:** shadcn
+**Source:** https://github.com/shadcn-ui/ui (commit `e6e247e`)
+**License:** MIT (a copy is in each skill folder)
+**Files:** `skills/shadcn/`, `skills/migrate-radix-to-base/`
+
+---
+
+## Magic UI Skill
+
+**Author:** Magic UI
+**Source:** https://github.com/magicuidesign/magicui (commit `6874efd`)
+**License:** MIT (a copy is in the skill folder)
+**Files:** `skills/magic-ui/`
+
+---
+
+## Emil Kowalski's Skills
+
+**Author:** Emil Kowalski
+**Source:** https://github.com/emilkowalski/skills (commit `8660ace`)
+**License:** MIT (a copy is in each skill folder)
+**Files:** `skills/animate-expo/`, `skills/animate/`, `skills/animation-performance/`, `skills/animation-vocabulary/`, `skills/apple-design/`, `skills/ask-emil/`, `skills/ask-sonner/`, `skills/break-ui/`, `skills/choreograph/`, `skills/emil-design-eng/`, `skills/find-animation-opportunities/`, `skills/fix-layout-shift/`, `skills/gestures/`, `skills/improve-animations/`, `skills/interrupt-ui/`, `skills/learn-taste/`, `skills/mobile-native/`, `skills/pick-ui-library/`, `skills/prototype/`, `skills/remove-animations/`, `skills/review-animations/`, `skills/write-swift/`
+
+---
+
 ## claude-obsidian
 
 **Author:** AgriciDaniel / AI Marketing Hub

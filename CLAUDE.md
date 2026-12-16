@@ -191,6 +191,13 @@ Add to the project's `.vscode/tasks.json`:
 | `/writer [mode]` | Structured writing agent — three modes: **academic** (essays, lit reviews, thesis), **report** (technical, findings, lab, incident), **proposal** (project, grant, research). Reads wiki for context first, outlines before drafting, enforces British English. |
 | `/editor` | Structured editing agent — three-phase review: **grammar & mechanics** (subject–verb, tense, punctuation, British English compliance), **vocabulary & register** (precision, nominalisation, colloquialism), **flow & continuity** (structural coherence, paragraph logic, gap detection, repetition). Produces an annotated edit report with priority action list and overall rating. |
 | `/mod-maker` | Guided design and build of a Claude Code mod (pane, band, spinner restyle, `/command` or tool-call guard): six-phase walkthrough with the user. Every mod it makes is standalone: it can coexist with other mods but never depends on them. Shows the design brief in the chat for approval, then scaffolds, tests and validates the mod in `mods/<name>/`. It does not write to the wiki. Mods run only in Claude Code (CLI, Desktop Code tab, VS Code), not in claude.ai chats. |
+| `shadcn` | Official shadcn/ui skill: adds, composes, styles and debugs shadcn/ui components. Loads automatically in projects that use shadcn/ui; it has no slash command. |
+| `/migrate-radix-to-base` | Official shadcn/ui skill: migrates a React project from Radix to Base UI, one component at a time by default. |
+| `/radix-themes` | Builds interfaces with `@radix-ui/themes`. Written for this vault; Radix publishes no skill. |
+| `/base-ui` | Builds interfaces with the unstyled `@base-ui/react` library. Written for this vault. |
+| `/magic-ui` | Official Magic UI skill: adds animated landing-page components through the shadcn CLI. |
+| `/number-flow` | Animates changing numbers in React, Vue, Svelte or plain JavaScript. Written for this vault. |
+| `/ask-emil` | Entry point to Emil Kowalski's 22 animation and interface-polish skills (`/animate`, `/review-animations`, `/prototype` and others). The full list is in `wiki-claude/resources/emil-kowalski-design-skills.md`. |
 
 ## Writing Style
 
