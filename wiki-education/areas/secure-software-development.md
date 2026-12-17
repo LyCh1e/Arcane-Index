@@ -4,7 +4,7 @@ status: established
 title: "Secure Software Development"
 domain: secure-software-development
 source: [[sources/ICT2216-secure-software-development]]
-updated: 2026-09-09
+updated: 2026-12-16
 tags: [area, secure-software-development]
 ---
 
@@ -35,6 +35,7 @@ Security is not a feature — it is a quality attribute built in from requiremen
 |[[security-terminology\|Security Terminology]]] | Encoding vs escaping vs sanitisation vs serialisation; encryption vs hashing vs digital signatures; authentication vs authorisation; federated identity (IdP, RP/SP, Principal) |
 |[[access-control\|Access Control]]] | IAA framework (Identification → Authentication → Authorisation); knowledge/token/biometric factors; password attacks (brute force, dictionary, rainbow tables) and defences (salted hashing, bcrypt); graphical authentication; biometrics (FAR/TAR/ROC, modality comparison, spoofing/bias); DAC, RBAC, MAC models; POLP; Separation of Duties |
 |[[ethical-hacking\|Ethical Hacking and Penetration Testing]]] | Authorisation as the defining legal line (Computer Misuse Act; "Unauthorised" keyword); hat colour taxonomy (White/Black/Gray) with worked scenarios; Black Box vs White Box approaches; five-phase lifecycle (Reconnaissance → Scanning → Exploitation → Post-Exploitation → Covering Tracks); tools for each phase; pentest report as the professional deliverable; AiSP/(ISC)² ethics codes |
+| [[rust-memory-safety-and-unsafe\|Rust Memory Safety and Unsafe Code]] | What safe Rust prevents and does not, the role of `unsafe`, and evidence from Android |
 
 ---
 

@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Sources Index"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [index, sources]
 ---
 
@@ -74,6 +74,14 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | [[base-ui-repository\|Base UI Repository]] | repository | web-development | 2026-12-16 |
 | [[magic-ui-repository\|Magic UI Repository]] | repository | web-development | 2026-12-16 |
 | [[number-flow-repository\|NumberFlow Repository]] | repository | web-development | 2026-12-16 |
+| [[rust-official-documentation\|Rust Official Documentation and Release Notes]] | documentation | programming-fundamentals | 2026-12-16 |
+| [[stack-overflow-developer-survey-2026\|Stack Overflow Developer Survey 2026: Languages]] | survey | programming-fundamentals | 2026-12-17 |
+| [[tiobe-index-december-2026\|TIOBE Index, December 2026]] | index | programming-fundamentals | 2026-12-17 |
+| [[github-octoverse-2026\|GitHub Octoverse 2026: Languages]] | report | programming-fundamentals | 2026-12-17 |
+| [[memory-safe-roadmaps-2023\|The Case for Memory Safe Roadmaps (2023)]] | guidance | secure-software-development | 2026-12-17 |
+| [[energy-efficiency-programming-languages\|Speed and Energy Use of Programming Languages (Pereira et al.; van Kempen et al.)]] | paper | computer-science | 2026-12-17 |
+| [[programming-languages-code-quality-studies\|Programming Languages and Code Quality: Two Studies]] | paper | software-engineering | 2026-12-17 |
+| [[programming-language-reference-digest-2026\|Programming Language Reference Digest (2026)]] | documentation | programming-fundamentals | 2026-12-17 |
 
 ## By Domain
 
@@ -134,6 +142,15 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | Source | Concepts |
 |--------|---------|
 |[[INF1005-web-systems-technologies\|INF1005]]] |[[web-fundamentals\|Web Fundamentals]]],[[html-and-css\|HTML & CSS]]],[[javascript-fundamentals\|JavaScript Fundamentals]]],[[server-side-web-development\|Server-Side Development]]],[[web-security-and-devops\|Web Security & DevOps]]] |
+
+### Programming Fundamentals
+| Source | Concepts |
+|--------|---------|
+| [[rust-official-documentation\|Rust Official Documentation]] | [[rust-fundamentals]], [[rust-ownership-and-borrowing]], [[rust-traits-generics-and-error-handling]], [[rust-concurrency-and-async]], [[rust-memory-safety-and-unsafe]] |
+| [[programming-language-reference-digest-2026\|Programming Language Reference Digest (2026)]] | [[programming-language-classification]], [[application-and-mobile-languages]], [[scripting-and-web-languages]] |
+| [[stack-overflow-developer-survey-2026\|Stack Overflow Developer Survey 2026: Languages]] | [[choosing-a-programming-language]], [[functional-programming-languages]] |
+| [[tiobe-index-december-2026\|TIOBE Index, December 2026]] | [[choosing-a-programming-language]] |
+| [[github-octoverse-2026\|GitHub Octoverse 2026: Languages]] | [[choosing-a-programming-language]], [[scripting-and-web-languages]] |
 
 ### Agile Project Management
 | Source | Concepts |

@@ -4,7 +4,7 @@ title: "OS Fundamentals, Processes, and Threads"
 domain: operating-systems
 source: [[sources/ICT1012-operating-systems]]
 complexity: high
-updated: 2026-05-13
+updated: 2026-12-16
 tags: [concept, operating-systems, processes, threads, ipc, system-calls]
 status: established
 created: 2026-05-13
@@ -283,4 +283,5 @@ Linux uses `clone()` system call instead of `fork()` — allows sharing of addre
 - [[cpu-scheduling-and-synchronisation|CPU Scheduling and Synchronisation]] — scheduling algorithms, race conditions, semaphores
 - [[memory-and-virtual-memory|Memory Management and Virtual Memory]] — paging, TLB, demand paging
 - [[io-and-memory-systems|I/O Interfacing and Memory Systems]] (ICT1011) — hardware-level I/O and memory
+- [[rust-concurrency-and-async|Rust Concurrency and Async]] — data races excluded at compile time
 - [[ICT1012-operating-systems|ICT1012 Source Page]]

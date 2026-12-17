@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Synthesis Index"
-updated: 2026-06-26
+updated: 2026-12-17
 tags: [index, synthesis]
 ---
 
@@ -29,6 +29,7 @@ Evolving "state of my understanding" pages — where disparate concepts, sources
 |[[research-simple-saas-ideas\|Research: Simple SaaS Ideas Built From the Vault]]] | business / software-engineering | 2026-10-12 | developing |
 |[[research-game-saas-ideas\|Research: Niche SaaS Ideas for Game Communities]]] | business / software-engineering | 2026-10-12 | developing |
 |[[research-non-game-niche-saas\|Research: Niche SaaS Ideas Beyond Games]]] | business / software-engineering | 2026-10-12 | developing |
+| [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | 2026-12-17 | developing |
 
 ## How Synthesis Pages Work
 

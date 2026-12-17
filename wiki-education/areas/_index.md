@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Areas Index"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [index, areas]
 ---
 
@@ -17,7 +17,7 @@ Domain overview pages — one per academic discipline or knowledge area. Each ar
 |[[mathematics\|Mathematics]]] | 10 | INF1003, INF1004 | 2026-05-14 |
 |[[machine-learning\|Machine Learning]]] | 6 | INF2008 | 2026-05-14 |
 |[[database-systems\|Database Systems]]] | 6 | INF2003 | 2026-05-14 |
-|[[secure-software-development\|Secure Software Development]]] | 5 | ICT2216 | 2026-05-15 |
+|[[secure-software-development\|Secure Software Development]]] | 6 | ICT2216, Rust documentation | 2026-12-16 |
 |[[computer-architecture\|Computer Architecture]]] | 3 | ICT1011 | 2026-05-15 |
 |[[operating-systems\|Operating Systems]]] | 5 | ICT1012 | 2026-05-14 |
 |[[web-development\|Web Development]]] | 7 | INF1005, shadcn/ui, Radix Themes, Base UI, Magic UI, NumberFlow | 2026-12-16 |
@@ -25,7 +25,7 @@ Domain overview pages — one per academic discipline or knowledge area. Each ar
 |[[hci\|Human-Computer Interaction]]] | 2 | INF2002 | 2026-05-15 |
 |[[agile-project-management\|Agile Project Management]]] | 1 | Scrum Guide 2020 | 2026-05-21 |
 |[[computer-networks\|Computer Networks]]] | 7 | INF1006 | 2026-05-22 |
-|[[programming-fundamentals\|Programming Fundamentals]]] | 5 | INF1002 | 2026-05-23 |
+|[[programming-fundamentals\|Programming Fundamentals]]] | 16 | INF1002, Rust documentation, language research | 2026-12-17 |
 |[[embedded-systems\|Embedded Systems]]] | 5 | INF2004 | 2026-05-23 |
 |[[it-ethics\|IT Ethics]]] | 4 | INF1007 | 2026-05-24 |
 |[[cryptography\|Cryptography]]] | 3 | INF2005 | 2026-09-03 |

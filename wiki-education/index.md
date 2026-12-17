@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Education Wiki Index"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [meta, index]
 ---
 
@@ -158,6 +158,14 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[base-ui-repository\|Base UI Repository]] | repository | web-development | 2026-12-16 |
 | [[magic-ui-repository\|Magic UI Repository]] | repository | web-development | 2026-12-16 |
 | [[number-flow-repository\|NumberFlow Repository]] | repository | web-development | 2026-12-16 |
+| [[rust-official-documentation\|Rust Official Documentation and Release Notes]] | documentation | programming-fundamentals | 2026-12-16 |
+| [[stack-overflow-developer-survey-2026\|Stack Overflow Developer Survey 2026: Languages]] | survey | programming-fundamentals | 2026-12-17 |
+| [[tiobe-index-december-2026\|TIOBE Index, December 2026]] | index | programming-fundamentals | 2026-12-17 |
+| [[github-octoverse-2026\|GitHub Octoverse 2026: Languages]] | report | programming-fundamentals | 2026-12-17 |
+| [[memory-safe-roadmaps-2023\|The Case for Memory Safe Roadmaps (2023)]] | guidance | secure-software-development | 2026-12-17 |
+| [[energy-efficiency-programming-languages\|Speed and Energy Use of Programming Languages (Pereira et al.; van Kempen et al.)]] | paper | computer-science | 2026-12-17 |
+| [[programming-languages-code-quality-studies\|Programming Languages and Code Quality: Two Studies]] | paper | software-engineering | 2026-12-17 |
+| [[programming-language-reference-digest-2026\|Programming Language Reference Digest (2026)]] | documentation | programming-fundamentals | 2026-12-17 |
 
 ## Concepts
 
@@ -344,6 +352,18 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[simd-and-parallel-sorting\|SIMD and Parallel Sorting: vqsort and ips4o]]] | computer-science | high |
 | [[component-library-distribution-models\|Component Library Distribution Models]] | web-development | medium |
 | [[ui-animation-principles\|UI Animation Principles]] | web-development | medium |
+| [[rust-fundamentals\|Rust Fundamentals]] | programming-fundamentals | medium |
+| [[rust-ownership-and-borrowing\|Rust Ownership, Borrowing and Lifetimes]] | programming-fundamentals | high |
+| [[rust-traits-generics-and-error-handling\|Rust Traits, Generics and Error Handling]] | programming-fundamentals | high |
+| [[rust-concurrency-and-async\|Rust Concurrency and Async]] | programming-fundamentals | high |
+| [[rust-memory-safety-and-unsafe\|Rust Memory Safety and Unsafe Code]] | secure-software-development | high |
+| [[programming-language-classification\|Programming Language Classification]] | programming-fundamentals | medium |
+| [[systems-programming-languages\|Systems Programming Languages]] | programming-fundamentals | medium |
+| [[application-and-mobile-languages\|Application and Mobile Languages]] | programming-fundamentals | medium |
+| [[scripting-and-web-languages\|Scripting and Web Languages]] | programming-fundamentals | medium |
+| [[functional-programming-languages\|Functional Programming Languages]] | programming-fundamentals | medium |
+| [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | programming-fundamentals | medium |
+| [[choosing-a-programming-language\|Choosing a Programming Language]] | programming-fundamentals | medium |
 
 ## Examples
 
@@ -405,6 +425,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[ict3112-frama-c-lab3-pointers-run\|ICT3112 Frama-C Lab 3 Folder — Pointer Examples and Exercises, Run Results]]] | lab | ICT3112 / formal-verification |[[acsl-contract-strength-and-pointer-memory\|ACSL Contracts: Strength and Pointer Memory]]] |
 |[[ict3112-frama-c-lab3-loops-run\|ICT3112 Frama-C Lab 3 — Loops: Run Results and Tested Failure Claims]]] | lab | ICT3112 / formal-verification |[[loop-invariants\|Loop Invariants]]] |
 |[[inf2005-acw3-mod-dav-fs-proppatch-dos\|INF2005 ACW3 — CVE-2026-93546 mod_dav_fs PROPPATCH Worker-Crash DoS]]] | project | INF2005 / cyber-security |[[webdav-proppatch-namespace-overflow\|WebDAV PROPPATCH Namespace Overflow]]] |
+| [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]] |
 
 ## Entities
 
@@ -487,6 +508,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[research-distributed-ledger-technology\|Research: Distributed Ledger Technology]]] | blockchain | established |
 |[[research-hedera-network\|Research: Hedera Network]]] | blockchain | established |
 |[[research-sorting-algorithms\|Research: Sorting Algorithms]]] | computer-science | developing |
+| [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | developing |
 
 ## Gaps
 
@@ -516,5 +538,6 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[base-ui\|Base UI]] | tool |
 | [[magic-ui\|Magic UI]] | tool |
 | [[number-flow\|NumberFlow]] | tool |
+| [[rust\|Rust: Language and Toolchain]] | tool |
 
 - [[agent-verification-loop-unguarded-paths]] — learning, ICT3112 A2 (2026-11-26)

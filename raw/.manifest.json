@@ -923,6 +923,34 @@
         "wiki-claude/resources/_index.md",
         "wiki-claude/resources/ui-library-claude-skills.md"
       ]
+    },
+    "raw/articles/rust-programming-language-2026-12-16.md": {
+      "hash": "a13dc383d68c9a435d991606d825f115",
+      "ingested_at": "2026-12-16",
+      "pages_created": [
+        "wiki-education/sources/rust-official-documentation.md",
+        "wiki-education/resources/rust.md",
+        "wiki-education/concepts/rust-fundamentals.md",
+        "wiki-education/concepts/rust-ownership-and-borrowing.md",
+        "wiki-education/concepts/rust-traits-generics-and-error-handling.md",
+        "wiki-education/concepts/rust-concurrency-and-async.md",
+        "wiki-education/concepts/rust-memory-safety-and-unsafe.md",
+        "wiki-education/examples/rust-log-summary-worked-example.md"
+      ],
+      "pages_updated": [
+        "wiki-education/areas/_index.md",
+        "wiki-education/areas/programming-fundamentals.md",
+        "wiki-education/areas/secure-software-development.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/concepts/c-pointers-memory-and-data-structures.md",
+        "wiki-education/concepts/os-processes-and-threads.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/hot.md",
+        "wiki-education/index.md",
+        "wiki-education/log.md",
+        "wiki-education/resources/_index.md",
+        "wiki-education/sources/_index.md"
+      ]
     }
   },
   "address_map": {
@@ -1096,7 +1124,15 @@
     "wiki-education/resources/magic-ui.md": "c-000189",
     "wiki-education/resources/number-flow.md": "c-000190",
     "wiki-education/concepts/ui-animation-principles.md": "c-000191",
-    "wiki-claude/resources/emil-kowalski-design-skills.md": "c-000192"
+    "wiki-claude/resources/emil-kowalski-design-skills.md": "c-000192",
+    "wiki-education/sources/rust-official-documentation.md": "c-000193",
+    "wiki-education/resources/rust.md": "c-000194",
+    "wiki-education/concepts/rust-fundamentals.md": "c-000195",
+    "wiki-education/concepts/rust-ownership-and-borrowing.md": "c-000196",
+    "wiki-education/concepts/rust-traits-generics-and-error-handling.md": "c-000197",
+    "wiki-education/concepts/rust-concurrency-and-async.md": "c-000198",
+    "wiki-education/concepts/rust-memory-safety-and-unsafe.md": "c-000199",
+    "wiki-education/examples/rust-log-summary-worked-example.md": "c-000200"
   },
   "INF2005 Cyber Security Fundamentals - Social Engineering.md": {
     "ingested_at": "2026-10-16",

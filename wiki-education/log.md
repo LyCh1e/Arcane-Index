@@ -2,13 +2,34 @@
 type: meta
 status: established
 title: "Operation Log"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [meta, log]
 ---
 
 # Operation Log
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-17] autoresearch | Programming Languages
+
+- Rounds: 3 (20 web calls: 10 searches, 10 fetches)
+- Sources found: 7 source pages
+- Pages created: [[stack-overflow-developer-survey-2026]], [[tiobe-index-december-2026]], [[github-octoverse-2026]], [[memory-safe-roadmaps-2023]], [[energy-efficiency-programming-languages]], [[programming-languages-code-quality-studies]], [[programming-language-reference-digest-2026]], [[programming-language-classification]], [[systems-programming-languages]], [[application-and-mobile-languages]], [[scripting-and-web-languages]], [[functional-programming-languages]], [[data-scientific-and-domain-languages]], [[choosing-a-programming-language]], [[research-programming-languages]]
+- Pages updated: [[programming-fundamentals]], [[rust]], the index and the sources, concepts, synthesis and areas sub-indexes
+- Synthesis: [[research-programming-languages]]
+- Key finding: the platform and libraries usually decide the language; Python, JavaScript and TypeScript each lead a different ranking because the rankings measure different things.
+- Limits: 47 languages covered; per-language strengths and weaknesses without a source link are general knowledge at medium confidence.
+- Study notes: no tracked module matched; unchanged.
+
+## [2026-12-16] ingest | Rust programming language
+
+- Source: `raw/articles/rust-programming-language-2026-12-16.md` (web-research digest; the topic was not in the vault)
+- Summary: [[rust-official-documentation]]
+- Pages created: [[rust]], [[rust-fundamentals]], [[rust-ownership-and-borrowing]], [[rust-traits-generics-and-error-handling]], [[rust-concurrency-and-async]], [[rust-memory-safety-and-unsafe]], [[rust-log-summary-worked-example]]
+- Pages updated: [[programming-fundamentals]], [[secure-software-development]], [[c-pointers-memory-and-data-structures]], [[os-processes-and-threads]], the index and the sources, concepts, resources, examples and areas sub-indexes
+- Key insight: one rule, shared or mutable but never both, prevents dangling references and data races at compile time.
+- Verification: every `rust` code block was compiled with `rustc` 1.97.0 (2024 edition), and the blocks marked with an error code failed with that code.
+- Study notes: no tracked module matched; unchanged.
 
 ## [2026-12-16] ingest | Base UI, Magic UI, NumberFlow and Emil Kowalski's skills
 

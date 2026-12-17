@@ -20,6 +20,7 @@ Books, courses, tools, links, and references worth returning to.
 | [[base-ui\|Base UI]] | tool | web-development | 2026-12-16 |
 | [[magic-ui\|Magic UI]] | tool | web-development | 2026-12-16 |
 | [[number-flow\|NumberFlow]] | tool | web-development | 2026-12-16 |
+| [[rust\|Rust: Language and Toolchain]] | tool | programming-fundamentals | 2026-12-16 |
 
 ## By Type
 
@@ -35,6 +36,7 @@ Books, courses, tools, links, and references worth returning to.
 | [[base-ui\|Base UI]] | Unstyled, accessible React components; the default foundation of shadcn/ui |
 | [[magic-ui\|Magic UI]] | Animated landing-page components installed through the shadcn CLI |
 | [[number-flow\|NumberFlow]] | Animated number component for React, Vue, Svelte and plain JavaScript |
+| [[rust\|Rust]] | Systems language with compile-time memory safety; `rustup` and `cargo` essentials, editions and release notes |
 
 ### Books
 *(none yet)*

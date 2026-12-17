@@ -2,13 +2,25 @@
 type: meta
 status: established
 title: "Hot Cache"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [meta, hot-cache]
 ---
 
 # Recent Context
 
 ## Last Updated
+
+2026-12-17 (autoresearch). **Programming languages compared: strengths, weaknesses and main uses of 47 languages.** New: [[research-programming-languages]], [[programming-language-classification]], [[choosing-a-programming-language]], five family pages ([[systems-programming-languages]], [[application-and-mobile-languages]], [[scripting-and-web-languages]], [[functional-programming-languages]], [[data-scientific-and-domain-languages]]) and seven source pages. Updated: [[programming-fundamentals]], [[rust]].
+
+**Key points:** four design choices explain most trade-offs: paradigm, type system, execution and memory management. JavaScript leads the Stack Overflow survey (62.0%), Python leads TIOBE (22.49%) and TypeScript leads GitHub, because each ranking measures something different. Memory safety is the main case against C and C++ for new work. The evidence that static typing alone reduces bugs is weak. Strengths and weaknesses without a source link were not checked individually.
+
+## Previous Session
+
+2026-12-16 (ingest). **Rust programming language ingested from the official documentation.** New: [[rust]], [[rust-fundamentals]], [[rust-ownership-and-borrowing]], [[rust-traits-generics-and-error-handling]], [[rust-concurrency-and-async]], [[rust-memory-safety-and-unsafe]], [[rust-log-summary-worked-example]] and [[rust-official-documentation]]. Updated: [[programming-fundamentals]], [[secure-software-development]].
+
+**Key points:** each value has one owner and is dropped at the end of its scope; references are shared or mutable, never both, and a borrow ends at its last use. `Result` and `?` replace exceptions, and `Option` replaces null. Safe Rust excludes data races but not deadlocks, leaks, panics or logic flaws. `unsafe` adds five abilities and leaves the borrow checker on. The latest stable release was 1.100.1 (27 November 2026); the current edition is 2024. Start at [[rust]] for the learning path.
+
+## Previous Session
 
 2026-12-16 (ingest). **Base UI, Magic UI and NumberFlow ingested, with Emil Kowalski's animation rules.** New: [[base-ui]], [[magic-ui]], [[number-flow]], [[ui-animation-principles]] and three source pages. Updated: [[component-library-distribution-models]], [[shadcn-ui]].
 

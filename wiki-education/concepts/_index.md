@@ -2,13 +2,13 @@
 type: index
 status: established
 title: "Concepts Index"
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [index, concepts]
 ---
 
 # Concepts
 
-101 concept pages across 19 domains, extracted from 41 ingested sources.
+195 concept pages. The table counts only the pages listed by domain below.
 
 | Domain | Pages |
 |--------|-------|
@@ -18,7 +18,7 @@ tags: [index, concepts]
 | Mathematics | 10 |
 | Machine Learning | 6 |
 | Database Systems | 6 |
-| Secure Software Development | 8 |
+| Secure Software Development | 9 |
 | Computer Architecture | 3 |
 | Operating Systems | 5 |
 | Web Development | 7 |
@@ -26,7 +26,7 @@ tags: [index, concepts]
 | HCI | 2 |
 | Agile Project Management | 1 |
 | Computer Networks | 7 |
-| Programming Fundamentals | 5 |
+| Programming Fundamentals | 17 |
 | Embedded Systems | 5 |
 | IT Ethics | 4 |
 | Blockchain | 1 |
@@ -146,6 +146,7 @@ tags: [index, concepts]
 |[[security-by-design-principles\|Security by Design Principles (OWASP 10)]]] | ICT2216 | high |
 |[[secure-design-implementation\|Secure Design Implementation (CIA-AAA at Design Level)]]] | ICT2216 | high |
 |[[fido-passkeys-passwordless\|FIDO, Passkeys, and Passwordless Authentication]]] | ICT2216 | high |
+| [[rust-memory-safety-and-unsafe\|Rust Memory Safety and Unsafe Code]] | rust-official-documentation | high |
 
 **Synthesis**:[[web-security-ssdlc-bridge\|Attack Patterns ↔ SSDLC Process]]]
 
@@ -248,6 +249,17 @@ tags: [index, concepts]
 |[[c-programming-fundamentals\|C Programming Fundamentals]]] | INF1002 | high |
 |[[c-pointers-memory-and-data-structures\|C Pointers, Memory & Data Structures]]] | INF1002 | high |
 |[[customtkinter-window-lifecycle\|CustomTkinter Window Lifecycle]]] | personal project | low |
+| [[rust-fundamentals\|Rust Fundamentals]] | rust-official-documentation | medium |
+| [[rust-ownership-and-borrowing\|Rust Ownership, Borrowing and Lifetimes]] | rust-official-documentation | high |
+| [[rust-traits-generics-and-error-handling\|Rust Traits, Generics and Error Handling]] | rust-official-documentation | high |
+| [[rust-concurrency-and-async\|Rust Concurrency and Async]] | rust-official-documentation | high |
+| [[programming-language-classification\|Programming Language Classification]] | autoresearch | medium |
+| [[systems-programming-languages\|Systems Programming Languages]] | autoresearch | medium |
+| [[application-and-mobile-languages\|Application and Mobile Languages]] | autoresearch | medium |
+| [[scripting-and-web-languages\|Scripting and Web Languages]] | autoresearch | medium |
+| [[functional-programming-languages\|Functional Programming Languages]] | autoresearch | medium |
+| [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | autoresearch | medium |
+| [[choosing-a-programming-language\|Choosing a Programming Language]] | autoresearch | medium |
 
 ---
 
@@ -354,6 +366,9 @@ Database Systems ─────────────────────
 
 Computer Science ─────────────────────────► Database Systems
   (B-Trees algorithmic view)                  (B+ tree index structures)
+
+C Programming ────────────────────────────► Rust
+  (manual memory, pointers)                   (ownership, borrowing, lifetimes)
 
 C Programming ────────────────────────────► Embedded Systems
   (pointers, structs, memory management)      (bare-metal firmware, ISRs, device drivers)

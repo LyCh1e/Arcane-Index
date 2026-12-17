@@ -7,7 +7,7 @@ complexity: high
 source: "[[sources/INF1002-programming-fundamentals]]"
 address: c-000046
 created: 2026-05-23
-updated: 2026-05-23
+updated: 2026-12-16
 tags: [concept, programming-fundamentals, c, pointers, memory-allocation, linked-lists, structs, file-io, INF1002]
 ---
 
@@ -389,4 +389,5 @@ Low address
 -[[data-structures-fundamentals|Data Structures Fundamentals]]] — linked lists from an algorithmic perspective
 -[[memory-and-virtual-memory|Memory Management and Virtual Memory]]] — OS view of heap/stack
 -[[python-data-structures-and-io|Python Data Structures & File I/O]]] — Python counterpart
+- [[rust-ownership-and-borrowing|Rust Ownership, Borrowing and Lifetimes]] — compile-time rules that replace manual `free`
 -[[INF1002-programming-fundamentals|INF1002 Source Index]]]

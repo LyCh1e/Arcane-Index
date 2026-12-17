@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Examples Index"
-updated: 2026-09-09
+updated: 2026-12-16
 tags: [meta, index, examples]
 ---
 
@@ -45,6 +45,7 @@ This folder contains two categories of grounded, applied content that sit alongs
 | [[stock-prediction-neural-network\|Stock Prediction Neural Network — SOLID ML App with Tkinter GUI]] | project | machine-learning |[[neural-networks-linear-models\|Neural Networks & Linear Models]]] |
 | [[ict2216-project-vite-refactor\|ICT2216 Project — UMD Prototype to Vite + React SPA Refactor]] | project | ICT2216 / web-development |[[vite\|Vite]]],[[javascript-fundamentals\|JavaScript]]] |
 | [[inf2005-week10-tutorial-worked-answers\|INF2005 Week 10 Tutorial — Worked Answers for the Packet Captures (Tasks 5–8)]] | tutorial | INF2005 / cyber-security |[[wireshark-packet-analysis\|Wireshark Packet Analysis]]],[[nmap-scan-types\|Nmap Scan Types]]] |
+| [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]], [[rust-traits-generics-and-error-handling\|Error Handling]] |
 
 ---
 
