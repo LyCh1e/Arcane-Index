@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Finance Wiki Index"
-updated: 2026-12-05
+updated: 2026-12-18
 tags: [meta, index, finance]
 ---
 
@@ -41,6 +41,16 @@ Master catalogue of the finance and trading wiki. Updated on every finance inges
 | [[sources/lento-gradojevic-wright-2007-bollinger-bands\|Lento, Gradojevic and Wright (2007) — Bollinger Bands]] | paper | trading | 2026-12-05 |
 | [[sources/ni-et-al-2020-bollinger-bands-taiwan-50\|Ni et al. (2020) — Bollinger Bands on Taiwan 50]] | paper | trading | 2026-12-05 |
 | [[sources/wang-et-al-2015-technical-rules-chinese-market\|Wang et al. (2015) — Technical Rules in the Chinese Market]] | paper | trading | 2026-12-05 |
+| [[sources/krauss-do-huck-2017-statistical-arbitrage-sp500\|Krauss, Do and Huck (2017) — ML Statistical Arbitrage on the S&P 500]] | paper | trading | 2026-12-18 |
+| [[sources/fischer-krauss-2018-lstm-sp500\|Fischer and Krauss (2018) — LSTM on the S&P 500]] | paper | trading | 2026-12-18 |
+| [[sources/liu-tsyvinski-wu-2022-crypto-risk-factors\|Liu, Tsyvinski and Wu (2022) — Common Risk Factors in Cryptocurrency]] | paper | trading | 2026-12-18 |
+| [[sources/jiang-xu-liang-2017-drl-crypto-portfolio\|Jiang, Xu and Liang (2017) — Deep RL Crypto Portfolio]] | paper | trading | 2026-12-18 |
+| [[sources/zarattini-aziz-2023-orb-qqq\|Zarattini and Aziz (2023) — 5-Minute ORB on QQQ/TQQQ]] | paper | trading | 2026-12-18 |
+| [[sources/zarattini-barbon-aziz-2024-stocks-in-play-orb\|Zarattini, Barbon and Aziz (2024) — Stocks in Play ORB]] | paper | trading | 2026-12-18 |
+| [[sources/zarattini-aziz-barbon-2024-spy-intraday-momentum\|Zarattini, Aziz and Barbon (2024) — SPY Intraday Momentum]] | paper | trading | 2026-12-18 |
+| [[sources/zarattini-pagani-barbon-2025-catching-crypto-trends\|Zarattini, Pagani and Barbon (2025) — Catching Crypto Trends]] | paper | trading | 2026-12-18 |
+| [[sources/wilcox-crittenden-2005-trend-following-stocks\|Wilcox and Crittenden (2005) — Trend Following on Stocks]] | whitepaper | trading | 2026-12-18 |
+| [[sources/zhang-zohren-roberts-2020-drl-futures\|Zhang, Zohren and Roberts (2020) — Deep RL for Trading]] | paper | trading | 2026-12-18 |
 
 ## Concepts
 
@@ -58,6 +68,8 @@ Master catalogue of the finance and trading wiki. Updated on every finance inges
 | [[concepts/bollinger-bands\|Bollinger Bands, %B and BandWidth]] | trading | medium |
 | [[concepts/donchian-channels\|Donchian Channels and Breakout Systems]] | trading | medium |
 | [[concepts/volume-indicators\|Volume Indicators — OBV, A/D, CMF, MFI, VWAP]] | trading | medium |
+| [[concepts/reward-to-risk-and-payoff-ratio\|Reward-to-Risk, Payoff Ratio and Expectancy]] | trading | low |
+| [[concepts/high-return-backtest-red-flags\|Red Flags in High-Return Strategy Backtests]] | trading | medium |
 
 ## Synthesis
 
@@ -65,6 +77,7 @@ Master catalogue of the finance and trading wiki. Updated on every finance inges
 |------|--------|--------|
 | [[synthesis/research-emas-in-trading\|Research: EMAs in Trading (9, 20 and 200)]] | trading | developing |
 | [[synthesis/research-sma-bollinger-donchian-volume\|Research: SMA, Bollinger, Donchian and Volume Indicators]] | trading | developing |
+| [[synthesis/research-high-return-high-rr-strategy-papers\|Research: Strategy Papers with ≥70% Returns and 1:2–1:3 Reward-to-Risk]] | trading | developing |
 
 ## Entities
 
@@ -72,6 +85,7 @@ Master catalogue of the finance and trading wiki. Updated on every finance inges
 |------|------|
 | [[entities/john-bollinger\|John Bollinger]] | person |
 | [[entities/richard-donchian\|Richard Donchian]] | person |
+| [[entities/concretum-research\|Concretum Research (Carlo Zarattini)]] | organisation |
 
 ## Examples, Learning, Resources, Areas, Gaps, Arguments
 

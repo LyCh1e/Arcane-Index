@@ -2,13 +2,22 @@
 type: meta
 status: established
 title: "Finance Operation Log"
-updated: 2026-12-05
+updated: 2026-12-18
 tags: [meta, log, finance]
 ---
 
 # Finance Operation Log
 
 Chronological record of finance wiki operations. Append-only; new entries go at the TOP. Entries before 2026-11-25 were ported from the school wiki log.
+
+## [2026-12-18] autoresearch | Strategy papers since 2000 with ≥70% returns and 1:2 or 1:3 reward-to-risk
+
+- Rounds: 3
+- Sources found: 10 source pages (16 searches and 10 fetches)
+- Pages created: [[sources/krauss-do-huck-2017-statistical-arbitrage-sp500]], [[sources/fischer-krauss-2018-lstm-sp500]], [[sources/liu-tsyvinski-wu-2022-crypto-risk-factors]], [[sources/jiang-xu-liang-2017-drl-crypto-portfolio]], [[sources/zarattini-aziz-2023-orb-qqq]], [[sources/zarattini-barbon-aziz-2024-stocks-in-play-orb]], [[sources/zarattini-aziz-barbon-2024-spy-intraday-momentum]], [[sources/zarattini-pagani-barbon-2025-catching-crypto-trends]], [[sources/wilcox-crittenden-2005-trend-following-stocks]], [[sources/zhang-zohren-roberts-2020-drl-futures]], [[concepts/reward-to-risk-and-payoff-ratio]], [[concepts/high-return-backtest-red-flags]], [[entities/concretum-research]]
+- Pages updated: `wiki-finance/index.md`, `wiki-finance/hot.md`, `.vault-meta/address-counter.txt` (c-000216 to c-000229 used)
+- Synthesis: [[synthesis/research-high-return-high-rr-strategy-papers]]
+- Key finding: No paper found reports both ≥70% a year net and a payoff ratio of 2 or more; the 70%+ papers (ML statistical arbitrage, crypto momentum) omit payoff ratios and have decayed, while the high-payoff papers (ORB, trend following) earn 15–46% a year, and only two pass on a cumulative-return reading.
 
 ## [2026-12-07] link | Job interview wiki added
 
