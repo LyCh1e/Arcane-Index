@@ -15,7 +15,7 @@ tags:
   - insurance-fund
   - basis-trade
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-18
 status: developing
 related:
   - "[[order-book-and-execution-costs]]"
@@ -70,3 +70,7 @@ Robert Shiller proposed the idea of perpetual claims in 1993; BitMEX popularised
 ## Links to Your Work
 
 The [[stock-prediction-neural-network]] forecasts OHLCV data; a perp venue exposes the same candle data plus **funding rate**, **open interest** and **mark price** as additional features worth considering.
+
+## Strategy evidence
+
+For long-and-short strategy research on perps (carry, convergence arbitrage, trend following and ML), see [[crypto-carry-and-funding-arbitrage]] and [[research-long-short-perp-and-futures-strategy-screen]].

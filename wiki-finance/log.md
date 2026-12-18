@@ -10,6 +10,33 @@ tags: [meta, log, finance]
 
 Chronological record of finance wiki operations. Append-only; new entries go at the TOP. Entries before 2026-11-25 were ported from the school wiki log.
 
+## [2026-12-18] autoresearch | Long-only vs short-only strategies on perps and futures (both screens)
+
+- Rounds: 2 (clarified scope: long and short strategies scored separately)
+- Sources found: 4 new source pages (7 searches and 6 fetches), plus 5 reused
+- Pages created: [[sources/connors-alvarez-2009-etf-pattern-es-ty-long-short-replication]], [[sources/short-only-rsi-index-futures-2026]], [[sources/token-unlock-short-perps-2026]], [[sources/jung-uhl-2026-basis-momentum-asymmetry]]
+- Pages updated: [[synthesis/research-long-short-perp-and-futures-strategy-screen]] (pointer note), `wiki-finance/index.md`, `wiki-finance/hot.md`, `.vault-meta/address-counter.txt` (c-000247 to c-000251)
+- Synthesis: [[synthesis/research-long-only-vs-short-only-perp-and-futures-strategies]]
+- Key finding: Long-only mean reversion on ES/NQ futures passes Screen A (+81R to +180R, low confidence); no short-only strategy passes either screen (TY short 81% wins but ~+30R; perp unlock shorts 77% wins, ~+6R, −87% drawdown).
+
+## [2026-12-18] autoresearch | Long-and-short strategies on perpetual futures and futures (both screens)
+
+- Rounds: 3
+- Sources found: 6 new source pages (6 searches and 7 fetches), plus 2 reused
+- Pages created: [[sources/he-manela-ross-von-wachter-2024-fundamentals-of-perpetual-futures]], [[sources/schmeling-schrimpf-todorov-2025-crypto-carry]], [[sources/moskowitz-ooi-pedersen-2012-time-series-momentum]], [[sources/bui-nguyen-2026-adaptivetrend-crypto-perps]], [[sources/omole-enke-2024-deep-learning-bitcoin-direction]], [[sources/deng-2025-autoquant-perp-backtest-realism]], [[concepts/crypto-carry-and-funding-arbitrage]]
+- Pages updated: [[concepts/perpetual-futures]] (Strategy evidence section), `wiki-finance/index.md`, `wiki-finance/hot.md`, `.vault-meta/address-counter.txt` (c-000239 to c-000246)
+- Synthesis: [[synthesis/research-long-short-perp-and-futures-strategy-screen]]
+- Key finding: No long/short perp or futures study passes either screen; hedged carry and convergence trades have no R and fall to ~13% a year net, directional systems win 41–54% at 10–40% a year, and the only >70% directional claim (6,654%) is not verifiable.
+
+## [2026-12-18] autoresearch | Strategies with ≥60% win rate and ≥ +50R total
+
+- Rounds: 3
+- Sources found: 6 new source pages (9 searches and 6 fetches), plus 4 pages reused from the earlier screen
+- Pages created: [[sources/gatev-goetzmann-rouwenhorst-2006-pairs-trading]], [[sources/pagonidis-2013-ibs-effect]], [[sources/connors-alvarez-2009-multiple-days-down-replication]], [[sources/ibs-es-futures-replication-2026]], [[sources/rsi2-index-dip-buying-backtests-2026]], [[sources/bondarenko-put-writing-indexes]], [[concepts/short-term-mean-reversion]], [[entities/larry-connors]]
+- Pages updated: [[concepts/reward-to-risk-and-payoff-ratio]] (new Total R section), `wiki-finance/index.md`, `wiki-finance/hot.md`, `.vault-meta/address-counter.txt` (c-000230 to c-000238)
+- Synthesis: [[synthesis/research-high-win-rate-and-total-r-strategy-papers]]
+- Key finding: Only short-term mean reversion on index futures passes (Multiple Days Down ~+81R/+110R at 75% wins; IBS ~+180R at 67% wins), and only in low-confidence practitioner replications; peer-reviewed high-win-rate work cannot be scored in R.
+
 ## [2026-12-18] autoresearch | Strategy papers since 2000 with ≥70% returns and 1:2 or 1:3 reward-to-risk
 
 - Rounds: 3
