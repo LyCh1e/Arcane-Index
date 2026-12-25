@@ -8,36 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "632b2c1c466ec5b8",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "claudian-view",
-              "state": {
-                "tabWorkspace": {
-                  "version": 1,
-                  "openTabs": [
-                    {
-                      "tabId": "tab-1793177847663-1al8cik",
-                      "conversationId": null,
-                      "draftModel": "sonnet",
-                      "providerId": "claude"
-                    },
-                    {
-                      "tabId": "tab-1794136363238-flz6wqk",
-                      "conversationId": "conv-1795606347041-8bhuhcp1b",
-                      "preview": true
-                    }
-                  ],
-                  "activeTabId": "tab-1794136363238-flz6wqk"
-                }
-              },
-              "pinned": true,
-              "icon": "bot",
-              "title": "Claudian"
-            }
-          },
-          {
             "id": "aa21592bb12da3f9",
             "type": "leaf",
             "pinned": true,
@@ -48,65 +18,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "3a62d52bb7bffc0d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki-finance/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "f50e3eabd3507604",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "mods/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "cd9e3bb8b65808b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki-claude/synthesis/research-claude-code-mods.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "research-claude-code-mods"
-            }
-          },
-          {
-            "id": "4ef19c5516fc4bc0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki-job-interview/resources/_index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "_index"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -188,7 +101,7 @@
             }
           },
           {
-            "id": "b0c57a0f7157c09d",
+            "id": "9d6a9645e6a7351a",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -206,7 +119,7 @@
             }
           },
           {
-            "id": "2b554de1b1e169b3",
+            "id": "9d1a93f43e28d8b9",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -219,7 +132,7 @@
             }
           },
           {
-            "id": "5ca41ff75b7f080b",
+            "id": "1d5d0398c8570ede",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -234,7 +147,7 @@
             }
           },
           {
-            "id": "0ddc781bd0372529",
+            "id": "dea4e4648c7ec71d",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -248,7 +161,7 @@
             }
           },
           {
-            "id": "ff0a24e6c4966147",
+            "id": "7bf889c191856390",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -260,16 +173,6 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "ee02fd8fcd478d2e",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
-            }
           }
         ]
       }
@@ -279,7 +182,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "omnisearch:Omnisearch": false,
       "graph:Open graph view": false,
       "command-palette:Open command palette": false,
       "canvas:Create new canvas": false,
@@ -288,15 +190,16 @@
       "obsidian-git:Open Git source control": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-memos:Thino": false,
-      "obsidian-memos:Thino Super": false,
       "templater-obsidian:Templater": false,
-      "switcher:Open quick switcher": false,
-      "realclaudian:Open Claudian": false
+      "switcher:Open quick switcher": false
     }
   },
-  "active": "477d24468535af82",
+  "active": "aa21592bb12da3f9",
   "lastOpenFiles": [
+    "wiki-finance/index.md",
+    "mods/README.md",
+    "wiki-job-interview/resources/_index.md",
+    "wiki-claude/synthesis/research-claude-code-mods.md",
     "wiki-finance/synthesis/research-long-only-vs-short-only-perp-and-futures-strategies.md",
     "wiki-finance/sources/jung-uhl-2026-basis-momentum-asymmetry.md",
     "wiki-finance/sources/token-unlock-short-perps-2026.md",
@@ -320,10 +223,6 @@
     "wiki-finance/sources/connors-alvarez-2009-multiple-days-down-replication.md",
     "wiki-finance/sources/pagonidis-2013-ibs-effect.md",
     "wiki-finance/sources/gatev-goetzmann-rouwenhorst-2006-pairs-trading.md",
-    "wiki-finance/index.md",
-    "wiki-job-interview/resources/_index.md",
-    "wiki-claude/resources/emil-kowalski-design-skills.md",
-    "wiki-education/concepts/ui-animation-principles.md",
     "skills/magic-ui/references",
     "skills/magic-ui",
     "skills/write-swift/LICENSE",
