@@ -30,6 +30,7 @@ The full relational database stack from the ACID guarantees and relational model
 |[[er-diagrams\|Entity-Relationship Diagrams]]] | ER notation (entity/relationship/attribute), cardinality, participation, weak entity, ISA, ER→schema translation |
 |[[database-indexing-transactions\|Indexing & Transactions]]] | Hash index (O(1) equality), B+ tree (O(log n), range queries), ACID transactions, locking, optimistic concurrency, WAL |
 |[[nosql-and-data-warehousing\|NoSQL & Data Warehousing]]] | Key-value/document/columnar/graph stores, ETL, star/snowflake schemas, OLAP cube operations |
+| [[mysql-and-mariadb-for-developers\|MySQL and MariaDB for Developers]] | InnoDB indexes, isolation levels, lost updates, `EXPLAIN`, and how the two products differ |
 
 ---
 

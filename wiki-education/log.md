@@ -2,13 +2,40 @@
 type: meta
 status: established
 title: "Operation Log"
-updated: 2026-12-17
+updated: 2026-12-30
 tags: [meta, log]
 ---
 
 # Operation Log
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2026-12-30] autoresearch | React, Spring Boot Microservices and MySQL or MariaDB (Intern Prep)
+
+- Rounds: 2 (16 web calls: 12 searches, 4 fetches)
+- Sources found: 4 source pages
+- Pages created: [[spring-cloud-2026-and-circuit-breaker]], [[microservices-patterns-richardson-fowler]], [[mysql-reference-manual-2026]], [[mariadb-mysql-compatibility-2026]], [[microservices-architecture]], [[spring-boot-microservices]], [[mysql-and-mariadb-for-developers]], [[intern-prep-fund-order-worked-example]], [[research-react-spring-microservices-mysql]]
+- Pages updated: the index, the concepts, sources, examples and synthesis sub-indexes, [[software-engineering]], [[database-systems]]
+- Synthesis: [[research-react-spring-microservices-mysql]]
+- Key finding: the hard part of microservices is data ownership; MySQL and MariaDB share everyday SQL but differ on JSON, logins and conflicts between transactions.
+- Verification: the React code passed the TypeScript strict check, the Java passed a syntax check only, and the SQL was run on SQLite, not on MySQL or MariaDB.
+- Study notes: new module INTERN, with [[INTERN - Intern Prep Notes]] and its own daily reading.
+
+## [2026-12-27] maintenance | Hot cache trimmed
+
+- `hot.md` was cut from about 40,000 words to its intended size of under 500.
+- The full earlier text was kept in [[hot-cache-archive-2026-12-27]].
+
+## [2026-12-27] autoresearch | Node.js, React Libraries, Java and Spring Boot
+
+- Rounds: 3 (20 web calls: 12 searches, 8 fetches, one of which failed)
+- Sources found: 6 source pages
+- Pages created: [[nodejs-official-documentation-2026]], [[nodejs-framework-comparisons-2026]], [[react-official-blog-2025-2026]], [[state-of-react-2025-survey]], [[java-platform-releases-2025-2026]], [[spring-boot-4-releases]], [[nodejs-runtime-and-event-loop]], [[nodejs-backend-frameworks]], [[react-fundamentals]], [[react-frontend-libraries]], [[java-virtual-threads]], [[spring-boot-fundamentals]], [[modern-java-platform]], [[react-spring-boot-express-worked-example]], [[research-nodejs-react-java-spring-boot]]
+- Pages updated: [[server-side-web-development]], [[application-and-mobile-languages]], [[scripting-and-web-languages]], [[web-development]], [[software-engineering]], [[programming-fundamentals]], the index and the sources, concepts, examples, synthesis and areas sub-indexes
+- Synthesis: [[research-nodejs-react-java-spring-boot]]
+- Key finding: the React front end is the same for either back end; Node.js and Java now both make waiting cheap, one with an event loop and the other with virtual threads.
+- Verification: the Express, React and Java examples were run (Node.js 22.24, JDK 21). The Spring Boot code was not compiled, because the Maven repository could not be reached.
+- Study notes: no tracked module matched; unchanged.
 
 ## [2026-12-17] autoresearch | Programming Languages
 

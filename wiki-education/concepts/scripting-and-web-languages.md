@@ -6,7 +6,7 @@ complexity: medium
 address: c-000211
 status: established
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [concept, programming-fundamentals, programming-languages, javascript, typescript, python, php, ruby, bash]
 related:
   - "[[programming-language-classification]]"
@@ -56,4 +56,5 @@ HTML and CSS are markup and style languages, not general-purpose programming lan
 
 - Python: [[python-fundamentals]], [[python-functions-and-modules]], [[python-profiling]]
 - JavaScript: [[javascript-fundamentals]], [[web-fundamentals]]
-- Back ends: [[server-side-web-development]]
+- Back ends: [[server-side-web-development]], [[nodejs-runtime-and-event-loop]], [[nodejs-backend-frameworks]]
+- React: [[react-fundamentals]], [[react-frontend-libraries]]

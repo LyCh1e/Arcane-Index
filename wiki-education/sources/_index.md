@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Sources Index"
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [index, sources]
 ---
 
@@ -91,6 +91,9 @@ Course notes, papers, books, articles, and any material ingested into this vault
 |[[ICT2113-software-modelling\|ICT2113]]] |[[requirements-engineering\|Requirements Engineering]]],[[lightweight-rcm\|Lightweight RCM]]] |
 |[[INF1009-object-oriented-programming\|INF1009]]] |[[oop-four-pillars\|OOP Four Pillars]]],[[solid-and-design-patterns\|SOLID & Design Patterns]]] |
 |[[ICT2112-software-design\|ICT2112]]] |[[software-design-process\|Software Design Process]]],[[software-architecture-patterns\|Software Architecture Patterns]]] |
+| [[spring-boot-4-releases\|Spring Boot 4 Releases (4.0 to 4.2)]] | [[spring-boot-fundamentals]] |
+| [[spring-cloud-2026-and-circuit-breaker\|Spring Cloud 2026.0 and Circuit Breaker]] | [[spring-boot-microservices]] |
+| [[microservices-patterns-richardson-fowler\|Microservices Patterns]] | [[microservices-architecture]] |
 
 ### Computer Science
 | Source | Concepts |
@@ -112,6 +115,8 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | Source | Concepts |
 |--------|---------|
 |[[INF2003-database-systems\|INF2003]]] |[[relational-database-fundamentals\|Relational DB Fundamentals]]],[[relational-algebra-and-sql\|Relational Algebra & SQL]]],[[database-normalisation\|Normalisation]]],[[er-diagrams\|ER Diagrams]]],[[database-indexing-transactions\|Indexing & Transactions]]],[[nosql-and-data-warehousing\|NoSQL & Data Warehousing]]] |
+| [[mysql-reference-manual-2026\|MySQL Reference Manual (2026)]] | [[mysql-and-mariadb-for-developers]] |
+| [[mariadb-mysql-compatibility-2026\|MariaDB and MySQL Compatibility (2026)]] | [[mysql-and-mariadb-for-developers]] |
 
 ### Secure Software Development
 | Source | Concepts |
@@ -142,6 +147,10 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | Source | Concepts |
 |--------|---------|
 |[[INF1005-web-systems-technologies\|INF1005]]] |[[web-fundamentals\|Web Fundamentals]]],[[html-and-css\|HTML & CSS]]],[[javascript-fundamentals\|JavaScript Fundamentals]]],[[server-side-web-development\|Server-Side Development]]],[[web-security-and-devops\|Web Security & DevOps]]] |
+| [[nodejs-official-documentation-2026\|Node.js Official Documentation and Releases (2026)]] | [[nodejs-runtime-and-event-loop]], [[java-virtual-threads]] |
+| [[nodejs-framework-comparisons-2026\|Node.js Framework Comparisons (2026)]] | [[nodejs-backend-frameworks]] |
+| [[react-official-blog-2025-2026\|React Official Blog: 19.3, Compiler 1.0 and the RSC Vulnerability]] | [[react-fundamentals]], [[react-frontend-libraries]] |
+| [[state-of-react-2025-survey\|State of React 2025 Survey]] | [[react-frontend-libraries]] |
 
 ### Programming Fundamentals
 | Source | Concepts |
@@ -151,6 +160,7 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | [[stack-overflow-developer-survey-2026\|Stack Overflow Developer Survey 2026: Languages]] | [[choosing-a-programming-language]], [[functional-programming-languages]] |
 | [[tiobe-index-december-2026\|TIOBE Index, December 2026]] | [[choosing-a-programming-language]] |
 | [[github-octoverse-2026\|GitHub Octoverse 2026: Languages]] | [[choosing-a-programming-language]], [[scripting-and-web-languages]] |
+| [[java-platform-releases-2025-2026\|Java Platform Releases: JDK 25 to 27]] | [[modern-java-platform]], [[java-virtual-threads]] |
 
 ### Agile Project Management
 | Source | Concepts |

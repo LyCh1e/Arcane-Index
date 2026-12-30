@@ -4,7 +4,7 @@ status: established
 title: "Web Development"
 domain: web-development
 source: [[sources/INF1005-web-systems-technologies]]
-updated: 2026-12-16
+updated: 2026-12-27
 tags: [area, web-development]
 ---
 
@@ -33,6 +33,11 @@ The full web stack from network fundamentals to modern frameworks. The Internet 
 |[[web-security-and-devops\|Web Security & DevOps]]] | CIA/STRIDE, XSS/SQLi/CSRF defences, TLS, bcrypt, CI/CD, hosting, DNS records |
 | [[component-library-distribution-models\|Component Library Distribution Models]] | Headless, packaged and open-code libraries; [[shadcn-ui]] compared with [[radix-themes]] |
 | [[ui-animation-principles\|UI Animation Principles]] | When to animate, easing, duration, performance and reduced motion; tools include [[base-ui]], [[magic-ui]] and [[number-flow]] |
+| [[nodejs-runtime-and-event-loop\|Node.js Runtime and Event Loop]] | Two kinds of thread, phases, blocking, versions, built-in tools |
+| [[nodejs-backend-frameworks\|Node.js Back-End Frameworks]] | Express 5, Fastify, NestJS and Hono compared |
+| [[react-fundamentals\|React Fundamentals]] | State, Hooks, effects, compiler, React 19.3, Server Components |
+| [[react-frontend-libraries\|React Front-End Libraries: Choosing a Stack]] | Kinds of state, TanStack Query, Zustand, forms, routing, testing |
+| [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | A tested React client for an Express or Spring Boot API |
 
 ---
 

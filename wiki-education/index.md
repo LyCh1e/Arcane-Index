@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Education Wiki Index"
-updated: 2026-12-17
+updated: 2026-12-30
 tags: [meta, index]
 ---
 
@@ -166,6 +166,16 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[energy-efficiency-programming-languages\|Speed and Energy Use of Programming Languages (Pereira et al.; van Kempen et al.)]] | paper | computer-science | 2026-12-17 |
 | [[programming-languages-code-quality-studies\|Programming Languages and Code Quality: Two Studies]] | paper | software-engineering | 2026-12-17 |
 | [[programming-language-reference-digest-2026\|Programming Language Reference Digest (2026)]] | documentation | programming-fundamentals | 2026-12-17 |
+| [[nodejs-official-documentation-2026\|Node.js Official Documentation and Releases (2026)]] | documentation | web-development | 2026-12-27 |
+| [[nodejs-framework-comparisons-2026\|Node.js Framework Comparisons (2026)]] | articles | web-development | 2026-12-27 |
+| [[react-official-blog-2025-2026\|React Official Blog: 19.3, Compiler 1.0 and the RSC Vulnerability]] | official blog | web-development | 2026-12-27 |
+| [[state-of-react-2025-survey\|State of React 2025 Survey]] | survey | web-development | 2026-12-27 |
+| [[java-platform-releases-2025-2026\|Java Platform Releases: JDK 25 to 27]] | release notes | programming-fundamentals | 2026-12-27 |
+| [[spring-boot-4-releases\|Spring Boot 4 Releases (4.0 to 4.2)]] | release notes | software-engineering | 2026-12-27 |
+| [[spring-cloud-2026-and-circuit-breaker\|Spring Cloud 2026.0 and Spring Cloud Circuit Breaker]] | release notes | software-engineering | 2026-12-30 |
+| [[microservices-patterns-richardson-fowler\|Microservices Patterns (Richardson, Fowler, AWS)]] | articles | software-engineering | 2026-12-30 |
+| [[mysql-reference-manual-2026\|MySQL Reference Manual and Release Model (2026)]] | documentation | database-systems | 2026-12-30 |
+| [[mariadb-mysql-compatibility-2026\|MariaDB and MySQL Compatibility (2026)]] | documentation | database-systems | 2026-12-30 |
 
 ## Concepts
 
@@ -364,6 +374,16 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[functional-programming-languages\|Functional Programming Languages]] | programming-fundamentals | medium |
 | [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | programming-fundamentals | medium |
 | [[choosing-a-programming-language\|Choosing a Programming Language]] | programming-fundamentals | medium |
+| [[nodejs-runtime-and-event-loop\|Node.js Runtime and Event Loop]] | web-development | medium |
+| [[nodejs-backend-frameworks\|Node.js Back-End Frameworks]] | web-development | medium |
+| [[react-fundamentals\|React Fundamentals]] | web-development | medium |
+| [[react-frontend-libraries\|React Front-End Libraries: Choosing a Stack]] | web-development | medium |
+| [[java-virtual-threads\|Java Virtual Threads Compared with the Node.js Event Loop]] | software-engineering | high |
+| [[spring-boot-fundamentals\|Spring Boot Fundamentals]] | software-engineering | high |
+| [[modern-java-platform\|Modern Java: Platform, Language and Versions]] | programming-fundamentals | medium |
+| [[microservices-architecture\|Microservices Architecture]] | software-engineering | high |
+| [[spring-boot-microservices\|Spring Boot Microservices]] | software-engineering | high |
+| [[mysql-and-mariadb-for-developers\|MySQL and MariaDB for Application Developers]] | database-systems | high |
 
 ## Examples
 
@@ -426,6 +446,8 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[ict3112-frama-c-lab3-loops-run\|ICT3112 Frama-C Lab 3 — Loops: Run Results and Tested Failure Claims]]] | lab | ICT3112 / formal-verification |[[loop-invariants\|Loop Invariants]]] |
 |[[inf2005-acw3-mod-dav-fs-proppatch-dos\|INF2005 ACW3 — CVE-2026-93546 mod_dav_fs PROPPATCH Worker-Crash DoS]]] | project | INF2005 / cyber-security |[[webdav-proppatch-namespace-overflow\|WebDAV PROPPATCH Namespace Overflow]]] |
 | [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]] |
+| [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | worked example | web-development | [[react-frontend-libraries\|React Front-End Libraries]] |
+| [[intern-prep-fund-order-worked-example\|Intern Prep Worked Example: Placing a Fund Order]] | worked example | software-engineering | [[spring-boot-microservices\|Spring Boot Microservices]] |
 
 ## Entities
 
@@ -509,6 +531,8 @@ Master catalogue of the education wiki. Updated on every ingest.
 |[[research-hedera-network\|Research: Hedera Network]]] | blockchain | established |
 |[[research-sorting-algorithms\|Research: Sorting Algorithms]]] | computer-science | developing |
 | [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | developing |
+| [[research-nodejs-react-java-spring-boot\|Research: Node.js, React Libraries, Java and Spring Boot]] | web-development | developing |
+| [[research-react-spring-microservices-mysql\|Research: React, Spring Boot Microservices and MySQL or MariaDB]] | software-engineering | developing |
 
 ## Gaps
 

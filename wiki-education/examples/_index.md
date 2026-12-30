@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Examples Index"
-updated: 2026-12-16
+updated: 2026-12-27
 tags: [meta, index, examples]
 ---
 
@@ -46,6 +46,8 @@ This folder contains two categories of grounded, applied content that sit alongs
 | [[ict2216-project-vite-refactor\|ICT2216 Project — UMD Prototype to Vite + React SPA Refactor]] | project | ICT2216 / web-development |[[vite\|Vite]]],[[javascript-fundamentals\|JavaScript]]] |
 | [[inf2005-week10-tutorial-worked-answers\|INF2005 Week 10 Tutorial — Worked Answers for the Packet Captures (Tasks 5–8)]] | tutorial | INF2005 / cyber-security |[[wireshark-packet-analysis\|Wireshark Packet Analysis]]],[[nmap-scan-types\|Nmap Scan Types]]] |
 | [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]], [[rust-traits-generics-and-error-handling\|Error Handling]] |
+| [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | worked example | web-development | [[react-frontend-libraries\|React Front-End Libraries]], [[nodejs-backend-frameworks\|Node.js Frameworks]], [[spring-boot-fundamentals\|Spring Boot]] |
+| [[intern-prep-fund-order-worked-example\|Intern Prep Worked Example: Placing a Fund Order from React to MariaDB]] | worked example | software-engineering | [[spring-boot-microservices\|Spring Boot Microservices]], [[mysql-and-mariadb-for-developers\|MySQL and MariaDB]] |
 
 ---
 

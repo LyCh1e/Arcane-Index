@@ -5,7 +5,7 @@ title: "Programming Fundamentals"
 domain: programming-fundamentals
 address: c-000047
 created: 2026-05-23
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [area, programming-fundamentals, python, c, INF1002]
 ---
 
@@ -46,6 +46,7 @@ Together they teach: what a variable actually is in memory, how functions work a
 | [[functional-programming-languages\|Functional Programming Languages]] | Several | Haskell, OCaml, F#, Elixir, Clojure and others |
 | [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | Several | SQL, R, MATLAB, Julia, Fortran, COBOL, Solidity and others |
 | [[choosing-a-programming-language\|Choosing a Programming Language]] | Several | Choice by task, rankings, learning order |
+| [[modern-java-platform\|Modern Java: Platform, Language and Versions]] | Java | Versions, records, sealed types, interview essentials |
 
 ---
 

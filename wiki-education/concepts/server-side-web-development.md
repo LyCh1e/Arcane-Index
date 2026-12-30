@@ -4,7 +4,7 @@ title: "Server-Side Web Development (PHP, Node.js, Databases)"
 domain: web-development
 source: [[sources/INF1005-web-systems-technologies]]
 complexity: high
-updated: 2026-05-14
+updated: 2026-12-27
 tags: [concept, web-development, php, nodejs, express, mysql, pdo, rest-api, mongodb, lamp]
 status: established
 created: 2026-05-14
@@ -475,4 +475,8 @@ Benefits: reduced complexity, pay-per-use, auto-scaling, higher reliability.
 - [[web-security-and-devops|Web Security and DevOps]] — SQL injection, XSS, prepared statements, HTTPS
 - [[relational-database-fundamentals|Relational Database Fundamentals]] — deeper SQL and normalisation theory
 - [[nosql-and-data-warehousing|NoSQL and Data Warehousing]] — MongoDB, Redis, Cassandra in detail
+- [[nodejs-runtime-and-event-loop|Node.js Runtime and Event Loop]] — threads, phases, LTS versions
+- [[nodejs-backend-frameworks|Node.js Back-End Frameworks]] — Express 5, Fastify, NestJS, Hono
+- [[react-fundamentals|React Fundamentals]] — components, Hooks, Server Components
+- [[spring-boot-fundamentals|Spring Boot Fundamentals]] — the Java alternative
 - [[INF1005-web-systems-technologies|INF1005 Source Page]]

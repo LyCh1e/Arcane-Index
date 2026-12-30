@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Synthesis Index"
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [index, synthesis]
 ---
 
@@ -30,6 +30,8 @@ Evolving "state of my understanding" pages — where disparate concepts, sources
 |[[research-game-saas-ideas\|Research: Niche SaaS Ideas for Game Communities]]] | business / software-engineering | 2026-10-12 | developing |
 |[[research-non-game-niche-saas\|Research: Niche SaaS Ideas Beyond Games]]] | business / software-engineering | 2026-10-12 | developing |
 | [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | 2026-12-17 | developing |
+| [[research-nodejs-react-java-spring-boot\|Research: Node.js, React Libraries, Java and Spring Boot]] | web-development | 2026-12-27 | developing |
+| [[research-react-spring-microservices-mysql\|Research: React, Spring Boot Microservices and MySQL or MariaDB]] | software-engineering | 2026-12-30 | developing |
 
 ## How Synthesis Pages Work
 

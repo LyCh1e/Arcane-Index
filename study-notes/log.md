@@ -21,6 +21,7 @@ Each link is a persistent URL: republishing to the same URL updates the page's c
 | ICT3112 | https://claude.ai/artifact/8CuL27NdrZqYRu1qBG9rJV | 2026-11-29 |
 | ICT3113 | https://claude.ai/artifact/VC19BXRWz158dszEdJ79G1 | 2026-11-29 |
 | INF2005 | https://claude.ai/artifact/Ar7Qj3yH2fua71nW2rXuUv | 2026-11-23 |
+| INTERN | https://claude.ai/artifact/24VJT5tcYfcpoBhMQ3xehR | 2026-12-30 |
 
 If a publish ever returns a different URL than the one listed here (for example, if an artefact was deleted), replace the affected row above with the new URL so future runs update the correct page. If a module is removed from `study-notes/index.md`, leave its row here untouched — never delete an Artefact page automatically.
 
@@ -280,6 +281,9 @@ If a publish ever returns a different URL than the one listed here (for example,
 
 > Run 88 (2026-11-29, scheduled): live pages for ICT3112 and ICT3113 were read in full and matched run 87 before republishing. INF2005 is not in the index table, so it was skipped; its page, row and history are untouched. Lab write-ups were read from `wiki-education/examples/` (the tutor file still says `wiki/examples/`). Pages built by applying the project generator's build_page logic to the CSS/JS of the last published page; all lecture topics fresh against the last 5 runs. Labs: Lab 1 NUnit & TDD (ICT3112), Lab 1 Profiling (ICT3113). Notes about 1,900 words per page, slightly under the ~2,000 target; reading-time label at the 10-minute floor. Checks: 0 option length-tell failures, answer positions 5/5/5/5, 0 entity leaks, headless run scored 20/20 with no script errors or phone-width overflow. Published as ICT3112 v106 and ICT3113 v106. Possible source-note issue (not edited): in section 9 of the ICT3113 Exam Notes, the DB-RPT Kingman check shows inputs that give about 0.27 s, but prints about 0.30 s (within 8%); check the lecture slides. The page flags this.
 
+> [!note] INTERN first publish on 2026-12-30 (run 1 for this module)
+> New module, created at the user's request. Its page uses the code and diagram styles added to the project generator that day. Four lecture-style topics were used and no `[Lab]` topic; `intern-prep-fund-order-worked-example.md` is unused in the lab pool. ICT3112, ICT3113 and INF2005 were not run. Reading ICT3113's recorded link returned "not found", so check the older links before republishing them.
+
 ## Topic Rotation History
 
 Tracks roughly the last 5 runs' subtopics per module, so the tutor agent can avoid repeating recent content without needing to scan local daily files (there are none). Each run appends its selections to the relevant module's list and prunes older entries down to about 5. A module new to the index simply starts with an empty list here.
@@ -299,6 +303,10 @@ Tracks roughly the last 5 runs' subtopics per module, so the tutor agent can avo
 - 2026-11-28 (run 86): The Core Loop & Classical Optimisation; Good Metrics (LRRECI) & Metric Classes; Bottleneck Analysis; [Lab] Week 11 — Load & Stress Testing Build C (ict3113-lab-wk11-load-stress-build-c.md)
 - 2026-11-28 (run 87, second run today): Percentiles & Tail Latency; M/M/1 Single-Server Queue; Performance Requirements, Test Environments & Reading Results; [Lab] Week 12 — Slow Endpoint & Connection Pool (ict3113-lab-wk12-slow-endpoint-worked.md)
 - 2026-11-29 (run 88): Response Time (R = W + S) & Perception Thresholds; Variability & the Kingman Formula; AI Agents & the Harness (Lecture 10); [Lab] Lab 1 — Profiling Python (ict3113-lab1-profiling.md)
+
+### INTERN
+
+- 2026-12-30 (run 1): React — State, Rendering & Server Data; Spring Boot — The Journey of One Request (with `@Transactional` traps); Microservices — Gateways, Outbox & Circuit Breakers; SQL — Joins, Indexes & Transactions in MySQL and MariaDB
 
 ### INF2005
 > Scope since 2026-11-16: Social Engineering (low weight) · System Security and Malware · Network Security and Defences · System and Network Forensics · IoT Security or Attacks only — see "Daily Read Topic Scopes" in `study-notes/index.md`. Earlier entries below include out-of-scope topics.

@@ -6,7 +6,7 @@ complexity: medium
 address: c-000210
 status: established
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [concept, programming-fundamentals, programming-languages, java, csharp, go, kotlin, swift, dart]
 related:
   - "[[programming-language-classification]]"
@@ -58,5 +58,6 @@ Go leaves out exceptions, inheritance and pointer arithmetic on purpose, and nam
 
 ## Where to Go in This Vault
 
+- Java: [[modern-java-platform]], [[java-virtual-threads]], [[spring-boot-fundamentals]]
 - Kotlin and Android: [[android-architecture]], [[kotlin-coroutines]]
 - Object-oriented design: [[oop-four-pillars]], [[solid-and-design-patterns]]

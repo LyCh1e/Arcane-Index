@@ -4,7 +4,7 @@ status: established
 title: "Software Engineering"
 domain: software-engineering
 sources: [[[sources/ICT2113-software-modelling]], [[sources/INF1009-object-oriented-programming]], [[sources/ICT2112-software-design]]]
-updated: 2026-05-14
+updated: 2026-12-27
 tags: [area, software-engineering]
 ---
 
@@ -28,8 +28,12 @@ Three modules cover the full software engineering pipeline: from eliciting and s
 |[[lightweight-rcm\|Lightweight RCM]]] | ICT2113 | User Stories (INVEST, Connextra), UseCase 2.0 (UC Slices, 8-step) |
 |[[oop-four-pillars\|OOP Four Pillars]]] | INF1009 | Encapsulation, inheritance, polymorphism, abstraction; Java/C++ comparison |
 |[[solid-and-design-patterns\|SOLID & Design Patterns]]] | INF1009/ICT2112 | All 5 SOLID principles + all 23 GoF patterns (Creational/Structural/Behavioural) |
+| [[microservices-architecture\|Microservices Architecture]] | Research | Gateway, database per service, outbox, circuit breaker |
+| [[spring-boot-microservices\|Spring Boot Microservices]] | Research | HTTP interfaces, resilience, events, common mistakes |
 |[[software-design-process\|Software Design Process]]] | ICT2112 | Architecture vs detailed design, quality attributes, coupling/cohesion, ATAM, design smells |
 |[[software-architecture-patterns\|Software Architecture Patterns]]] | ICT2112 | 3-Tier layered, Domain Model/Data Mapper/Active Record, MVC/MVP/MVVM, SOA, Circuit Breaker |
+| [[java-virtual-threads\|Java Virtual Threads Compared with the Node.js Event Loop]] | Autoresearch | Cheap waiting, pinning, limits, comparison of concurrency models |
+| [[spring-boot-fundamentals\|Spring Boot Fundamentals]] | Autoresearch | Dependency injection, layers, transactions, testing, version 4 changes |
 
 ---
 

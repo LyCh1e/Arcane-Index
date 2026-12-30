@@ -2,18 +2,18 @@
 type: index
 status: established
 title: "Concepts Index"
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [index, concepts]
 ---
 
 # Concepts
 
-195 concept pages. The table counts only the pages listed by domain below.
+202 concept pages. The table counts only the pages listed by domain below.
 
 | Domain | Pages |
 |--------|-------|
 | AI Engineering | 10 |
-| Software Engineering | 14 |
+| Software Engineering | 16 |
 | Computer Science | 4 |
 | Mathematics | 10 |
 | Machine Learning | 6 |
@@ -21,12 +21,12 @@ tags: [index, concepts]
 | Secure Software Development | 9 |
 | Computer Architecture | 3 |
 | Operating Systems | 5 |
-| Web Development | 7 |
+| Web Development | 11 |
 | Mobile Development | 2 |
 | HCI | 2 |
 | Agile Project Management | 1 |
 | Computer Networks | 7 |
-| Programming Fundamentals | 17 |
+| Programming Fundamentals | 18 |
 | Embedded Systems | 5 |
 | IT Ethics | 4 |
 | Blockchain | 1 |
@@ -73,6 +73,10 @@ tags: [index, concepts]
 |[[software-project-management\|Software Project Management]]] | INF2001 | medium |
 |[[software-configuration-management\|Software Configuration Management]]] | INF2001 | medium |
 |[[github-actions-cicd\|GitHub Actions and CI/CD]]] | ICT2216 | medium |
+| [[java-virtual-threads\|Java Virtual Threads Compared with the Node.js Event Loop]] | java-platform-releases-2025-2026 | high |
+| [[spring-boot-fundamentals\|Spring Boot Fundamentals]] | spring-boot-4-releases | high |
+| [[microservices-architecture\|Microservices Architecture]] | microservices-patterns-richardson-fowler | high |
+| [[spring-boot-microservices\|Spring Boot Microservices]] | spring-cloud-2026-and-circuit-breaker | high |
 
 ---
 
@@ -130,6 +134,7 @@ tags: [index, concepts]
 |[[database-normalisation\|Database Normalisation]]] | INF2003 | high |
 |[[er-diagrams\|Entity-Relationship Diagrams]]] | INF2003 | medium |
 |[[database-indexing-transactions\|Database Indexing and Transactions]]] | INF2003 | high |
+| [[mysql-and-mariadb-for-developers\|MySQL and MariaDB for Application Developers]] | mysql-reference-manual-2026 | high |
 |[[nosql-and-data-warehousing\|NoSQL and Data Warehousing]]] | INF2003 | medium |
 
 ---
@@ -190,6 +195,10 @@ tags: [index, concepts]
 | [[component-library-distribution-models\|Component Library Distribution Models]] | shadcn/ui, Radix Themes | medium |
 | [[ui-animation-principles\|UI Animation Principles]] | Emil Kowalski's skills, Base UI | medium |
 |[[nginx-reverse-proxy-and-tls\|Nginx Reverse Proxy and TLS]]] | ICT2216 | medium |
+| [[nodejs-runtime-and-event-loop\|Node.js Runtime and Event Loop]] | nodejs-official-documentation-2026 | medium |
+| [[nodejs-backend-frameworks\|Node.js Back-End Frameworks]] | nodejs-framework-comparisons-2026 | medium |
+| [[react-fundamentals\|React Fundamentals]] | react-official-blog-2025-2026 | medium |
+| [[react-frontend-libraries\|React Front-End Libraries: Choosing a Stack]] | state-of-react-2025-survey | medium |
 
 **Synthesis**:[[web-security-ssdlc-bridge\|Attack Patterns ↔ SSDLC Process]]] ·[[rest-api-cross-stack\|REST API Cross-Stack]]]
 
@@ -260,6 +269,7 @@ tags: [index, concepts]
 | [[functional-programming-languages\|Functional Programming Languages]] | autoresearch | medium |
 | [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | autoresearch | medium |
 | [[choosing-a-programming-language\|Choosing a Programming Language]] | autoresearch | medium |
+| [[modern-java-platform\|Modern Java: Platform, Language and Versions]] | java-platform-releases-2025-2026 | medium |
 
 ---
 
