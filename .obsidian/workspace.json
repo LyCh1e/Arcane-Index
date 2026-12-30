@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "study-notes/index.md",
+                "file": "study-notes/INTERN - Intern Prep Notes.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -33,7 +33,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "INTERN - Intern Prep Notes"
             }
           }
         ],
@@ -214,8 +214,10 @@
   },
   "active": "d5829ca663684b7a",
   "lastOpenFiles": [
-    "study-notes/INF2005 - Cyber Security Fundamentals Exam Notes.md",
+    "study-notes/INF2005 - Formula Sheet.md",
+    "study-notes/INTERN - Intern Prep Notes.md",
     "study-notes/index.md",
+    "study-notes/INF2005 - Cyber Security Fundamentals Exam Notes.md",
     "study-notes/ICT3112 - Array Exercises Simple Guide.md",
     "study-notes/ICT3112 - Loop Invariants Simple Guide.md",
     "study-notes/ICT3113 - Performance Optimisation Exam Notes.md",
@@ -240,8 +242,6 @@
     "wiki-finance/sources/schmeling-schrimpf-todorov-2025-crypto-carry.md",
     "wiki-finance/sources/he-manela-ross-von-wachter-2024-fundamentals-of-perpetual-futures.md",
     "wiki-finance/synthesis/research-high-win-rate-and-total-r-strategy-papers.md",
-    "wiki-finance/concepts/short-term-mean-reversion.md",
-    "wiki-finance/entities/larry-connors.md",
     "skills/magic-ui/references",
     "skills/magic-ui",
     "skills/write-swift/LICENSE",
