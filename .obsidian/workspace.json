@@ -25,15 +25,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "study-notes/ICT3113 - Performance Optimisation Exam Notes.md",
-                "mode": "source",
+                "file": "study-notes/index.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ICT3113 - Performance Optimisation Exam Notes"
+              "title": "index"
             }
           }
         ],
@@ -214,6 +214,11 @@
   },
   "active": "d5829ca663684b7a",
   "lastOpenFiles": [
+    "study-notes/INF2005 - Cyber Security Fundamentals Exam Notes.md",
+    "study-notes/index.md",
+    "study-notes/ICT3112 - Array Exercises Simple Guide.md",
+    "study-notes/ICT3112 - Loop Invariants Simple Guide.md",
+    "study-notes/ICT3113 - Performance Optimisation Exam Notes.md",
     "study-notes/ICT3113 - Performance Testing and Optimisation Cheat Sheet.md",
     "study-notes/ICT3113 - Performance Testing and Optimisation Cheat Sheet.pdf",
     "wiki-finance/index.md",
@@ -237,11 +242,6 @@
     "wiki-finance/synthesis/research-high-win-rate-and-total-r-strategy-papers.md",
     "wiki-finance/concepts/short-term-mean-reversion.md",
     "wiki-finance/entities/larry-connors.md",
-    "wiki-finance/sources/bondarenko-put-writing-indexes.md",
-    "wiki-finance/sources/rsi2-index-dip-buying-backtests-2026.md",
-    "wiki-finance/sources/ibs-es-futures-replication-2026.md",
-    "wiki-finance/sources/connors-alvarez-2009-multiple-days-down-replication.md",
-    "wiki-finance/sources/pagonidis-2013-ibs-effect.md",
     "skills/magic-ui/references",
     "skills/magic-ui",
     "skills/write-swift/LICENSE",
