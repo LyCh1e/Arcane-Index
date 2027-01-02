@@ -10,6 +10,12 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2027-01-02] maintenance | Daily Reading Templates Backed Up
+
+- The six template files in the Arcane Index project on claude.ai were copied unchanged to `study-notes/templates/`, because the vault held no copy. Overview and restore steps: [[Daily Reading Templates]].
+- The project copies remain the working versions; the backup does not update itself.
+- Gap: `nocturne-styles-reference.css` is no longer in the project. The same CSS is held in the generator's `NOCTURNE_CSS` constant.
+
 ## [2027-01-02] maintenance | Lint Fixes Applied
 
 - Approved by the user. Status table: [[lint-report-2027-01-02]].

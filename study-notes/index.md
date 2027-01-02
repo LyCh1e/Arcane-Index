@@ -62,6 +62,7 @@ _No modules are currently restricted to part of their syllabus._
 
 ## See Also
 
+- [[Daily Reading Templates]] — backup of the templates that build the daily reading and quiz pages
 - [[wiki-education/index|Wiki Index]] — master catalogue of all ingested sources, concepts, and pages
 - [[hot|Recent Context]] — latest session output (~300 words)
 - [[wiki-education/log|Operation Log]] — chronological record of every ingest and update

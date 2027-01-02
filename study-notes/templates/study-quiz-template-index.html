@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course · Study &amp; Quiz</title>
+<link rel="stylesheet" href="nocturne.css">
+<link rel="stylesheet" href="page.css">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+<body>
+<div class="page">
+  <nav class="topnav">
+    <div class="wrap topnav-inner">
+      <span class="brand"><span data-course="code"></span><small data-course="name"></small></span>
+      <button class="btn btn-ghost navlink" id="nav-notes">Notes</button>
+      <button class="btn btn-ghost navlink" id="nav-quiz">Quiz <span class="count" id="nav-count"></span></button>
+    </div>
+    <div class="readbar"><div id="readbar"></div></div>
+  </nav>
+
+  <main class="wrap">
+    <header class="intro">
+      <span class="kicker"><span data-course="name"></span> · Study &amp; Quiz</span>
+      <h1>Today's topic title</h1>
+      <p class="lede">Read this first, then scroll down for the quiz — everything's on this one page.</p>
+      <div class="meta">
+        <span><i class="ph ph-clock"></i><span id="meta-time"></span> min read</span>
+        <span><i class="ph ph-list-numbers"></i><span id="meta-topics"></span> topics</span>
+        <span><i class="ph ph-question"></i><span id="meta-qs"></span> questions</span>
+      </div>
+      <div class="toc" id="toc"></div>
+    </header>
+    <div class="rule" style="margin-top:12px"></div>
+
+    <!-- NOTES — one <section class="topic" id="sec-N"> per topic, matching SECTIONS in app.js -->
+    <!-- CALLOUTS — <div class="callout-example|callout-warn|callout-tip"><span class="label">…</span><span>…</span></div>.
+         The label is a header on its own line; the text in the second span starts on the line below it. -->
+    <section class="topic" id="sec-1">
+      <div class="topic-head"><span class="num">01</span><h2>Topic one heading</h2></div>
+      <p>Open with the core idea in one or two sentences. Highlight a <span class="term">key term</span> the first time it appears.</p>
+      <div class="card block">
+        <span class="formula">A = B × C</span>
+        <span class="caption">Formula card — define each symbol here · A … · B … · C …</span>
+      </div>
+      <p>Follow with a worked example using real numbers, and put the result in <strong>medium weight</strong>.</p>
+      <div class="callout-example"><span class="label">&#9998; Worked example &mdash; short title</span><span>Walk through the numbers one step at a time and end on a result the reader can check: B = 4 and C = 25, so A = 4 × 25 = 100.</span></div>
+      <div class="card block">
+        <span class="card-kicker">Comparison chart</span>
+        <div class="chart">
+          <span class="label">Low</span><span class="track"><span class="fill" style="width:15%"></span></span><span class="val">1×</span>
+          <span class="label">Mid</span><span class="track"><span class="fill" style="width:40%"></span></span><span class="val">3×</span>
+          <span class="label">High</span><span class="track"><span class="fill hot" style="width:100%"></span></span><span class="val">8×</span>
+        </div>
+      </div>
+    </section>
+    <div class="rule"></div>
+
+    <section class="topic" id="sec-2">
+      <div class="topic-head"><span class="num">02</span><h2>Topic two heading</h2></div>
+      <p>Explain the concept in plain language. Keep paragraphs short — two to four sentences reads well on a phone.</p>
+      <div class="card block">
+        <span class="card-kicker">Key results</span>
+        <div class="results-grid">
+          <span class="formula sm">X = 1 / Y</span><span class="caption">what this result means</span>
+          <span class="formula sm">Z = Y / (1 − Y)</span><span class="caption">what this result means</span>
+        </div>
+      </div>
+      <p>Close the topic with a worked check that ties the results together.</p>
+      <div class="card block"><span class="card-kicker">Remember</span><p>One-line takeaway for this topic.</p></div>
+    </section>
+    <div class="rule"></div>
+
+    <section class="topic" id="sec-3">
+      <div class="topic-head"><span class="num">03</span><h2>Topic three heading</h2></div>
+      <p>Introduce the idea and highlight its <span class="term">key term</span>.</p>
+      <div class="card block">
+        <span class="card-kicker">Numbered list</span>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><span><strong>First point</strong> — short supporting detail.</span></div>
+          <div class="step"><span class="n">2</span><span><strong>Second point</strong> — short supporting detail.</span></div>
+          <div class="step"><span class="n">3</span><span><strong>Third point</strong> — short supporting detail.</span></div>
+        </div>
+      </div>
+      <p>End with the common mistake or misconception students should avoid.</p>
+      <div class="callout-warn"><span class="label">&#9888; Watch out</span><span>State the most common mistake or misconception for this topic, and say in a clause why it is wrong.</span></div>
+      <div class="callout-tip"><span class="label">&#128161; Mnemonic</span><span>A short phrase that makes the idea stick, followed by a few words on what it stands for.</span></div>
+    </section>
+    <div class="rule"></div>
+
+    <!-- QUIZ — rendered by app.js from QUESTIONS -->
+    <section class="quiz" id="quiz">
+      <div class="quiz-head">
+        <span class="kicker">Check your understanding</span>
+        <h2>Quiz · <span id="quiz-count"></span> questions</h2>
+        <p class="quiz-intro" id="quiz-intro"></p>
+        <div class="segments" id="segments"></div>
+        <span class="progress" id="progress"></span>
+      </div>
+      <div class="lock" id="lock" hidden><i class="ph ph-lock-simple"></i>Finish reading the notes above to unlock the quiz.</div>
+      <div class="qlist" id="qlist"></div>
+      <button class="btn btn-primary wide-btn" id="submit" hidden><i class="ph ph-check"></i><span></span></button>
+      <div class="pending" id="pending" hidden><i class="ph ph-hourglass-medium" style="font-size:18px"></i><span></span></div>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <div class="rule"></div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span class="kicker">Your result</span>
+        <div class="score-line"><span class="score" id="score"></span><span class="score-of">/ <span id="score-of"></span></span></div>
+        <p class="lede" id="verdict"></p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h3 style="margin-bottom:4px">By topic</h3>
+        <div id="bytopic"></div>
+      </div>
+      <div id="missed-wrap" style="display:flex;flex-direction:column;gap:10px">
+        <h3>Review missed · <span id="missed-count"></span></h3>
+        <div class="chips" id="missed"></div>
+      </div>
+      <button class="btn btn-primary wide-btn" id="retake"><i class="ph ph-arrow-counter-clockwise"></i>Retake quiz</button>
+    </section>
+
+    <footer>
+      <span><span data-course="code"></span> <span data-course="name"></span></span>
+      <button class="btn btn-ghost" id="to-top"><i class="ph ph-arrow-up"></i>Top</button>
+    </footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

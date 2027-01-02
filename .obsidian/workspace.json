@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+                "file": "study-notes/INTERN - Intern Prep Notes.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -33,7 +33,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "INF2009 - Edge Computing and Analytics Exam Notes"
+              "title": "INTERN - Intern Prep Notes"
             }
           }
         ],
@@ -212,25 +212,32 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "477d24468535af82",
+  "active": "b6b8ab2a45f8e749",
   "lastOpenFiles": [
+    "study-notes/templates/Daily Reading Templates.md",
+    "study-notes/templates/study-quiz-template-page.css",
+    "study-notes/templates/study-quiz-template-index.html",
+    "study-notes/templates/study-quiz-template-app.js",
+    "study-notes/templates/example-template.py",
+    "study-notes/templates/daily-reading-template-notes.md",
+    "study-notes/templates/daily-reading-generator.py",
+    "study-notes/templates",
+    "study-notes/INF2006 - Cloud Computing and Big Data Exam Notes.md",
+    "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+    "study-notes/INTERN - Intern Prep Notes.md",
+    "study-notes/index.md",
     "_to_delete/scripts__pycache__/tiling-check.cpython-310.pyc",
     "_to_delete/scripts__pycache__/boundary-score.cpython-310.pyc",
     "_to_delete/scripts__pycache__",
     "scripts/__pycache__/tiling-check.cpython-310.pyc",
-    "scripts/__pycache__/boundary-score.cpython-310.pyc",
-    "scripts/__pycache__",
     "study-notes/ICT2215 - Mobile Security Exam Notes.md",
     "wiki-education/meta/lint-report-2027-01-02.md",
-    "study-notes/index.md",
-    "study-notes/INTERN - Intern Prep Notes.md",
     "study-notes/INF2005 - Formula Sheet.md",
     "study-notes/INF2005 - Cyber Security Fundamentals Exam Notes.md",
     "study-notes/ICT3112 - Array Exercises Simple Guide.md",
     "study-notes/ICT3112 - Loop Invariants Simple Guide.md",
     "study-notes/ICT3113 - Performance Optimisation Exam Notes.md",
     "study-notes/ICT3113 - Performance Testing and Optimisation Cheat Sheet.md",
-    "study-notes/ICT3113 - Performance Testing and Optimisation Cheat Sheet.pdf",
     "wiki-finance/index.md",
     "mods/README.md",
     "wiki-job-interview/resources/_index.md",
@@ -241,15 +248,8 @@
     "wiki-finance/sources/short-only-rsi-index-futures-2026.md",
     "wiki-finance/sources/connors-alvarez-2009-etf-pattern-es-ty-long-short-replication.md",
     "wiki-finance/synthesis/research-long-short-perp-and-futures-strategy-screen.md",
-    "wiki-finance/concepts/sedIBopbT",
     "wiki-finance/concepts/crypto-carry-and-funding-arbitrage.md",
     "wiki-finance/sources/deng-2025-autoquant-perp-backtest-realism.md",
-    "wiki-finance/sources/omole-enke-2024-deep-learning-bitcoin-direction.md",
-    "wiki-finance/sources/bui-nguyen-2026-adaptivetrend-crypto-perps.md",
-    "wiki-finance/sources/moskowitz-ooi-pedersen-2012-time-series-momentum.md",
-    "skills/magic-ui/references",
-    "skills/magic-ui",
-    "skills/write-swift/LICENSE",
     "skills/shadcn/assets/shadcn.png",
     "skills/shadcn/assets/shadcn-small.png",
     "mods/blast-radius/screenshots/blast-radius-proceeded.png",
