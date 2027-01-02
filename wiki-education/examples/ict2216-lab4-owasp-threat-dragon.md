@@ -120,7 +120,7 @@ From the **Threat Model details view** (one level above the diagram editor):
 
 ## Section 4: Supplementary — Passwordless Design
 
-The lab includes reading links on passwordless authentication (relevant to[[secure-design-implementation]]] — passwordless auth design):
+The lab includes reading links on passwordless authentication (relevant to [[secure-design-implementation]] — passwordless auth design):
 - Microsoft Azure AD passwordless phone sign-in
 - Apple AuthenticationServices (passkeys / Face ID)
 - Google's password-free future
@@ -147,6 +147,6 @@ These tie to the course theme: authentication design decisions should use modern
 
 ## Related
 
--[[owasp-threat-dragon]]] — tool reference (stencil, UI, comparison table)
--[[threat-modeling]]] — underlying theory: STRIDE, DFDs, trust boundaries, 5-step process
--[[ict2216-lab3-threat-modeling-tool]]] — Lab 3 using Microsoft TMT (compare workflow)
+- [[owasp-threat-dragon]] — tool reference (stencil, UI, comparison table)
+- [[threat-modeling]] — underlying theory: STRIDE, DFDs, trust boundaries, 5-step process
+- [[ict2216-lab3-threat-modeling-tool]] — Lab 3 using Microsoft TMT (compare workflow)

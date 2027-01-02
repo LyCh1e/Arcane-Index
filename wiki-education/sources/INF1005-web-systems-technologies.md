@@ -48,8 +48,8 @@ tags: [source, web-development, html, css, javascript, php, nodejs, security, de
 
 | Page | Chapters Covered |
 |------|-----------------|
-|[[web-fundamentals\|Web Fundamentals (Internet, HTTP, DNS)]]] | 1, 2, 3, 4 |
-|[[html-and-css\|HTML and CSS]]] | 5, 6, 7, 8, 9 |
-|[[javascript-fundamentals\|JavaScript Fundamentals]]] | 10, 11, 12 |
-|[[server-side-web-development\|Server-Side Web Development (PHP, Node.js, Databases)]]] | 13, 14, 15, 16, 17, 18, 21 |
-|[[web-security-and-devops\|Web Security and DevOps]]] | 19, 20 |
+| [[web-fundamentals\|Web Fundamentals (Internet, HTTP, DNS)]] | 1, 2, 3, 4 |
+| [[html-and-css\|HTML and CSS]] | 5, 6, 7, 8, 9 |
+| [[javascript-fundamentals\|JavaScript Fundamentals]] | 10, 11, 12 |
+| [[server-side-web-development\|Server-Side Web Development (PHP, Node.js, Databases)]] | 13, 14, 15, 16, 17, 18, 21 |
+| [[web-security-and-devops\|Web Security and DevOps]] | 19, 20 |

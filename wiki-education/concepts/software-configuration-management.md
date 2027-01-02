@@ -287,7 +287,7 @@ Requirements → Design → Development ──► CI Pipeline ──► Staging 
 
 ## Related Pages
 
--[[sdlc-models|SDLC Models]]] — SCM practices apply across all SDLC models
--[[software-project-management|Software Project Management]]] — planning and tracking feed into change control
--[[web-security-and-devops|Web Security and DevOps]]] — CI/CD in the web development context
--[[INF2001-intro-software-engineering|INF2001 Source Index]]]
+- [[sdlc-models|SDLC Models]] — SCM practices apply across all SDLC models
+- [[software-project-management|Software Project Management]] — planning and tracking feed into change control
+- [[web-security-and-devops|Web Security and DevOps]] — CI/CD in the web development context
+- [[INF2001-intro-software-engineering|INF2001 Source Index]]

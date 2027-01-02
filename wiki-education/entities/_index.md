@@ -12,11 +12,11 @@ People, organisations, technologies, tools, methods, and datasets referenced acr
 
 | Note | Category | Related Concepts |
 |------|----------|-----------------|
-|[[graphrag-microsoft\|GraphRAG (Microsoft Research)]]] | technology |[[retrieval-augmented-generation]]],[[rag-architectures]]] |
-|[[llmlingua\|LLMLingua (Microsoft Research)]]] | technology |[[context-compression-llm]]],[[prompt-compression]]] |
-|[[nick-szabo\|Nick Szabo]]] | person |[[blockchain-technology]]] |
-|[[satoshi-nakamoto\|Satoshi Nakamoto]]] | person |[[blockchain-technology]]] |
-|[[vitalik-buterin\|Vitalik Buterin]]] | person |[[blockchain-technology]]] |
+| [[graphrag-microsoft\|GraphRAG (Microsoft Research)]] | technology | [[retrieval-augmented-generation]], [[rag-architectures]] |
+| [[llmlingua\|LLMLingua (Microsoft Research)]] | technology | [[context-compression-llm]], [[prompt-compression]] |
+| [[nick-szabo\|Nick Szabo]] | person | [[blockchain-technology]] |
+| [[satoshi-nakamoto\|Satoshi Nakamoto]] | person | [[blockchain-technology]] |
+| [[vitalik-buterin\|Vitalik Buterin]] | person | [[blockchain-technology]] |
 
 ## By Category
 
@@ -24,16 +24,16 @@ People, organisations, technologies, tools, methods, and datasets referenced acr
 
 | Entity | Related Concepts |
 |---|---|
-|[[nick-szabo\|Nick Szabo]]] |[[blockchain-technology]]] |
-|[[satoshi-nakamoto\|Satoshi Nakamoto]]] |[[blockchain-technology]]] |
-|[[vitalik-buterin\|Vitalik Buterin]]] |[[blockchain-technology]]] |
+| [[nick-szabo\|Nick Szabo]] | [[blockchain-technology]] |
+| [[satoshi-nakamoto\|Satoshi Nakamoto]] | [[blockchain-technology]] |
+| [[vitalik-buterin\|Vitalik Buterin]] | [[blockchain-technology]] |
 
 ### Technologies & Tools
 
 | Entity | Related Concepts |
 |---|---|
-|[[graphrag-microsoft\|GraphRAG (Microsoft Research)]]] |[[retrieval-augmented-generation]]],[[rag-architectures]]] |
-|[[llmlingua\|LLMLingua (Microsoft Research)]]] |[[context-compression-llm]]],[[prompt-compression]]] |
+| [[graphrag-microsoft\|GraphRAG (Microsoft Research)]] | [[retrieval-augmented-generation]], [[rag-architectures]] |
+| [[llmlingua\|LLMLingua (Microsoft Research)]] | [[context-compression-llm]], [[prompt-compression]] |
 
 ### Organisations & Institutions
 

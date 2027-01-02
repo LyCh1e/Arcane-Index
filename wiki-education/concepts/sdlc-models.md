@@ -220,8 +220,8 @@ Agile is a **mindset** codified in the Agile Manifesto (2001, signed by 17 indep
 
 ## Related Pages
 
--[[uml-modelling|UML Modelling]]] — models used at each SDLC phase
--[[requirements-engineering|Requirements Engineering]]] — in-depth RE process
--[[software-design-process|Software Design Process]]] — design phase in detail
--[[scrum-framework|Scrum Framework]]] — the dominant Agile method
--[[INF2001-intro-software-engineering|INF2001 Source Index]]]
+- [[uml-modelling|UML Modelling]] — models used at each SDLC phase
+- [[requirements-engineering|Requirements Engineering]] — in-depth RE process
+- [[software-design-process|Software Design Process]] — design phase in detail
+- [[scrum-framework|Scrum Framework]] — the dominant Agile method
+- [[INF2001-intro-software-engineering|INF2001 Source Index]]

@@ -18,7 +18,7 @@ The **Dependency Inversion Principle** (ICT2112) and **Hilt** (INF2007) are the 
 
 ## The Principle (ICT2112)
 
-From[[solid-and-design-patterns]]]:
+From [[solid-and-design-patterns]]:
 
 > **High-level modules should not depend on low-level modules. Both should depend on abstractions.**  
 > Abstractions should not depend on details. Details should depend on abstractions.
@@ -32,7 +32,7 @@ public class OrderService {
 }
 ```
 
-If the database changes to PostgreSQL, `OrderService` must be edited — the two are tightly coupled at the Content level (see[[software-design-process]]] coupling scale).
+If the database changes to PostgreSQL, `OrderService` must be edited — the two are tightly coupled at the Content level (see [[software-design-process]] coupling scale).
 
 The DIP fix: introduce an abstraction.
 
@@ -160,13 +160,13 @@ val viewModel = TaskViewModel(fakeRepo)
 // Test the ViewModel in pure JUnit, no Android, no Room, no network
 ```
 
-This directly satisfies the **Testability** quality attribute from[[software-design-process]]].
+This directly satisfies the **Testability** quality attribute from [[software-design-process]].
 
 ---
 
 ## The Singleton Connection
 
-`@Singleton` in Hilt and the **Singleton GoF pattern** from[[solid-and-design-patterns]]] serve the same purpose — ensuring exactly one instance exists — but Hilt does it transparently:
+`@Singleton` in Hilt and the **Singleton GoF pattern** from [[solid-and-design-patterns]] serve the same purpose — ensuring exactly one instance exists — but Hilt does it transparently:
 
 | GoF Singleton | Hilt @Singleton |
 |---------------|----------------|
@@ -199,7 +199,7 @@ SingletonComponent       → @Singleton     → app lifetime
 
 ## Design Smell Diagnosis
 
-When reviewing Android code for DIP violations, look for these design smells (from[[software-design-process]]]):
+When reviewing Android code for DIP violations, look for these design smells (from [[software-design-process]]):
 
 | Symptom | Smell | Fix |
 |---------|-------|-----|
@@ -236,8 +236,8 @@ Hilt is not magic — it is DIP made automatic. Every `@Inject constructor` is a
 
 ## See Also
 
--[[solid-and-design-patterns]]] — DIP definition, all SOLID principles, GoF Singleton
--[[software-design-process]]] — coupling scale; testability quality attribute; design smells
--[[kotlin-coroutines]]] — Hilt annotations and component hierarchy in full detail
--[[android-architecture]]] — MVVM architecture that DIP + Hilt makes testable
--[[data-mapper-repository-room-retrofit]]] — the complementary synthesis: how the Repository pattern bridges Data Mapper (ICT2112) and Room + Retrofit (INF2007)
+- [[solid-and-design-patterns]] — DIP definition, all SOLID principles, GoF Singleton
+- [[software-design-process]] — coupling scale; testability quality attribute; design smells
+- [[kotlin-coroutines]] — Hilt annotations and component hierarchy in full detail
+- [[android-architecture]] — MVVM architecture that DIP + Hilt makes testable
+- [[data-mapper-repository-room-retrofit]] — the complementary synthesis: how the Repository pattern bridges Data Mapper (ICT2112) and Room + Retrofit (INF2007)

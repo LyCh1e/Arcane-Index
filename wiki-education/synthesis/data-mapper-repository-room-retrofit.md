@@ -171,7 +171,7 @@ interface TaskApiService {
 | `Delete(id)` | `@DELETE("tasks/{id}")` |
 | Returns raw data | Returns DTO |
 
-The Repository consumes both Room DAO and Retrofit service and hides both behind the `TaskRepository` interface — acting as a **Facade** (see[[software-architecture-patterns]]]) over the two data gateways.
+The Repository consumes both Room DAO and Retrofit service and hides both behind the `TaskRepository` interface — acting as a **Facade** (see [[software-architecture-patterns]]) over the two data gateways.
 
 ---
 
@@ -225,7 +225,7 @@ class TaskViewModel @Inject constructor(
 }
 ```
 
-This violates the **Layered Architecture** rule (upper layers should not know the implementation of lower layers —[[software-architecture-patterns]]]). `@PrimaryKey`, `@ColumnInfo`, and schema-specific field names appear in the ViewModel. When the schema changes, the ViewModel must change too.
+This violates the **Layered Architecture** rule (upper layers should not know the implementation of lower layers — [[software-architecture-patterns]]). `@PrimaryKey`, `@ColumnInfo`, and schema-specific field names appear in the ViewModel. When the schema changes, the ViewModel must change too.
 
 The fix is always the same: insert a Repository that owns the mapping.
 
@@ -252,14 +252,14 @@ The fix is always the same: insert a Repository that owns the mapping.
 | Data Mapper | `Repository` + mapper extension functions | Translates Entity↔Domain↔DTO; keeps layers independent |
 | Facade | `Repository` hiding both DAO and Retrofit | Single interface to multiple data sources |
 
-The Android Repository is not one ICT2112 pattern — it is three at once: **Data Mapper** (translation), **Facade** (simplification), and the boundary that makes **DIP** possible (see[[dip-hilt-dependency-injection]]]). Recognising this makes both the ICT2112 theory and the INF2007 practice considerably clearer.
+The Android Repository is not one ICT2112 pattern — it is three at once: **Data Mapper** (translation), **Facade** (simplification), and the boundary that makes **DIP** possible (see [[dip-hilt-dependency-injection]]). Recognising this makes both the ICT2112 theory and the INF2007 practice considerably clearer.
 
 ---
 
 ## See Also
 
--[[software-architecture-patterns]]] — Data Mapper, Active Record, TDG, Facade, Layered Architecture
--[[solid-and-design-patterns]]] — Facade, DIP, and the Singleton used for `AppDatabase`
--[[android-architecture]]] — Room, ViewModel, MVVM full detail
--[[kotlin-coroutines]]] — Retrofit, Hilt modules, `@Inject constructor`
--[[dip-hilt-dependency-injection]]] — complementary synthesis: how DIP + Hilt enables the Repository interface to be injected
+- [[software-architecture-patterns]] — Data Mapper, Active Record, TDG, Facade, Layered Architecture
+- [[solid-and-design-patterns]] — Facade, DIP, and the Singleton used for `AppDatabase`
+- [[android-architecture]] — Room, ViewModel, MVVM full detail
+- [[kotlin-coroutines]] — Retrofit, Hilt modules, `@Inject constructor`
+- [[dip-hilt-dependency-injection]] — complementary synthesis: how DIP + Hilt enables the Repository interface to be injected

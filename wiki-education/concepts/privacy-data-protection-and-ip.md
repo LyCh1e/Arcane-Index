@@ -118,7 +118,7 @@ Post-9/11, governments introduced sweeping surveillance powers in the name of co
 
 ## Information Security — Ethical Dimensions
 
-*(Technical details of the CIA Triad covered in[[secure-software-requirements|Secure Software Requirements]]].)*
+*(Technical details of the CIA Triad covered in [[secure-software-requirements|Secure Software Requirements]].)*
 
 ### Malware Types
 

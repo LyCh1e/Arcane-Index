@@ -255,7 +255,7 @@ Dense Q&A and definition cards for exam preparation. Covers processes, schedulin
 
 ## See Also
 
--[[os-processes-and-threads|Processes and Threads]]]
--[[cpu-scheduling-and-synchronisation|CPU Scheduling and Synchronisation]]]
--[[memory-and-virtual-memory|Memory and Virtual Memory]]]
--[[deadlocks|Deadlocks]]]
+- [[os-processes-and-threads|Processes and Threads]]
+- [[cpu-scheduling-and-synchronisation|CPU Scheduling and Synchronisation]]
+- [[memory-and-virtual-memory|Memory and Virtual Memory]]
+- [[deadlocks|Deadlocks]]

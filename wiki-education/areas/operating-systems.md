@@ -26,11 +26,11 @@ The OS is the layer between hardware and applications. It provides process manag
 
 | Page | What It Covers |
 |------|---------------|
-|[[os-processes-and-threads\|OS Fundamentals & Processes]]] | OS roles, system calls, privilege modes, process states/PCB, IPC, threads |
-|[[cpu-scheduling-and-synchronisation\|CPU Scheduling & Synchronisation]]] | FCFS/SJF/RR/CFS algorithms, race conditions, mutex, semaphores |
-|[[file-systems\|File Systems]]] | Allocation methods (contiguous/linked/indexed), directory structures, inode |
-|[[memory-and-virtual-memory\|Memory & Virtual Memory]]] | Paging, TLB, demand paging, page replacement, thrashing |
-|[[deadlocks\|Deadlocks]]] | 4 conditions, Banker's algorithm, detection, recovery |
+| [[os-processes-and-threads\|OS Fundamentals & Processes]] | OS roles, system calls, privilege modes, process states/PCB, IPC, threads |
+| [[cpu-scheduling-and-synchronisation\|CPU Scheduling & Synchronisation]] | FCFS/SJF/RR/CFS algorithms, race conditions, mutex, semaphores |
+| [[file-systems\|File Systems]] | Allocation methods (contiguous/linked/indexed), directory structures, inode |
+| [[memory-and-virtual-memory\|Memory & Virtual Memory]] | Paging, TLB, demand paging, page replacement, thrashing |
+| [[deadlocks\|Deadlocks]] | 4 conditions, Banker's algorithm, detection, recovery |
 
 ---
 
@@ -46,11 +46,11 @@ The OS is the layer between hardware and applications. It provides process manag
 
 ## Cross-Domain Connections
 
--[[ict1011-ict1012-architecture-bridge|Hardware Paging → OS Virtual Memory]]] — how ICT1011 paging mechanism becomes ICT1012 virtual memory policy
--[[io-and-memory-systems|I/O & Memory Systems]]] (ICT1011) — hardware SRAM/DRAM/TLB that OS manages
--[[deadlocks|Deadlocks]]] ↔[[cpu-scheduling-and-synchronisation|Synchronisation]]] — semaphore misuse causes deadlock
+- [[ict1011-ict1012-architecture-bridge|Hardware Paging → OS Virtual Memory]] — how ICT1011 paging mechanism becomes ICT1012 virtual memory policy
+- [[io-and-memory-systems|I/O & Memory Systems]] (ICT1011) — hardware SRAM/DRAM/TLB that OS manages
+- [[deadlocks|Deadlocks]] ↔ [[cpu-scheduling-and-synchronisation|Synchronisation]] — semaphore misuse causes deadlock
 
 ---
 
 ## Study Notes
-[[ict1012-operating-systems-study-notes|ICT1012 Study Notes]]] — exam-prep flashcard summaries
+[[ict1012-operating-systems-study-notes|ICT1012 Study Notes]] — exam-prep flashcard summaries

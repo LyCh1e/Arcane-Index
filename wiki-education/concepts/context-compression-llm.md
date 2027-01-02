@@ -68,7 +68,7 @@ Techniques that reduce the token count of the input prompt itself, at inference 
 - **LongLLMLingua**: adds question-aware coarse-to-fine strategy and document reordering; boosts performance by up to 21.4% on long-context tasks with fewer tokens
 - **Evaluator Heads** (2025): training-free; identifies specific attention heads that signal token importance; uses these to prune at inference time with no gradient updates
 
-See[[prompt-compression]]] for the full treatment.
+See [[prompt-compression]] for the full treatment.
 
 ### 3. KV Cache Compression
 
@@ -79,7 +79,7 @@ Strategies:
 - **Quantisation** (KVQuant): reduce numerical precision of cached tensors (e.g., from FP16 to INT4)
 - **Layer sharing** (KVSharer): share KV representations across dissimilar transformer layers
 
-See[[kv-cache-compression]]] for the full treatment.
+See [[kv-cache-compression]] for the full treatment.
 
 ### 4. Soft Prompt Compression (Latent Compression)
 

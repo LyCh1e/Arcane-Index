@@ -163,6 +163,6 @@ In professional ethics, whistleblowing is considered only with a **good motive**
 
 ## Connections
 
--[[ethical-frameworks|Ethical Frameworks]]] — normative theories that ground workplace ethical reasoning
--[[secure-software-requirements|Secure Software Requirements (CIA + AAA)]]] — ACM 2.9 duty to build secure systems
--[[ai-ethics-and-digital-society|AI Ethics and the Digital Society]]] — conformity and authority biases relevant to AI deployment decisions
+- [[ethical-frameworks|Ethical Frameworks]] — normative theories that ground workplace ethical reasoning
+- [[secure-software-requirements|Secure Software Requirements (CIA + AAA)]] — ACM 2.9 duty to build secure systems
+- [[ai-ethics-and-digital-society|AI Ethics and the Digital Society]] — conformity and authority biases relevant to AI deployment decisions

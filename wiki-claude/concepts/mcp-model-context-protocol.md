@@ -26,7 +26,7 @@ sources:
 
 ## Definition
 
-The **Model Context Protocol (MCP)** is an open standard and open-source protocol introduced by Anthropic on 25 November 2024. It standardises how AI systems — particularly large language models — connect to external tools, data sources, and systems. MCP replaces fragmented, one-off integrations with a single, provider-agnostic protocol analogous to USB-C for AI applications. (Source:[[anthropic-mcp-launch-2024]]])
+The **Model Context Protocol (MCP)** is an open standard and open-source protocol introduced by Anthropic on 25 November 2024. It standardises how AI systems — particularly large language models — connect to external tools, data sources, and systems. MCP replaces fragmented, one-off integrations with a single, provider-agnostic protocol analogous to USB-C for AI applications. (Source: [[anthropic-mcp-launch-2024]])
 
 ## Origin
 
@@ -101,7 +101,7 @@ TypeScript is the primary language of the reference implementation. The Python S
 
 ## November 2025 Specification Highlights
 
-The 2025-11-25 release is the most significant update since launch. (Source:[[mcp-spec-2025-11-25]]])
+The 2025-11-25 release is the most significant update since launch. (Source: [[mcp-spec-2025-11-25]])
 
 **Async Tasks primitive**: Any request can return a task handle instead of a blocking response. Clients poll or subscribe for status transitions (`working` → `input_required` → `completed` / `failed`). Enables long-running agent workflows.
 
@@ -135,11 +135,11 @@ The recommended production pattern is both: function calling for application-spe
 
 ## Governance
 
-MCP is governed by the[[agentic-ai-foundation-aaif]]] (AAIF), a Linux Foundation project. Co-founders: Anthropic, OpenAI, Block. Supporting members include AWS, Google DeepMind, Microsoft, Cloudflare, GitHub, and Bloomberg. The maintainer group has 9 core leaders and 58 maintainers as of November 2025.
+MCP is governed by the [[agentic-ai-foundation-aaif]] (AAIF), a Linux Foundation project. Co-founders: Anthropic, OpenAI, Block. Supporting members include AWS, Google DeepMind, Microsoft, Cloudflare, GitHub, and Bloomberg. The maintainer group has 9 core leaders and 58 maintainers as of November 2025.
 
 ## Security
 
-See[[mcp-security]]] for a dedicated treatment of the known vulnerability classes (prompt injection, tool poisoning, rug pull attacks, supply chain risks).
+See [[mcp-security]] for a dedicated treatment of the known vulnerability classes (prompt injection, tool poisoning, rug pull attacks, supply chain risks).
 
 ## Open Questions
 

@@ -680,12 +680,12 @@ flowchart TD
 
 ## 16. Cross-Domain Connections
 
-- **Cryptography** →[[secure-design-implementation]]] (hash functions, digital signatures, asymmetric crypto — same primitives as HTTPS/TLS)
+- **Cryptography** → [[secure-design-implementation]] (hash functions, digital signatures, asymmetric crypto — same primitives as HTTPS/TLS)
 - **Distributed Systems** → consensus is a special case of the Byzantine Generals Problem; PBFT is used in Hyperledger
-- **Security** →[[threat-modeling]]] (STRIDE applies: Spoofing = stolen private key; Tampering = 51 % attack; Repudiation = public ledger prevents; DoS = mempool spam)
-- **Databases** →[[relational-database-fundamentals]]] (blockchain trades ACID transactional guarantees for distributed trustlessness)
-- **Networking** →[[tcp-ip-network-model]]] (blockchain nodes communicate over TCP/IP using gossip protocols; peer discovery via DNS seeds or DHT)
-- **Software Architecture** →[[software-architecture-patterns]]] (blockchain as an event-sourced, append-only log — similar to event sourcing pattern)
+- **Security** → [[threat-modeling]] (STRIDE applies: Spoofing = stolen private key; Tampering = 51 % attack; Repudiation = public ledger prevents; DoS = mempool spam)
+- **Databases** → [[relational-database-fundamentals]] (blockchain trades ACID transactional guarantees for distributed trustlessness)
+- **Networking** → [[tcp-ip-network-model]] (blockchain nodes communicate over TCP/IP using gossip protocols; peer discovery via DNS seeds or DHT)
+- **Software Architecture** → [[software-architecture-patterns]] (blockchain as an event-sourced, append-only log — similar to event sourcing pattern)
 
 ---
 
@@ -693,19 +693,19 @@ flowchart TD
 
 ## 17. Live Statistics (2025–2026)
 
-> Data sourced from autoresearch session 2026-06-12. See[[research-blockchain-technology]]] for full synthesis.
+> Data sourced from autoresearch session 2026-06-12. See [[research-blockchain-technology]] for full synthesis.
 
 ### Security & Losses
 
 | Metric | Figure | Source |
 |---|---|---|
-| Total crypto stolen (2025) | **>$3.4 billion** |[[chainalysis-crypto-crime-report-2025]]] |
+| Total crypto stolen (2025) | **>$3.4 billion** | [[chainalysis-crypto-crime-report-2025]] |
 | Largest single hack (Bybit, 2025) | **$1.5 billion** | Chainalysis |
 | DPRK attributed theft (2025) | **≥$2.02 billion** | Chainalysis |
 | DeFi losses (2025) | **$680 million** | Chainalysis |
 | DeFi losses peak (2022) | $2.62 billion | Chainalysis |
 | Median loss per DeFi incident | $1.5M (down from $6M in 2022) | Chainalysis |
-| Q1 2026 smart contract incidents | **44 incidents · $482M losses** |[[hacken-smart-contract-vulnerabilities-2025]]] |
+| Q1 2026 smart contract incidents | **44 incidents · $482M losses** | [[hacken-smart-contract-vulnerabilities-2025]] |
 | MEV extraction since June 2020 | **>$1 billion** | Hacken |
 
 ### Layer 2 Market
@@ -721,7 +721,7 @@ flowchart TD
 
 | Metric | Figure | Source |
 |---|---|---|
-| Countries exploring CBDCs | **146** (98 % of global GDP) |[[atlantic-council-cbdc-tracker-2026]]] |
+| Countries exploring CBDCs | **146** (98 % of global GDP) | [[atlantic-council-cbdc-tracker-2026]] |
 | Retail CBDCs fully launched | **3** (Bahamas, Jamaica, Nigeria) | Atlantic Council |
 | China e-CNY transactions | 3.4 billion (16.7 trillion RMB) | Atlantic Council |
 | mBridge volume growth | 2,500× since 2022 pilot | Atlantic Council |

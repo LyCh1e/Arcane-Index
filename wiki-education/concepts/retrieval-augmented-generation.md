@@ -191,15 +191,15 @@ A faithfulness score of 0.5 means half the answer's claims are unsupported — t
 
 ## RAG and Related Concepts
 
-- **MCP Resources primitive**: The[[mcp-model-context-protocol]]] Resources primitive is MCP's standardised way of exposing retrievable data to an LLM host — effectively RAG built into the protocol layer.
-- **Context compression**: When retrieved chunks are too long for the context window,[[context-compression-llm]]] techniques (prompt compression, summarisation) can reduce their token footprint before injection.
-- **Agentic RAG**: See[[rag-architectures]]] for the full architecture taxonomy, including agentic patterns where the LLM controls when and what to retrieve.
+- **MCP Resources primitive**: The [[mcp-model-context-protocol]] Resources primitive is MCP's standardised way of exposing retrievable data to an LLM host — effectively RAG built into the protocol layer.
+- **Context compression**: When retrieved chunks are too long for the context window, [[context-compression-llm]] techniques (prompt compression, summarisation) can reduce their token footprint before injection.
+- **Agentic RAG**: See [[rag-architectures]] for the full architecture taxonomy, including agentic patterns where the LLM controls when and what to retrieve.
 
 ---
 
 ## Key Entities and Tools
 
--[[graphrag-microsoft]]]: Microsoft's graph-based RAG variant using knowledge graphs and community summaries.
+- [[graphrag-microsoft]]: Microsoft's graph-based RAG variant using knowledge graphs and community summaries.
 - **RAGAS**: Python library for RAG evaluation (`pip install ragas`).
 - **LangChain / LlamaIndex**: The two dominant RAG orchestration frameworks.
 - **Pinecone, Chroma, Weaviate, Qdrant, pgvector**: Popular vector databases.

@@ -24,12 +24,12 @@ The full relational database stack from the ACID guarantees and relational model
 
 | Page | What It Covers |
 |------|---------------|
-|[[relational-database-fundamentals\|Relational DB Fundamentals]]] | ACID, 6 design stages, relational model, keys (super/candidate/primary/foreign), integrity |
-|[[relational-algebra-and-sql\|Relational Algebra & SQL]]] | 6 fundamental RA operators (σ/π/∪/−/×/ρ), full SQL syntax (SELECT…GROUP BY…HAVING), optimisation |
-|[[database-normalisation\|Database Normalisation]]] | FDs, Armstrong's axioms, FD closure, BCNF decomposition (lossless but not always dependency-preserving) |
-|[[er-diagrams\|Entity-Relationship Diagrams]]] | ER notation (entity/relationship/attribute), cardinality, participation, weak entity, ISA, ER→schema translation |
-|[[database-indexing-transactions\|Indexing & Transactions]]] | Hash index (O(1) equality), B+ tree (O(log n), range queries), ACID transactions, locking, optimistic concurrency, WAL |
-|[[nosql-and-data-warehousing\|NoSQL & Data Warehousing]]] | Key-value/document/columnar/graph stores, ETL, star/snowflake schemas, OLAP cube operations |
+| [[relational-database-fundamentals\|Relational DB Fundamentals]] | ACID, 6 design stages, relational model, keys (super/candidate/primary/foreign), integrity |
+| [[relational-algebra-and-sql\|Relational Algebra & SQL]] | 6 fundamental RA operators (σ/π/∪/−/×/ρ), full SQL syntax (SELECT…GROUP BY…HAVING), optimisation |
+| [[database-normalisation\|Database Normalisation]] | FDs, Armstrong's axioms, FD closure, BCNF decomposition (lossless but not always dependency-preserving) |
+| [[er-diagrams\|Entity-Relationship Diagrams]] | ER notation (entity/relationship/attribute), cardinality, participation, weak entity, ISA, ER→schema translation |
+| [[database-indexing-transactions\|Indexing & Transactions]] | Hash index (O(1) equality), B+ tree (O(log n), range queries), ACID transactions, locking, optimistic concurrency, WAL |
+| [[nosql-and-data-warehousing\|NoSQL & Data Warehousing]] | Key-value/document/columnar/graph stores, ETL, star/snowflake schemas, OLAP cube operations |
 | [[mysql-and-mariadb-for-developers\|MySQL and MariaDB for Developers]] | InnoDB indexes, isolation levels, lost updates, `EXPLAIN`, and how the two products differ |
 
 ---
@@ -46,11 +46,11 @@ The full relational database stack from the ACID guarantees and relational model
 
 ## Cross-Domain Connections
 
--[[data-structures-fundamentals|Data Structures]]] — B-Trees in INF1008 provide the algorithmic perspective on B+ tree indexes
--[[server-side-web-development|Server-Side Web Dev]]] — PDO/MySQL in INF1005 is the practical application of INF2003's SQL theory
--[[maths-to-ml-bridge|Mathematics → ML]]] — descriptive statistics underpin CRISP-DM data understanding phase
+- [[data-structures-fundamentals|Data Structures]] — B-Trees in INF1008 provide the algorithmic perspective on B+ tree indexes
+- [[server-side-web-development|Server-Side Web Dev]] — PDO/MySQL in INF1005 is the practical application of INF2003's SQL theory
+- [[maths-to-ml-bridge|Mathematics → ML]] — descriptive statistics underpin CRISP-DM data understanding phase
 
 ---
 
 ## Study Notes
-[[inf2003-database-systems-study-notes|INF2003 Study Notes]]] — exam-prep summaries
+[[inf2003-database-systems-study-notes|INF2003 Study Notes]] — exam-prep summaries

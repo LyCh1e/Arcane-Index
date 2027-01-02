@@ -51,9 +51,9 @@ Full module notes covering software design from first principles through to cons
 
 ## Key Concepts Generated
 
--[[software-design-process]]] — Design process, quality attributes, drivers, coupling, cohesion, ATAM, design smells, construction design
--[[software-architecture-patterns]]] — Layered architecture, domain/data-source/presentation layer patterns, SOA/Microservices patterns
--[[solid-and-design-patterns]]] — SOLID principles and full GoF catalogue (updated to include all 23 patterns with C# examples)
+- [[software-design-process]] — Design process, quality attributes, drivers, coupling, cohesion, ATAM, design smells, construction design
+- [[software-architecture-patterns]] — Layered architecture, domain/data-source/presentation layer patterns, SOA/Microservices patterns
+- [[solid-and-design-patterns]] — SOLID principles and full GoF catalogue (updated to include all 23 patterns with C# examples)
 
 ---
 

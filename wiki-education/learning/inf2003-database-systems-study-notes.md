@@ -213,7 +213,7 @@ Dense Q&A and definition cards for exam preparation. Covers relational fundament
 
 ## See Also
 
--[[relational-database-fundamentals|Relational Database Fundamentals]]]
--[[relational-algebra-and-sql|Relational Algebra and SQL]]]
--[[database-normalisation|Database Normalisation]]]
--[[database-indexing-transactions|Database Indexing and Transactions]]]
+- [[relational-database-fundamentals|Relational Database Fundamentals]]
+- [[relational-algebra-and-sql|Relational Algebra and SQL]]
+- [[database-normalisation|Database Normalisation]]
+- [[database-indexing-transactions|Database Indexing and Transactions]]

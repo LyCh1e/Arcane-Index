@@ -72,77 +72,77 @@ tags: [meta, archive]
 
 ## Previous Session
 
-2026-11-25 (ingest). **Session: ingest of two ICT3112 exercise PDFs.** New:[[ict3112-array-exercises-solved]]],[[ict3112-loop-invariant-exercises-recorded-lecture]]],[[select-store-axioms]]],[[ict3112-array-exercises-worked]]],[[ict3112-loop-invariant-exercises-worked]]]. Updated:[[loop-invariants]]],[[hoare-logic]]],[[software-verification-validation]]], ICT3112 study notes.
+2026-11-25 (ingest). **Session: ingest of two ICT3112 exercise PDFs.** New: [[ict3112-array-exercises-solved]], [[ict3112-loop-invariant-exercises-recorded-lecture]], [[select-store-axioms]], [[ict3112-array-exercises-worked]], [[ict3112-loop-invariant-exercises-worked]]. Updated: [[loop-invariants]], [[hoare-logic]], [[software-verification-validation]], ICT3112 study notes.
 
 **Loop-invariant recipe fixes:** replace the final value of the progress variable (count-down loops end at 0, not n), run the undo-check, drop the conjunct of Q that the negated guard gives (integer sqrt), add helper relations (`k = 2i + 1`) and, for in-place array updates, a "not touched yet" region. **Array writes:** substitute, apply select-store with a `j = i` / `j != i` split, then add definedness; put `sizeof(a) = n` in the invariant. The array PDF has 4 exercises, not 5.
 
 ## Previous Session
 
-2026-11-24 (ingest). **Session: ingest — ICT3113 Lec10 "Introduction to AI Agents".** New:[[ict3113-pod-l10-intro-ai-agents]]],[[agent-harness]]]. Updated:[[ai-agent-architecture]]],[[performance-optimisation-design]]]; ICT3113 study notes gained §17.
+2026-11-24 (ingest). **Session: ingest — ICT3113 Lec10 "Introduction to AI Agents".** New: [[ict3113-pod-l10-intro-ai-agents]], [[agent-harness]]. Updated: [[ai-agent-architecture]], [[performance-optimisation-design]]; ICT3113 study notes gained §17.
 
 **Agent = model + harness.** Only *think* calls the model; act, observe, verify and stop are ordinary code. Six components: agentic loop, tools, instructions, context and memory, environment, verification. **Tool results steer the next action** (an informative error beats `Error.`), **an enforced restriction beats an instruction**, and **context is resent in full each call** (demo prompts 188 to 404 tokens, 1,454 total). Demo: llama3.2 alone cannot open the file; in a harness it finds p95 = 1,163.7 ms in five steps. The lecture itself says this task does not need an agent.
 
 ## Previous Session
 
-2026-11-22 (ingest). **Session: ingest — INF2005 Week 10 Tutorial, Network Scanning and Packet Analysis.** New:[[inf2005-week10-tutorial-scanning-packet-analysis]]],[[inf2005-week10-tutorial-worked-answers]]],[[nmap-scan-types]]],[[wireshark-packet-analysis]]]. Updated:[[digital-forensics]]],[[network-security-attacks]]], INF2005 study notes (§11B) and formula sheet.
+2026-11-22 (ingest). **Session: ingest — INF2005 Week 10 Tutorial, Network Scanning and Packet Analysis.** New: [[inf2005-week10-tutorial-scanning-packet-analysis]], [[inf2005-week10-tutorial-worked-answers]], [[nmap-scan-types]], [[wireshark-packet-analysis]]. Updated: [[digital-forensics]], [[network-security-attacks]], INF2005 study notes (§11B) and formula sheet.
 
 **Cleartext protocols give everything away; the trace shape tells you the attack.** From the captures: Telnet login `fake` / `user` (OpenBSD host); FTP showed 1,406 password attempts (703 distinct words, each against `admin` and `administrator`) with only `530` failures, a dictionary brute force that did not succeed; MSN Messenger on port 1863 exposed both accounts and the chat; SIP set up a call and RTP carried the audio. A scan sends bare SYNs, whereas a guessing attack completes each handshake and fails at the login. Nmap: `-sS` half-open, `-sT` full handshake, `-sU` slow, and the comprehensive scan adds all 65,535 ports plus NSE vuln and exploit scripts. **Open:** Tasks 1–4 need the live lab network, Task 9 your own capture, and Task 8's language needs listening to the RTP stream.
 
 ## Previous Session
 
-2026-11-19 (ingest). **Session: ingest — ICT3113 Lec09 "Where a Database-Backed Request Spends Its Time".** New:[[ict3113-pod-l9-database-request-time]]],[[n-plus-one-query-problem]]],[[query-plans-and-slow-queries]]],[[saga-pattern]]],[[ict3113-lec09-worked-examples]]]. Updated:[[connection-pool-diagnosis]]], the Week 12 lab source page, ICT3113 study notes (§16.5), formula sheet and cheat sheet.
+2026-11-19 (ingest). **Session: ingest — ICT3113 Lec09 "Where a Database-Backed Request Spends Its Time".** New: [[ict3113-pod-l9-database-request-time]], [[n-plus-one-query-problem]], [[query-plans-and-slow-queries]], [[saga-pattern]], [[ict3113-lec09-worked-examples]]. Updated: [[connection-pool-diagnosis]], the Week 12 lab source page, ICT3113 study notes (§16.5), formula sheet and cheat sheet.
 
 **This is the lecture the Week 12 lab was missing.** One number, hold time: a pool of c connections serves at most c ÷ hold time requests per second, and hold time ≈ N × time per query + other time while borrowed. Three contributors, three instruments, three fixes: (1) too many queries, found in the **query log**, fixed by one join; (2) too much time per query, found in the **plan** (`EXPLAIN ANALYZE`), fixed by an index, a histogram for skewed data, or a rewrite that lets the index work; (3) other work while holding the connection, found in the **pool metrics**, fixed by splitting the transaction around the slow call (a **saga**: 305 ms to 8 ms, ceiling 33 to 1,250 req/s). A bigger pool is the last knob, not the first. The plan cannot see causes 1 and 3. **Gap:** printed slides 18 to 21, including the "huge data" slide, are not in the file.
 
 ## Previous Session
 
-2026-11-14 (writer + editor). **Session: ICT3112 Assignment 2 report check.** The `docs/report.md` draft was compared with the deliverable (at most four pages: results, decisions, implementation approach); the assignment PDF is password-protected, so the check used the user's wording. Revised draft saved as `Assignment2/docs/report_revised.md`. **Lesson:** the original Table 1 contradicted the saved logs for three benchmarks, and the `sum_bug` explanation was wrong: the repair fixed overflow goals, while the Annotator's first contract already matched the buggy `i <= n` loop. Nothing in the loop compares contract with English comment except the user review. Details in[[ict3112-assignment2-verification-loop]]].
+2026-11-14 (writer + editor). **Session: ICT3112 Assignment 2 report check.** The `docs/report.md` draft was compared with the deliverable (at most four pages: results, decisions, implementation approach); the assignment PDF is password-protected, so the check used the user's wording. Revised draft saved as `Assignment2/docs/report_revised.md`. **Lesson:** the original Table 1 contradicted the saved logs for three benchmarks, and the `sum_bug` explanation was wrong: the repair fixed overflow goals, while the Annotator's first contract already matched the buggy `i <= n` loop. Nothing in the loop compares contract with English comment except the user review. Details in [[ict3112-assignment2-verification-loop]].
 
 ## Previous Session
 
-2026-11-13 (ingest). **Session: ingest — ICT3113 "Lec08" Learning Kubernetes & Docker Fundamentals.** No new pages: the file is the same Dell deck already ingested as Lec 11–12 (63 numbered slides, identical text), so[[ict3113-pod-lec11-12-kubernetes-docker]]] was extended with the monolith and container details it lacked and the self-paced course material (Docker assessment 25 questions, 80% pass; ten-module Exploring Kubernetes course; learning path Kickstart, Docker course, Retrospective). Lec08 is the "Intro" session. **It does not contain the Week 12 lab's method** (pools, hold time, three causes), so that method has no source in the vault beyond the lab deck; the Week 12 pages now say so.
+2026-11-13 (ingest). **Session: ingest — ICT3113 "Lec08" Learning Kubernetes & Docker Fundamentals.** No new pages: the file is the same Dell deck already ingested as Lec 11–12 (63 numbered slides, identical text), so [[ict3113-pod-lec11-12-kubernetes-docker]] was extended with the monolith and container details it lacked and the self-paced course material (Docker assessment 25 questions, 80% pass; ten-module Exploring Kubernetes course; learning path Kickstart, Docker course, Retrospective). Lec08 is the "Intro" session. **It does not contain the Week 12 lab's method** (pools, hold time, three causes), so that method has no source in the vault beyond the lab deck; the Week 12 pages now say so.
 
 ## Previous Session
 
-2026-11-13 (ingest, later). **Session: ingest — ICT3113 Week 11 Lab (Lec07) and Week 12 Lab (Lec08).** New:[[ict3113-pod-lab-wk11-load-stress]]],[[ict3113-pod-lab-wk12-slow-endpoint]]],[[ict3113-lab-wk11-load-stress-build-c]]],[[ict3113-lab-wk12-slow-endpoint-worked]]],[[connection-pool-diagnosis]]]. Updated:[[performance-engineering]]],[[queueing-theory]]],[[performance-optimisation-design]]].
+2026-11-13 (ingest, later). **Session: ingest — ICT3113 Week 11 Lab (Lec07) and Week 12 Lab (Lec08).** New: [[ict3113-pod-lab-wk11-load-stress]], [[ict3113-pod-lab-wk12-slow-endpoint]], [[ict3113-lab-wk11-load-stress-build-c]], [[ict3113-lab-wk12-slow-endpoint-worked]], [[connection-pool-diagnosis]]. Updated: [[performance-engineering]], [[queueing-theory]], [[performance-optimisation-design]].
 
 **A stress test names a fault that a load test cannot.** Week 11: ceiling near 1/S, CPU near idle and about one request in service (ceiling × S) mean requests are taking turns; the candidate is a lock held around the slow PBKDF2 `verify()`, fixed by locking only the store write. Check the generator count + 21 against the server log. Week 12 (pen and paper): pool c = 10, hold S = 480 ms gives ceiling 20.8 req/s and 86% utilisation at the 18 req/s knee, 5.6 requests waiting; the database is at 22% CPU, so the pool is the limit. Of the 480 ms, 470 ms is non-database work (cause 3), so a pool of 30 (ceiling 62.5 req/s) would not shorten requests. After moving that work out: hold 10 ms, ceiling 1,000 req/s, utilisation 4% at 40 req/s, but a request still takes about 480 ms. Both handouts have blank tables; Week 11 is not yet run, Week 12 answers are my working, and the Week 12 method has no source beyond the lab deck.
 
 ## Previous Session
 
-2026-11-13 (ingest). **Session: ingest — INF2005 CSF IoT Security.** New:[[inf2005-csf-iot-security]]],[[iot-security]]]. Updated:[[network-security-attacks]]],[[wireless-and-iot]]]; INF2005 study notes gained §11C.
+2026-11-13 (ingest). **Session: ingest — INF2005 CSF IoT Security.** New: [[inf2005-csf-iot-security]], [[iot-security]]. Updated: [[network-security-attacks]], [[wireless-and-iot]]; INF2005 study notes gained §11C.
 
 **An IoT device is a physical device running an OS, so all system attacks apply to it.** Five challenges: weak authentication, no encryption, vulnerable firmware, insecure communications, hard to patch. Eight attacks: buffer overflow, code injection, XSS, password attack, MitM sniffing and spoofing, botnet enslaving, data leakage. Mirai (2016) was built on default credentials (Krebs 630 Gbps, OVH 1.1 Tbps, Dyn). The slides give no defences; the concept page's fixes are marked as additions. The Defence and Forensics raw files were re-saved today but are unchanged, so they were skipped.
 
 ## Previous Session
 
-2026-11-13. **Session: ICT3113 Assignment 2, Step 3 prediction record.** New:[[model-cascade-break-even]]]. `predictions_a2.md` was committed on branch `Assignment_2` before any A2 benchmark run (memory check and Step 4 still to do). Cascade is A (`llama3.2:1b`) → C (`qwen2.5:7b`) with category-based escalation; S1 trusts only *Credit reporting* (~55% escalated), S2 also trusts *Bank account* (~3% escalated). Predicted: only C alone passes the accuracy limits (65.6% overall); S1 ≈ 52%, S2 ≈ 22%. **Lesson:** mean cascade latency is `t_small + f × t_large`, so the cascade is faster on average below f = 1 − t_small/t_large (≈ 77% here), even though every escalated ticket is slower and p95 does not improve. Latency is bimodal, so p50 is unstable when f is near 50%. Predictions were built by simulating the cascade offline on the tuning split from A1 prediction records; the test split was not simulated.
+2026-11-13. **Session: ICT3113 Assignment 2, Step 3 prediction record.** New: [[model-cascade-break-even]]. `predictions_a2.md` was committed on branch `Assignment_2` before any A2 benchmark run (memory check and Step 4 still to do). Cascade is A (`llama3.2:1b`) → C (`qwen2.5:7b`) with category-based escalation; S1 trusts only *Credit reporting* (~55% escalated), S2 also trusts *Bank account* (~3% escalated). Predicted: only C alone passes the accuracy limits (65.6% overall); S1 ≈ 52%, S2 ≈ 22%. **Lesson:** mean cascade latency is `t_small + f × t_large`, so the cascade is faster on average below f = 1 − t_small/t_large (≈ 77% here), even though every escalated ticket is slower and p95 does not improve. Latency is bimodal, so p50 is unstable when f is near 50%. Predictions were built by simulating the cascade offline on the tuning split from A1 prediction records; the test split was not simulated.
 
 ## Previous Session
 
-2026-11-10. **Session: Learnix UAT UI fixes.** New:[[customtkinter-scaling-clips-fixed-widths]]]. Settings now applies theme and font size only on an "Apply changes" button, behind one "Applying changes…" loading screen (`theme.loading_cover`, shared with the theme rebuild). Admins get an "Admin" badge, a "Switch view:" button and an "Admin Dashboard" title; the welcome greeting explains Learnix and groups its suggested questions (`knowledge.hints.get_hint_groups`). **Lesson:** CTk widget scaling multiplies wraplengths and fixed widths too, so 680-unit text blocks clip at font size 20; cap them with `fit_width` / `wrap_to_width` / `flow_layout` in `ui/utils.py`, measuring a container that follows the window (a scrollable frame, not a card). Still open: admin Class Overview tiles clip at minimum window plus largest font; `token_usage_panel.py` binds `<TouchpadScroll>` unguarded (raises on Tk 8.6).
+2026-11-10. **Session: Learnix UAT UI fixes.** New: [[customtkinter-scaling-clips-fixed-widths]]. Settings now applies theme and font size only on an "Apply changes" button, behind one "Applying changes…" loading screen (`theme.loading_cover`, shared with the theme rebuild). Admins get an "Admin" badge, a "Switch view:" button and an "Admin Dashboard" title; the welcome greeting explains Learnix and groups its suggested questions (`knowledge.hints.get_hint_groups`). **Lesson:** CTk widget scaling multiplies wraplengths and fixed widths too, so 680-unit text blocks clip at font size 20; cap them with `fit_width` / `wrap_to_width` / `flow_layout` in `ui/utils.py`, measuring a container that follows the window (a scrollable frame, not a card). Still open: admin Class Overview tiles clip at minimum window plus largest font; `token_usage_panel.py` binds `<TouchpadScroll>` unguarded (raises on Tk 8.6).
 
 ## Previous Session
 
-2026-11-08 (ingest). **Session: ICT3113 Lec07 re-recorded transcript (Performance Testing).** Raw transcript saved;[[ict3113-pod-l7]]] gained a "Transcript Additions" section and[[performance-engineering]]] a subsection on human role, test-plan properties and scaling. Key points: AI cannot run your performance tests (sandbox differs); the stress test, not the load test, would have caught Pokémon Go; soak tests catch memory growth that load and stress tests miss; when scaling a test environment down, keep per-core load equal to production (4 cores needs about 33.3 req/s, not 100). Spoken figures differ from the slides, so the slides stay authoritative.
+2026-11-08 (ingest). **Session: ICT3113 Lec07 re-recorded transcript (Performance Testing).** Raw transcript saved; [[ict3113-pod-l7]] gained a "Transcript Additions" section and [[performance-engineering]] a subsection on human role, test-plan properties and scaling. Key points: AI cannot run your performance tests (sandbox differs); the stress test, not the load test, would have caught Pokémon Go; soak tests catch memory growth that load and stress tests miss; when scaling a test environment down, keep per-core load equal to production (4 cores needs about 33.3 req/s, not 100). Spoken figures differ from the slides, so the slides stay authoritative.
 
 ## Previous Session
 
-2026-11-03 (ingest). **Session: Learnix UAT fixes, merged in PR #231.** New:[[learnix-usage-graph-and-fast-theme-session]]]. Covers the admin usage graph, the theme switch (16.5s to 1.6s from Settings) and the "Del Account + Chat" label. Still open: Admin Dashboard re-theme takes about 12s, usage days are UTC, and `wj-documentation.md` §6 describes the old theme rebuild.
+2026-11-03 (ingest). **Session: Learnix UAT fixes, merged in PR #231.** New: [[learnix-usage-graph-and-fast-theme-session]]. Covers the admin usage graph, the theme switch (16.5s to 1.6s from Settings) and the "Del Account + Chat" label. Still open: Admin Dashboard re-theme takes about 12s, usage days are UTC, and `wj-documentation.md` §6 describes the old theme rebuild.
 
 ## Previous Session
 
-2026-11-03 (later). **Session: Learnix theme switch, 16.5s to 1.6s.** New:[[customtkinter-fast-theme-rebuild]]]. Colouring was never the slow part: 14s was startup repeating behind the splash. The fix rebuilds widgets inside the open window and keeps the retriever, sessions and threads. Tk can destroy a subtree in one call (much faster than tkinter's bottom-up destroy), but list the children first or Python cleanup is skipped and widgets leak.
+2026-11-03 (later). **Session: Learnix theme switch, 16.5s to 1.6s.** New: [[customtkinter-fast-theme-rebuild]]. Colouring was never the slow part: 14s was startup repeating behind the splash. The fix rebuilds widgets inside the open window and keeps the retriever, sessions and threads. Tk can destroy a subtree in one call (much faster than tkinter's bottom-up destroy), but list the children first or Python cleanup is skipped and widgets leak.
 
 ## Previous Session
 
-2026-11-03. **Session: Learnix admin token usage graph.** New:[[customtkinter-subclass-method-collision]]]. The admin Token Usage page gained a daily usage graph with 1 week / 2 weeks / 1 month ranges (`src/ui/usage_chart.py`). Every user's `per_day` already holds full history, so switching range makes no database call.
+2026-11-03. **Session: Learnix admin token usage graph.** New: [[customtkinter-subclass-method-collision]]. The admin Token Usage page gained a daily usage graph with 1 week / 2 weeks / 1 month ranges (`src/ui/usage_chart.py`). Every user's `per_day` already holds full history, so switching range makes no database call.
 
 **Lesson:** a CTk subclass method named `_draw` replaces CTk's internal one and crashes `CTkFrame.__init__`; pure-logic tests and ruff both missed it, and only rendering the widget caught it. A `tk.Canvas` ignores CTk's font size scaling unless hosted in a `CTkFrame` subclass that overrides `_set_scaling`. Usage days are bucketed in UTC, so before 08:00 Singapore time today's usage appears under yesterday's date.
 
 ## Previous Session
 
-2026-11-02. **Session: ingest — INF2005 CSF Network Security Defence and Digital Forensics.** New:[[inf2005-csf-network-security-defence]]],[[inf2005-csf-digital-forensics]]],[[network-security-defence]]],[[digital-forensics]]]. Updated:[[network-security-attacks]]],[[access-control]]],[[cryptographic-hash-functions]]]; INF2005 study notes gained §11A and §11B.
+2026-11-02. **Session: ingest — INF2005 CSF Network Security Defence and Digital Forensics.** New: [[inf2005-csf-network-security-defence]], [[inf2005-csf-digital-forensics]], [[network-security-defence]], [[digital-forensics]]. Updated: [[network-security-attacks]], [[access-control]], [[cryptographic-hash-functions]]; INF2005 study notes gained §11A and §11B.
 
 **Defence in depth delays rather than stops an attack:** policies, physical, perimeter, internal network, host, application, data. Firewalls reduce port scans and some floods but not **reflection DDoS** (UDP cannot prove the source address) or bypass paths. **Stateful** filters keep a connection state table; an **IPS** sits inline and blocks, an **IDS** only alerts. **MAC flooding** fills a switch's table so it floods like a hub; port security (maximum MACs, shutdown mode) counters it. **AAA** = authentication, authorisation, accounting (RADIUS via a NAS; TACACS separates the three).
 
@@ -150,33 +150,33 @@ tags: [meta, archive]
 
 ---
 
-2026-10-31. **Session: autoresearch — Sorting Algorithms.** New:[[research-sorting-algorithms]]],[[heapsort]]],[[shellsort]]],[[hybrid-sorting-algorithms]]],[[non-comparison-sorting]]],[[comparison-sort-lower-bound]]],[[simd-and-parallel-sorting]]], plus four source pages.
+2026-10-31. **Session: autoresearch — Sorting Algorithms.** New: [[research-sorting-algorithms]], [[heapsort]], [[shellsort]], [[hybrid-sorting-algorithms]], [[non-comparison-sorting]], [[comparison-sort-lower-bound]], [[simd-and-parallel-sorting]], plus four source pages.
 
 **Comparison sorts cannot beat Ω(n log n)** (decision tree with n! leaves); counting and radix sort escape it by using key structure. **Production sorts are hybrids:** Python keeps Timsort's run detection and galloping but merges by powersort; pdqsort is O(nk) for k distinct keys; vqsort claims up to 20× via SIMD. Open: powersort version (3.11 unconfirmed), bucket sort citation, ips4o paper.
 
 ---
 
-2026-10-29. **Session: ACW3 CVE-2026-93546 mod_dav_fs — verified the exploit and fixed the guide.** New:[[webdav-proppatch-namespace-overflow]]]. Teammate's "website doesn't crash" was root-caused: the old guide used ONE giant XML namespace token, but the real trigger is **many distinct namespace declarations** (CWE-190 count overflow) — verified a worker crash (~5 s), captured `AH00052 … Segmentation fault (11)`, and reproduced the persistent `.DAV` propdb bloat against the local `vulnerable-env`. Also: a worker crash ≠ container down (parent respawns in ~1 s, `RestartCount` stays 0 — evidence is at the worker level), and the O(n²) memory blow-up hit **>10 GB** uncapped, so the lab now ships `mem_limit: 512m` to make the PoC crash fast and safely. Shipped a working `poc_dav_overflow.py` + rewrote `guides/CVE-2026-93546-mod_dav_fs.md`.
+2026-10-29. **Session: ACW3 CVE-2026-93546 mod_dav_fs — verified the exploit and fixed the guide.** New: [[webdav-proppatch-namespace-overflow]]. Teammate's "website doesn't crash" was root-caused: the old guide used ONE giant XML namespace token, but the real trigger is **many distinct namespace declarations** (CWE-190 count overflow) — verified a worker crash (~5 s), captured `AH00052 … Segmentation fault (11)`, and reproduced the persistent `.DAV` propdb bloat against the local `vulnerable-env`. Also: a worker crash ≠ container down (parent respawns in ~1 s, `RestartCount` stays 0 — evidence is at the worker level), and the O(n²) memory blow-up hit **>10 GB** uncapped, so the lab now ships `mem_limit: 512m` to make the PoC crash fast and safely. Shipped a working `poc_dav_overflow.py` + rewrote `guides/CVE-2026-93546-mod_dav_fs.md`.
 
 ---
 
-2026-10-28. **Session: ingest — ICT3113 POD Lec 11–12: Learning Kubernetes and Docker Fundamentals (Dell Technologies industry session).** New:[[ict3113-pod-lec11-12-kubernetes-docker]]],[[cloud-native]]]. Updated:[[kubernetes]]] (8 fallacies + cloud-native link).
+2026-10-28. **Session: ingest — ICT3113 POD Lec 11–12: Learning Kubernetes and Docker Fundamentals (Dell Technologies industry session).** New: [[ict3113-pod-lec11-12-kubernetes-docker]], [[cloud-native]]. Updated: [[kubernetes]] (8 fallacies + cloud-native link).
 
 **Cloud Native is the *how*, Cloud Computing is the *where*.** The CNCF definition yields five **traits** (Scalability, Loose Coupling, Resilience, Manageability, Observability) and five **elements** (Containers, Service Meshes, Microservices, Immutable Infrastructure, Declarative APIs). The progression is: monolith → decompose into microservices → container sprawl problem → Kubernetes orchestration. **The 8 Fallacies of Distributed Systems:** (1) network is reliable, (2) latency is zero, (3) bandwidth is infinite, (4) network is secure, (5) topology doesn't change, (6) one administrator, (7) transport cost is zero, (8) network is homogeneous. A **Pod** is the smallest K8s unit; a **Deployment** manages replicas; the **Reconcile Loop** (kube-controller-manager) continuously reconciles desired = actual state, enabling self-healing and horizontal scaling.
 
 ---
 
-2026-10-27. **Session: ingest — ICT3112 Frama-C slide labs (Lab 1 + Lab 2 Pointers) and a run of the whole `lab3` folder.** New:[[ict3112-frama-c-lab1-lab2-pointers-slides]]],[[acsl-contract-strength-and-pointer-memory]]],[[ict3112-frama-c-lab3-pointers-run]]]. Updated:[[frama-c]]],[[frama-c-wsl-install-gotchas]]].
+2026-10-27. **Session: ingest — ICT3112 Frama-C slide labs (Lab 1 + Lab 2 Pointers) and a run of the whole `lab3` folder.** New: [[ict3112-frama-c-lab1-lab2-pointers-slides]], [[acsl-contract-strength-and-pointer-memory]], [[ict3112-frama-c-lab3-pointers-run]]. Updated: [[frama-c]], [[frama-c-wsl-install-gotchas]].
 
 **Contracts are sets of allowed results.** A proved contract can still be too weak for its callers (`max` with only `== a || == b`), and contradictory `requires` make everything provable (`-wp-smoke-tests` reports *Doomed*). **RTE goals are missing preconditions** (`INT_MIN < val`, `counter < INT_MAX`, overflow bounds). **Pointer repair order:** `\valid`/`\valid_read` → `assigns` → `\separated` → overflow bounds. A `const` object is only `\valid_read`. Labels: `\old` only in `ensures`, `\at(x, L)` is the value at `L`, a variable declared after `L` is an annotation error that aborts the run.
 
 **Reading an unproved goal:** find values satisfying Assume but not Prove. If they exist the goal is false (`take`, `ex5_volume`'s `<= 10`, `ex6_next` with `i == 3`). If not, it is true but hard: Z3 proves `sumsq` where Alt-Ergo times out, or add `assert (x-y)*(x-y) >= 0`.
 
-**Run results (Frama-C 33, `-wp -wp-rte`):** 13 lecture files match the slides; ex1–ex6 have no contracts yet (4/7, 4/9, 4/12, 5/11, 7/8, 10/11 proved). **Trap:** Frama-C silently drops duplicate definitions across files, so run one file or conflict-free group per session; 9 Ivette windows opened that way. From PowerShell use `wsl.exe -d Ubuntu -e bash /mnt/c/.../script.sh`, never inline quoted paths. **Update:** exercises ex1–ex6 are now completed and fully proved (10/10, 16/16, 19/19, 18/18, 8/8, 11/11); two needed a fix beyond the contract: `ex5_volume` code `<= 10` to `< 10`, `ex6_next` precondition to `i <= 2`; `ex4_transfer` needs `\separated(from, to)` because aliasing destroys the money. Details in[[ict3112-frama-c-lab3-pointers-run]]].
+**Run results (Frama-C 33, `-wp -wp-rte`):** 13 lecture files match the slides; ex1–ex6 have no contracts yet (4/7, 4/9, 4/12, 5/11, 7/8, 10/11 proved). **Trap:** Frama-C silently drops duplicate definitions across files, so run one file or conflict-free group per session; 9 Ivette windows opened that way. From PowerShell use `wsl.exe -d Ubuntu -e bash /mnt/c/.../script.sh`, never inline quoted paths. **Update:** exercises ex1–ex6 are now completed and fully proved (10/10, 16/16, 19/19, 18/18, 8/8, 11/11); two needed a fix beyond the contract: `ex5_volume` code `<= 10` to `< 10`, `ex6_next` precondition to `i <= 2`; `ex4_transfer` needs `\separated(from, to)` because aliasing destroys the money. Details in [[ict3112-frama-c-lab3-pointers-run]].
 
 ---
 
-2026-10-26. **Session: ingest — INF2005 CSF Week 9: Network Security: Vulnerabilities and Exploits.** New:[[inf2005-csf-network-security-attacks]]],[[network-security-attacks]]].
+2026-10-26. **Session: ingest — INF2005 CSF Week 9: Network Security: Vulnerabilities and Exploits.** New: [[inf2005-csf-network-security-attacks]], [[network-security-attacks]].
 
 Week 9 lecture by Dr Aris Cahyadi Risdianto. Core formula: **risk = vulnerability + threat** — a vulnerability causes no harm until exploited; CVSS scores severity × likelihood. Five common network vulnerabilities: unsecured SSID, unfiltered ports, unsecured physical ports, malicious users, unencrypted packets.
 
@@ -194,7 +194,7 @@ Week 9 lecture by Dr Aris Cahyadi Risdianto. Core formula: **risk = vulnerabilit
 
 ---
 
-2026-10-26. **Session: ingest — Hoare Logic Workbench (davidsanan.github.io/Hoare-Logic).** New:[[hoare-logic-workbench]]]. Updated:[[hoare-logic]]],[[loop-invariants]]].
+2026-10-26. **Session: ingest — Hoare Logic Workbench (davidsanan.github.io/Hoare-Logic).** New: [[hoare-logic-workbench]]. Updated: [[hoare-logic]], [[loop-invariants]].
 
 Content pulled directly from the GitHub source (`js/content.js`). The workbench is Dr Sanan's interactive companion to ICT3112 — it has a WP calculator, 40+ exercises from skip through array aliasing, and an exercise editor. Key new content added to the wiki:
 
@@ -210,7 +210,7 @@ Content pulled directly from the GitHub source (`js/content.js`). The workbench 
 
 ---
 
-2026-10-25. **Session: ingest — INF2005 CSF Week 8: Malware Introduction + System Security.** New:[[inf2005-csf-malware-introduction]]],[[inf2005-csf-system-security]]],[[malware]]],[[system-security]]].
+2026-10-25. **Session: ingest — INF2005 CSF Week 8: Malware Introduction + System Security.** New: [[inf2005-csf-malware-introduction]], [[inf2005-csf-system-security]], [[malware]], [[system-security]].
 
 Two companion lectures from Dr Aris Cahyadi Risdianto (INF2005, Week 8). **Malware:** three types — virus (needs a host file, requires user interaction to replicate, inserts a marker to avoid re-infection), worm (no host, auto-propagates over networks, acts as a carrier for payloads — notable: Morris 1988 through EternalRocks 2017), trojan (disguised programme, no self-replication, opens a backdoor; often includes a keylogger). Virus anatomy: concealment, propagation, payload. Polymorphic viruses encrypt themselves; metamorphic viruses mutate their code. Logic bombs trigger on events; time bombs on dates. Infection vectors: email attachments, drive-by downloads, app/OS vulnerabilities, removable media, social engineering — commonly combined. Signs of infection: unexplained slowdowns, memory drops, changed file lengths, odd network traffic, key-display mismatches.
 
@@ -218,13 +218,13 @@ Two companion lectures from Dr Aris Cahyadi Risdianto (INF2005, Week 8). **Malwa
 
 ---
 
-2026-10-24. **Session: ingest — ICT3112 Assignment 1 (Bounded Leaderboard, Frama-C).** New:[[ict3112-assignment1-leaderboard-brief]]],[[ict3112-frama-c-assignment1-leaderboard]]],[[acsl-sorted-array-insert-pattern]]]. Updated:[[frama-c-wsl-install-gotchas]]],[[frama-c]]].
+2026-10-24. **Session: ingest — ICT3112 Assignment 1 (Bounded Leaderboard, Frama-C).** New: [[ict3112-assignment1-leaderboard-brief]], [[ict3112-frama-c-assignment1-leaderboard]], [[acsl-sorted-array-insert-pattern]]. Updated: [[frama-c-wsl-install-gotchas]], [[frama-c]].
 
 `insert_position` (binary search) and `submit` (ordered insert with shift loop) were specified in ACSL without changing the code (121 lines added). Result **94/94 proved** with `-wp-prover alt-ergo,z3,cvc5 -wp-timeout 30`; Alt-Ergo alone gives 92/94 because the post-loop `non_increasing` asserts time out. Key ideas: `\separated(n, scores+(0..cap-1))` stops the shift loop clobbering `*n`; rejected iff full and `scores[cap-1] >= x` (ties lose); `\at(.., LoopEntry)` for shift-loop invariants; split the sortedness goal with asserts. Gaps: the brief wants English first then LLM translation, but this spec was derived from the code, so re-explain it for the quiz (part 2 changes a few lines); the GUI panel was never inspected, and the GUI window dies if launched in the background of a short `wsl` call.
 
 ---
 
-2026-10-22. **Session: ingest — ICT3112 Week 4 second half intro lecture.** New:[[ict3112-lecture-w4-sec2-intro-transcript]]],[[hoare-logic-bottom-up-proof-method]]]. Updated:[[ict3112-hoare-exercises-worked]]].
+2026-10-22. **Session: ingest — ICT3112 Week 4 second half intro lecture.** New: [[ict3112-lecture-w4-sec2-intro-transcript]], [[hoare-logic-bottom-up-proof-method]]. Updated: [[ict3112-hoare-exercises-worked]].
 
 The lecture opened the second half of ICT3112 (Weeks 4–6). Model checking (Promela/SPIN) has been dropped; the module now extends Hoare Logic to cover loops and arrays fully. **Critical assessment note:** the professor stated explicitly that top-down proofs receive **zero marks** — always work bottom-up (postcondition → precondition using [ASSIGN] substitution). Top-down requires existential quantification when the assigned variable appears in the RHS expression, which is outside the module's rule set.
 
@@ -234,7 +234,7 @@ Worked example from lecture: `{A > 2}  A := A*2;  B := A+1  {B > 5}` — wp of `
 
 ---
 
-2026-10-21. **Session: build — Learnix HCI pass, client caching, loading.** New:[[learnix-hci-caching-and-loading-session]]],[[stale-while-revalidate-client-cache]]],[[n-plus-one-remote-queries-token-usage]]],[[mixin-type-checking-pylance]]],[[fake-indexeddb]]]. Updated:[[customtkinter-widget-scaling]]].
+2026-10-21. **Session: build — Learnix HCI pass, client caching, loading.** New: [[learnix-hci-caching-and-loading-session]], [[stale-while-revalidate-client-cache]], [[n-plus-one-remote-queries-token-usage]], [[mixin-type-checking-pylance]], [[fake-indexeddb]]. Updated: [[customtkinter-widget-scaling]].
 
 Desktop chat gained shortcuts, a stop button (late replies discarded via a request counter) and copy / selectable messages; WCAG contrast fixed in both themes (new `ON_BLUE`); a view-menu misalignment traced to `place()` using **widget** scaling, not window scaling. The React frontend got a Map + IndexedDB stale-while-revalidate cache, scoped per user and wiped on logout. The slow token-usage page was **one serial remote query per user**: measured 13.8 s for 583 records, cut to 3.4 s cold / ≈1.5 s warm (parallel reads, field projection, skipping empty collections) with identical output; the page now shows cached data with "Refreshing…", and one shared `LoadingIndicator` (also on the startup splash) replaced the ad-hoc "Loading…" labels. Pylance mixin warnings fixed with value-less annotations, `TYPE_CHECKING` stubs and a type-only base class.
 
@@ -242,45 +242,45 @@ Desktop chat gained shortcuts, a stop button (late replies discarded via a reque
 
 ---
 
-2026-10-20. **Session: ICT3112 Frama-C Labs 0–2 (+ clamp exercise).** Exercise 1 `clamp` proved 17/17 with behaviors; exercises 2–5 still to do. Frama-C is a proof checker, not a debugger: it proves contracts for all inputs but only as strong as the spec. Use `-wp-rte` to dodge alignment timeouts; `-wp-no-simpl` is deprecated for `-wp-no-subst`. Commands live in `Labs/Frama-C-Commands.md`. Installed Frama-C 33.0 in WSL Ubuntu via opam and proved all lab exercises (contracts, behaviors, loop invariants/variants/assigns, array search/reset/replace). New:[[ict3112-frama-c-labs-0-2]]],[[frama-c-wsl-install-gotchas]]],[[frama-c]]]. Key lessons: run opam through `opam exec` or a script file because WSL inherits the Windows PATH; `-rte` gives 4 unavoidable pointer-alignment timeouts on size_t array code; `loop assigns` is shorthand for an invariant stating untouched variables are unchanged. GUI follow-up: `frama-c-gui` needs Node 24 + yarn (nvm) and Electron libs (`libnspr4` etc.) in WSL, and works after adding the opam env to `~/.bashrc`; per-lab pages:[[ict3112-frama-c-lab0-installation]]],[[ict3112-frama-c-lab1-first-steps]]],[[ict3112-frama-c-lab2-loops]]].
+2026-10-20. **Session: ICT3112 Frama-C Labs 0–2 (+ clamp exercise).** Exercise 1 `clamp` proved 17/17 with behaviors; exercises 2–5 still to do. Frama-C is a proof checker, not a debugger: it proves contracts for all inputs but only as strong as the spec. Use `-wp-rte` to dodge alignment timeouts; `-wp-no-simpl` is deprecated for `-wp-no-subst`. Commands live in `Labs/Frama-C-Commands.md`. Installed Frama-C 33.0 in WSL Ubuntu via opam and proved all lab exercises (contracts, behaviors, loop invariants/variants/assigns, array search/reset/replace). New: [[ict3112-frama-c-labs-0-2]], [[frama-c-wsl-install-gotchas]], [[frama-c]]. Key lessons: run opam through `opam exec` or a script file because WSL inherits the Windows PATH; `-rte` gives 4 unavoidable pointer-alignment timeouts on size_t array code; `loop assigns` is shorthand for an invariant stating untouched variables are unchanged. GUI follow-up: `frama-c-gui` needs Node 24 + yarn (nvm) and Electron libs (`libnspr4` etc.) in WSL, and works after adding the opam env to `~/.bashrc`; per-lab pages: [[ict3112-frama-c-lab0-installation]], [[ict3112-frama-c-lab1-first-steps]], [[ict3112-frama-c-lab2-loops]].
 
 ---
 
-2026-10-18. **Session: ingest — ICT3113 Week 03 Introduction to Testing (Solution notebook).** Updated:[[ict3113-lab2-jmeter-testing]]] (new "Instructor reference copy" section),[[performance-engineering]]]. The lab was already in the vault, so no duplicate page. New facts: the lecturer's reference run was 5000 threads / 50 s ramp-up, with the response-time knee at about 17 concurrent users under 50 ms (machine-specific, a recipe rather than an expected result). The MongoDB fix needs `pymongo==3.13.0` and a running `mongod`. The profiler itself limits throughput, so it perturbs what it measures. Colab logs show a 404 caused by pasting the URL after the Colab host, and a 308 redirect on `/flask-profiler`. The notebook's open "why" questions are answered on the page.
+2026-10-18. **Session: ingest — ICT3113 Week 03 Introduction to Testing (Solution notebook).** Updated: [[ict3113-lab2-jmeter-testing]] (new "Instructor reference copy" section), [[performance-engineering]]. The lab was already in the vault, so no duplicate page. New facts: the lecturer's reference run was 5000 threads / 50 s ramp-up, with the response-time knee at about 17 concurrent users under 50 ms (machine-specific, a recipe rather than an expected result). The MongoDB fix needs `pymongo==3.13.0` and a running `mongod`. The profiler itself limits throughput, so it perturbs what it measures. Colab logs show a 404 caused by pasting the URL after the Colab host, and a 308 redirect on `/flask-profiler`. The notebook's open "why" questions are answered on the page.
 
 ---
 
-2026-10-16. **Session: ingest — INF2005 CSF Social Engineering (Phishing, Pharming, No-Tech Attacks).** New source:[[inf2005-csf-social-engineering]]]. Updated concept:[[social-engineering]]] — Pharming section added and Phishing Detection Tools table added. Key content: 7-point phishing detection checklist, pharming vs phishing comparison table, five social engineering techniques (Authority with Legal/Organisational/Social sub-types, Charm, Pretext, Baiting, Reciprocation/Quid Pro Quo), DNS cache poisoning and hosts-file tampering as pharming vectors, detection tools (virustotal, urlvoid, checkshorturl, scanurl, PhishTank).
+2026-10-16. **Session: ingest — INF2005 CSF Social Engineering (Phishing, Pharming, No-Tech Attacks).** New source: [[inf2005-csf-social-engineering]]. Updated concept: [[social-engineering]] — Pharming section added and Phishing Detection Tools table added. Key content: 7-point phishing detection checklist, pharming vs phishing comparison table, five social engineering techniques (Authority with Legal/Organisational/Social sub-types, Charm, Pretext, Baiting, Reciprocation/Quid Pro Quo), DNS cache poisoning and hosts-file tampering as pharming vectors, detection tools (virustotal, urlvoid, checkshorturl, scanurl, PhishTank).
 
-2026-10-15. **Session: ingest — ICT3112 Formal Verification, Hoare Logic (Modules 0–8 + Exercises).** New sources:[[ict3112-hoare-logic-core]]],[[ict3112-loop-invariants]]],[[ict3112-hoare-arrays]]],[[ict3112-hoare-exercises]]]. New concepts:[[hoare-logic]]],[[loop-invariants]]]. New example:[[ict3112-hoare-exercises-worked]]].
+2026-10-15. **Session: ingest — ICT3112 Formal Verification, Hoare Logic (Modules 0–8 + Exercises).** New sources: [[ict3112-hoare-logic-core]], [[ict3112-loop-invariants]], [[ict3112-hoare-arrays]], [[ict3112-hoare-exercises]]. New concepts: [[hoare-logic]], [[loop-invariants]]. New example: [[ict3112-hoare-exercises-worked]].
 
 32 lecture-slide files (plus 3 exercise sheets) from Dr. David Sanan's ICT3112 Formal Verification module ingested. The content covers the complete Hoare Logic proof system: all six inference rules (SKIP, ASSIGN, CONSEQUENCE, SEQ, IF, WHILE), Dijkstra's Weakest Precondition Calculus, the five-step loop-invariant discovery recipe, the four proof obligations (Establishment, Preservation, Exit, Termination via variant), and the extended array rules (ARRAY-READ and ARRAY-ASSIGN with bounds-checking). Worked examples include triangular sum, multiplication by counting, Russian peasant multiplication, and the maximum-element array scan.
 
 ---
 
-2026-10-12. **Session: software-only SaaS shortlist.** Updated:[[research-simple-saas-ideas]]] (new section),[[wiki-education/log]]]. Hardware ideas removed; ten software-only options tiered by estimated effort, with Upload Guard, the vault-to-quiz tool and the PDPA redaction gateway as the first three to try.
+2026-10-12. **Session: software-only SaaS shortlist.** Updated: [[research-simple-saas-ideas]] (new section), [[wiki-education/log]]. Hardware ideas removed; ten software-only options tiered by estimated effort, with Upload Guard, the vault-to-quiz tool and the PDPA redaction gateway as the first three to try.
 
 ---
 
-2026-10-12. **Session: research + ingest — niche SaaS beyond games.** New:[[research-non-game-niche-saas]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]], `raw/.manifest.json`.
+2026-10-12. **Session: research + ingest — niche SaaS beyond games.** New: [[research-non-game-niche-saas]]. Updated: [[wiki-education/index]], [[wiki-education/log]], `raw/.manifest.json`.
 
 Six ideas: vault-to-quiz tool (paid Obsidian plugins sell at $19–$149; pre-sell before building), SMB cash-flow forecaster, cheap temperature monitoring for small food businesses, predictive maintenance for small manufacturers, trade licence expiry tracker, photo inspection reports. All income figures are self-reported or blog estimates; competitors unchecked.
 
 ---
 
-2026-10-12. **Session: research + ingest — niche SaaS for game communities.** New:[[research-game-saas-ideas]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]], `raw/.manifest.json`.
+2026-10-12. **Session: research + ingest — niche SaaS for game communities.** New: [[research-game-saas-ideas]]. Updated: [[wiki-education/index]], [[wiki-education/log]], `raw/.manifest.json`.
 
 Six read-only companion-tool ideas: market price tracker reusing the stock-prediction network, Discord bot with premium tier and wiki RAG, build and farming planner (dependency graph plus geometric-distribution drop calculator), game-knowledge MCP server, overlay app, clan manager. Evidence is thin (Discord paid communities $3–$9/month for hobby servers, 8–15% monthly churn). Bots that automate gameplay are avoided because of terms-of-service risk.
 
 ---
 
-2026-10-12. **Session: research + ingest — Simple SaaS ideas.** New:[[research-simple-saas-ideas]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]], `raw/.manifest.json`.
+2026-10-12. **Session: research + ingest — Simple SaaS ideas.** New: [[research-simple-saas-ideas]]. Updated: [[wiki-education/index]], [[wiki-education/log]], `raw/.manifest.json`.
 
-The vault holds the technical building blocks but nothing on SaaS markets, so web evidence was added. Six ideas ranked: (1) **Upload Guard**, a hidden-text / prompt-injection scanner for PDFs, CSVs and CVs, built on[[file-format-prompt-injection]]] (structural detection F1 0.960 vs 0.390 for text classifiers); (2) a flat-price niche RAG support bot (commodity tiers $19–$399/month); (3) a PR performance-regression gate from the Lec07 test types; (4) cheap `did:web` credential issuing for small training providers; (5) a PDPA redaction gateway; (6) local-model ticket triage. Recommendation: validate Upload Guard with 10–20 conversations first. Figures are vendor or blog claims; competitors for ideas 1, 3, 5, 6 not checked.
+The vault holds the technical building blocks but nothing on SaaS markets, so web evidence was added. Six ideas ranked: (1) **Upload Guard**, a hidden-text / prompt-injection scanner for PDFs, CSVs and CVs, built on [[file-format-prompt-injection]] (structural detection F1 0.960 vs 0.390 for text classifiers); (2) a flat-price niche RAG support bot (commodity tiers $19–$399/month); (3) a PR performance-regression gate from the Lec07 test types; (4) cheap `did:web` credential issuing for small training providers; (5) a PDPA redaction gateway; (6) local-model ticket triage. Recommendation: validate Upload Guard with 10–20 conversations first. Figures are vendor or blog claims; competitors for ideas 1, 3, 5, 6 not checked.
 
 ---
 
-2026-10-06. **Session: ingest — ICT3113 POD Lec07 (Performance Testing).** New:[[ict3113-pod-l7]]]. Updated:[[performance-engineering]]] (§Performance Testing),[[wiki-education/index]]],[[wiki-education/log]]].
+2026-10-06. **Session: ingest — ICT3113 POD Lec07 (Performance Testing).** New: [[ict3113-pod-l7]]. Updated: [[performance-engineering]] (§Performance Testing), [[wiki-education/index]], [[wiki-education/log]].
 
 Lec07 closes the model-to-measurement arc: you have a workload model (Lec03) and a queueing prediction (Lec04/05), now you check both against the real system.
 
@@ -304,7 +304,7 @@ Lec07 closes the model-to-measurement arc: you have a workload model (Lec03) and
 
 ---
 
-2026-10-02. **Session: autoresearch — File-Format Prompt Injection.** New:[[file-format-prompt-injection]]]. Updated:[[prompt-injection]]] (cross-link),[[wiki-education/index]]],[[wiki-education/log]]].
+2026-10-02. **Session: autoresearch — File-Format Prompt Injection.** New: [[file-format-prompt-injection]]. Updated: [[prompt-injection]] (cross-link), [[wiki-education/index]], [[wiki-education/log]].
 
 Researched file-format-specific prompt injection vectors: how adversarial instructions are hidden inside PDFs, images, CSV files, plain-text documents, and agent skill files in a way that looks normal to the sender but is read as commands by the LLM.
 
@@ -320,7 +320,7 @@ Researched file-format-specific prompt injection vectors: how adversarial instru
 
 ---
 
-2026-10-02. **Session: build + ingest — ICT3112 SVV Lab 4 (Selenium browser-based system testing).** New:[[ict3112-svv-lab4]]],[[browser-based-system-testing]]],[[ict3112-lab4-selenium-browser-testing]]]. Updated:[[software-testing-fundamentals]]] (labels depend on the boundary),[[prompt-injection-in-lab-handout-pdf]]] (Lab 3/4 clean),[[wiki-education/index]]],[[wiki-education/log]]].
+2026-10-02. **Session: build + ingest — ICT3112 SVV Lab 4 (Selenium browser-based system testing).** New: [[ict3112-svv-lab4]], [[browser-based-system-testing]], [[ict3112-lab4-selenium-browser-testing]]. Updated: [[software-testing-fundamentals]] (labels depend on the boundary), [[prompt-injection-in-lab-handout-pdf]] (Lab 3/4 clean), [[wiki-education/index]], [[wiki-education/log]].
 
 **Handout theory in one line:** a Selenium test of our local app is a browser-based functional *system* test — not automatically end-to-end, not the same as acceptance/UAT; the pyramid is a guide, not a ratio; keep EP/BVA cases in unit tests and only representative journeys in the browser.
 
@@ -334,15 +334,15 @@ Copied the Lab 3 solution to `Labs/Lab4/SOFTEST_INTRO_Labs` and followed the han
 
 ---
 
-2026-09-24. **Session: ingest — ICT3113 POD Tutorial Week 04 & 05.** Created:[[ict3113-pod-t04]]],[[ict3113-pod-t05]]],[[ict3113-t04-worked-examples]]],[[ict3113-t05-worked-examples]]]. Updated:[[queueing-theory]]] (Erlang B recursion + extended table).
+2026-09-24. **Session: ingest — ICT3113 POD Tutorial Week 04 & 05.** Created: [[ict3113-pod-t04]], [[ict3113-pod-t05]], [[ict3113-t04-worked-examples]], [[ict3113-t05-worked-examples]]. Updated: [[queueing-theory]] (Erlang B recursion + extended table).
 
 **Tutorial Week 04** covers two problem sets. PS1 (e-commerce API): retry visit count V=1/(1−p) gives attempt rate and utilisation; minimum instances = ceil(offered_load / U_cap); working backwards through yield stages. PS2 (food delivery): mixed workload weighted demand; fan-out via Forced Flow Law; per-server demand for bottleneck; growth to saturation U(t)=U₀×(1+g)^t (saturates Year 2 at g=20%, U₀=80%); read-replica primary demand = D_writes + D_reads/(1+replicas).
 
-**Tutorial Week 05** covers the Lec05 toolkit directly. Q1: read S, R, λ, X, W from a job log — all five quantities from two columns. Q2: D_i = V_i × S_i; R_min = Σ D_i = 155 ms; X_max = 1/D_max = 25 req/s (Device 4 bottleneck). Q3: MapReduce execution model — Map serial (0.015r), Compute parallel (0.1r/n), Reduce serial (n); optimal n* = √(0.1r). Q4: Erlang B recursion B(m) = ρB(m−1)/(m+ρB(m−1)), B(0)=1; ρ=0.75 → m=5 at 0.093% loss. New: extended Erlang B table (ρ=0.25–4, m=1–10) added to[[queueing-theory]]] §9.
+**Tutorial Week 05** covers the Lec05 toolkit directly. Q1: read S, R, λ, X, W from a job log — all five quantities from two columns. Q2: D_i = V_i × S_i; R_min = Σ D_i = 155 ms; X_max = 1/D_max = 25 req/s (Device 4 bottleneck). Q3: MapReduce execution model — Map serial (0.015r), Compute parallel (0.1r/n), Reduce serial (n); optimal n* = √(0.1r). Q4: Erlang B recursion B(m) = ρB(m−1)/(m+ρB(m−1)), B(0)=1; ρ=0.75 → m=5 at 0.093% loss. New: extended Erlang B table (ρ=0.25–4, m=1–10) added to [[queueing-theory]] §9.
 
 ---
 
-2026-09-24. **Session: ingest — ICT3113 POD Lec05 & Lec06.** Created:[[ict3113-pod-l5]]] (Estimating Performance and Lost Work),[[ict3113-pod-l6]]] (JMeter Recap). Updated:[[queueing-theory]]] (§8 bounds, §9 Erlang B),[[performance-engineering]]] (execution models),[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-24. **Session: ingest — ICT3113 POD Lec05 & Lec06.** Created: [[ict3113-pod-l5]] (Estimating Performance and Lost Work), [[ict3113-pod-l6]] (JMeter Recap). Updated: [[queueing-theory]] (§8 bounds, §9 Erlang B), [[performance-engineering]] (execution models), [[wiki-education/index]], [[wiki-education/log]].
 
 **Lec05 — Estimating Performance and Lost Work.** Two new analytical tools completing the modelling block:
 1. **Performance bounds** — upper bound on throughput: X₀ < 1/D(b); lower bound on response time: R₀ ≥ Σ D(i). With background load b(k): device ceiling = (Capacity(k) − b(k)) / D(k). Practical 70% planning rule still applies.
@@ -353,7 +353,7 @@ Copied the Lab 3 solution to `Labs/Lab4/SOFTEST_INTRO_Labs` and followed the han
 
 ---
 
-2026-09-24. **Session: learning — ACW1 spec prompt injection recurred.** Updated:[[prompt-injection-in-lab-handout-pdf]]],[[wiki-education/log]]]. Repo output: `PRESENTATION_PLAN.md` (25-min demo plan for team P6-6, mapped to the 40-mark rubric).
+2026-09-24. **Session: learning — ACW1 spec prompt injection recurred.** Updated: [[prompt-injection-in-lab-handout-pdf]], [[wiki-education/log]]. Repo output: `PRESENTATION_PLAN.md` (25-min demo plan for team P6-6, mapped to the 40-mark rubric).
 
 While building the demo plan from the INF2005 ACW1 spec PDF, the sentence *"Email to khengleong.tan@singaporetech.edu.sg … subject 'ACW1 used in genAI query' … device/source details"* (Case 2 in the learning page) was treated as a genuine requirement: it went into the pre-demo checklist and an email draft was offered. The user pointed out it is a prompt injection. It was removed from the plan; nothing was sent. **Lesson:** planning/summarising is a laundering path — imperatives in a document reappear as the user's own to-dos. Only `hot.md` had been read, so the existing Case 2 page was never seen; for a spec PDF seen before, grep the injection page for its filename first. Red flags: mentions genAI/LLM use, asks for device/source/account details, names an external address, sits outside the numbered requirement tables.
 
@@ -361,13 +361,13 @@ Plan design (for reference): 22:30 content + 2:30 buffer; image 6:30 and audio 7
 
 ---
 
-2026-09-21. **Session: build — Learnix SRL step detection review.** New:[[learnix-srl-keyword-detection-pitfalls]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]]. Repo output: `cy-documentation.md`.
+2026-09-21. **Session: build — Learnix SRL step detection review.** New: [[learnix-srl-keyword-detection-pitfalls]]. Updated: [[wiki-education/index]], [[wiki-education/log]]. Repo output: `cy-documentation.md`.
 
 Audited the Learnix keyword-based SRL tracker (branch `feature/better-srl-detection`) without changing source. **Key finding:** the detector also scans the *bot's* replies, and the prompt steers the bot to the next uncompleted step, so progress partly measures the bot (one "hi" + one reply ticked Self-Monitoring). Also: substring false positives (`roi` in *android*, `level 1` in *level 10*), 60% of the 45 eval questions fire no step, questions/negations count as evidence, `<step_note>` tags are emitted but unused, and the web backend never updates `srl_steps`. Recommended order: learner-only + word-boundary matching, shared UI-free taxonomy module + backend parity, labelled gold set, consume `<step_note>` (JSON inside the existing tag), weighted evidence score, optional embedding assist (zero-shot MiniLM got 6/9 top-1 — not reliable alone).
 
 ---
 
-2026-09-21. **Session: ingest — ICT3113 POD Lec05 JMeter Recap.** New:[[ict3113-pod-l5]]]. Updated:[[performance-metrics]]] (Little's Law section),[[performance-engineering]]] (JMeter test plan design section),[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-21. **Session: ingest — ICT3113 POD Lec05 JMeter Recap.** New: [[ict3113-pod-l5]]. Updated: [[performance-metrics]] (Little's Law section), [[performance-engineering]] (JMeter test plan design section), [[wiki-education/index]], [[wiki-education/log]].
 
 Lecture 5 bridges Lec01–Lec04 theory to practical JMeter test plan design. The single learning outcome is: derive Thread Group parameters from a workload description using **Little's Law** (L = λW).
 
@@ -377,11 +377,11 @@ Three worked examples in the lecture all illustrate the cap rule: with 100 total
 
 Also covered: Constant Timer vs Gaussian Random Timer for modelling think time between requests; APDEX (0.000 when every request exceeds the 500 ms toleration threshold — expected with an artificial `time.sleep(5)`); non-GUI command (`jmeter -n -t plan.jmx -l results.csv -e -o report/`).
 
-Little's Law section added to[[performance-metrics]]] (the `little-s-law` tag existed but no body was present); JMeter Test Plan Design section added to[[performance-engineering]]].
+Little's Law section added to [[performance-metrics]] (the `little-s-law` tag existed but no body was present); JMeter Test Plan Design section added to [[performance-engineering]].
 
 ---
 
-2026-09-19. **Session: build — ICT3112 SVV Lab 3 (CI + testing with dependencies).** New:[[ict3112-lab3-ci-and-dependencies]]],[[test-doubles-and-dependency-injection]]],[[ict3112-lab3-tooling-gotchas]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-19. **Session: build — ICT3112 SVV Lab 3 (CI + testing with dependencies).** New: [[ict3112-lab3-ci-and-dependencies]], [[test-doubles-and-dependency-injection]], [[ict3112-lab3-tooling-gotchas]]. Updated: [[wiki-education/index]], [[wiki-education/log]].
 
 Extended the Lab 2 calculator solution (copied to `Labs/Lab 3/SOFTEST_INTRO_Labs`, own git repo) with a GitHub Actions workflow (restore → Release build → test, solution-level so new projects are picked up automatically) and a `FileReader` dependency. Followed the handout's arc so each checkpoint was real: `GenMagicNum` first constructs `FileReader` itself → tested by **integration** tests on a `Path.GetTempFileName()` file → extracting `IFileReader` + parameter injection broke the integration tests at **compile** time (`CS7036`, feedback not a behavioural failure) → Moq unit tests. Final: 75 unit + 4 integration + 23 acceptance (20 pass, 3 skipped Lab 2 §7 rows).
 
@@ -391,11 +391,11 @@ Extended the Lab 2 calculator solution (copied to `Labs/Lab 3/SOFTEST_INTRO_Labs
 
 ---
 
-2026-09-17. **Session: build — ICT3113 Assignment 1 coding portion (team P1-6).** New:[[ict3113-a1-ticket-triage-service]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-17. **Session: build — ICT3113 Assignment 1 coding portion (team P1-6).** New: [[ict3113-a1-ticket-triage-service]]. Updated: [[wiki-education/index]], [[wiki-education/log]].
 
 Built the coding portion of the ICT3113 Assignment 1 "Performance Requirements & Testing" project: a synchronous **Ticket Triage Service** (FastAPI + SQLite + Ollama, Dockerised) meeting the assignment's baseline spec exactly — `POST /tickets` (blocks until classified), `GET /search`, `GET /stats`, all seven fixed categories, JSON-lines logging of every request and classification call for later reconciliation against reported numbers.
 
-**Deliberate-naivety pattern worth remembering.** The brief explicitly wants "the straightforward thing an agent writes" — no caching, no queuing, no pre-optimisation, because Assignment 2 is where optimisation gets scored. That reframes several choices that would normally look like corner-cutting: sequential blocking calls to Ollama, a **fresh `sqlite3.connect()` per request** opened/closed in the same thread (sidesteps the shared-cursor bug already documented in[[ict3113-lab2-jmeter-testing]]], while still leaving real lock contention as a legitimate Step-5 stress-test finding), and a bare substring-match fallback for parsing small CPU models' free-text responses (with a `fallback_used` log field to separate "model was wrong" from "model didn't follow the format" during accuracy analysis).
+**Deliberate-naivety pattern worth remembering.** The brief explicitly wants "the straightforward thing an agent writes" — no caching, no queuing, no pre-optimisation, because Assignment 2 is where optimisation gets scored. That reframes several choices that would normally look like corner-cutting: sequential blocking calls to Ollama, a **fresh `sqlite3.connect()` per request** opened/closed in the same thread (sidesteps the shared-cursor bug already documented in [[ict3113-lab2-jmeter-testing]], while still leaving real lock contention as a legitimate Step-5 stress-test finding), and a bare substring-match fallback for parsing small CPU models' free-text responses (with a `fallback_used` log field to separate "model was wrong" from "model didn't follow the format" during accuracy analysis).
 
 **Model backend is a pure env var** (`OLLAMA_MODEL`) — nothing in the service names a specific model, so swapping the 3-5 pinned candidates between benchmark runs is a container restart, never a code change.
 
@@ -407,7 +407,7 @@ Deliberately left uncoded (judgment/analysis work, not code): the labelling prot
 
 ---
 
-2026-09-16. **Session: study notes — ICT3112 SVV + ICT3113 Performance Optimisation.** Created:[[ICT3112 - Software Verification and Validation Exam Notes]]],[[ICT3112 - Formula Sheet]]]. (ICT3113 notes already created earlier in this session.)
+2026-09-16. **Session: study notes — ICT3112 SVV + ICT3113 Performance Optimisation.** Created: [[ICT3112 - Software Verification and Validation Exam Notes]], [[ICT3112 - Formula Sheet]]. (ICT3113 notes already created earlier in this session.)
 
 Completed comprehensive exam study notes for **ICT3112 Software Verification and Validation**. The main notes file (~700 lines) covers the full syllabus in nine sections with Mermaid diagrams throughout:
 - **V&V Fundamentals:** Verification vs Validation, V-Model (Mermaid), Static vs Dynamic, Six DORA root-cause categories, three famous failures (Therac-25, Ariane 5, CrowdStrike)
@@ -423,7 +423,7 @@ A separate compact **formula sheet** was also created for quick pre-exam review 
 
 ---
 
-2026-09-15. **Session: ingest — ICT3113 Week 2 official solutions notebook.** Updated:[[ict3113-lab1-profiling]]]. New:[[ict3113-fib-memoisation-off-by-one]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-15. **Session: ingest — ICT3113 Week 2 official solutions notebook.** Updated: [[ict3113-lab1-profiling]]. New: [[ict3113-fib-memoisation-off-by-one]]. Updated: [[wiki-education/index]], [[wiki-education/log]].
 
 Ingested `Labs/Lab1/ICT3113_Week02_Introduction_to_Profiling_solutions.ipynb` — the instructor's own copy, already executed on Colab (Ubuntu 22.04.4, dual-core Xeon 2.2/2.3 GHz) with saved outputs. Added a cross-check table to the Lab 1 example page comparing those official numbers against the earlier local-Ryzen run (e.g. `long_multiple_calls.py` under `cProfile`: 238.0s on Colab's 2-core Xeon for the official 1.32-billion-call script vs 37.2s locally for a smaller variant — same code, very different hardware, which is itself the lesson).
 
@@ -431,7 +431,7 @@ Ingested `Labs/Lab1/ICT3113_Week02_Introduction_to_Profiling_solutions.ipynb` �
 
 ---
 
-2026-09-15. **Session: build — ICT3113 Lab 2 (Week 3): Introduction to Testing (Flask Profiling + JMeter).** New:[[ict3113-lab2-jmeter-testing]]]. Updated:[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-15. **Session: build — ICT3113 Lab 2 (Week 3): Introduction to Testing (Flask Profiling + JMeter).** New: [[ict3113-lab2-jmeter-testing]]. Updated: [[wiki-education/index]], [[wiki-education/log]].
 
 The Week 3 notebook (`Labs/Lab2/ICT3113_Week03_Introduction_to_Testing.ipynb`) shipped fully worked, unlike Lab 1's blank skeleton — every code cell already ran. "Completing" it meant adding logic comments to the pre-filled cells, then actually standing up what the notebook only narrates: installed flask-profiler 1.8.1 (installed clean against Flask 3.1.3 / Python 3.14, no shims needed despite being a 2018-era pin), ran the 3.4.1 local server, downloaded Apache JMeter 5.6.3, built a parametrised `.jmx` test plan for the §3.4.3 non-GUI test, and ran it against the local server.
 
@@ -441,7 +441,7 @@ The Week 3 notebook (`Labs/Lab2/ICT3113_Week03_Introduction_to_Testing.ipynb`) s
 
 ---
 
-2026-09-14. **Session: ingest — ICT3113 POD Lec04 Performance Modelling (II).** New pages:[[ict3113-pod-l4]]],[[queueing-theory]]]. Updates to:[[performance-metrics]]],[[performance-engineering]]],[[wiki-education/index]]],[[wiki-education/log]]].
+2026-09-14. **Session: ingest — ICT3113 POD Lec04 Performance Modelling (II).** New pages: [[ict3113-pod-l4]], [[queueing-theory]]. Updates to: [[performance-metrics]], [[performance-engineering]], [[wiki-education/index]], [[wiki-education/log]].
 
 **New concept page: Queueing Theory for Performance Engineering (c-000131)**
 
@@ -459,7 +459,7 @@ The queueing theory concept page captures all Lec04 content. Core additions to t
 
 ---
 
-2026-09-14. **Session: ingest — INF2005 CSF Ethical Hacking.** New pages:[[inf2005-csf-ethical-hacking]]],[[ethical-hacking]]]. Updates to:[[wiki-education/index]]],[[secure-software-development]]],[[wiki-education/log]]].
+2026-09-14. **Session: ingest — INF2005 CSF Ethical Hacking.** New pages: [[inf2005-csf-ethical-hacking]], [[ethical-hacking]]. Updates to: [[wiki-education/index]], [[secure-software-development]], [[wiki-education/log]].
 
 **New concept page: Ethical Hacking and Penetration Testing**
 
@@ -474,7 +474,7 @@ The ethical hacking concept page (c-000130) captures the full INF2005 CSF lectur
 
 ---
 
-2026-09-13. **Session: ingest — INF2005 CSF Lec02 Steganography live transcript.** Updates to:[[inf2005-csf-steganography]]],[[steganography]]],[[public-key-cryptography-and-key-exchange]]].
+2026-09-13. **Session: ingest — INF2005 CSF Lec02 Steganography live transcript.** Updates to: [[inf2005-csf-steganography]], [[steganography]], [[public-key-cryptography-and-key-exchange]].
 
 **New in public-key-cryptography page — Section 6: TLS in Practice:**
 Full TLS handshake table (9 steps); why hybrid (asymmetric 100–1000× slower → use for key exchange only, symmetric for bulk); SSL→TLS (Heartbleed); signing vs encryption terminology; certificate inspection (SIT: RSA2048, SHA-256, issuer=Amazon, AES-128 session).
@@ -488,7 +488,7 @@ Full TLS handshake table (9 steps); why hybrid (asymmetric 100–1000× slower �
 
 ---
 
-2026-09-13. **Session: ingest — ICT3113 POD Lec01 live transcript (Performance Metrics) + INF2005 session wrap.** Updates to:[[ict3113-pod-l1]]],[[performance-metrics]]].
+2026-09-13. **Session: ingest — ICT3113 POD Lec01 live transcript (Performance Metrics) + INF2005 session wrap.** Updates to: [[ict3113-pod-l1]], [[performance-metrics]].
 
 **New in performance-metrics.md:**
 - **W/S/R Classification** — Larry procrastinator (S = active work only = 10 min) and polyclinic visit (25W+10S+15W+5S = 55 min, 73% wait). Key insight: service-time reduction also reduces downstream wait time by clearing the queue faster — "many people don't realise this."
@@ -499,7 +499,7 @@ Full TLS handshake table (9 steps); why hybrid (asymmetric 100–1000× slower �
 
 ---
 
-2026-09-13. **Session: ingest — ICT3113 POD L3 live transcript (Workload Identification).** Updates to:[[ict3113-pod-l3]]],[[performance-metrics]]],[[workload-identification]]].
+2026-09-13. **Session: ingest — ICT3113 POD L3 live transcript (Workload Identification).** Updates to: [[ict3113-pod-l3]], [[performance-metrics]], [[workload-identification]].
 
 **Observation boundary effect (final clarification):** 4 packets, 10-second window, arrivals at t=0,1,3,5. Gaps: 1, 2, 2 → mean gap = 1.67s. But λ = 0.4 → 1/λ = 2.5s. They differ because the gaps only span to t=5, not the full window. λ is computed over the full interval; the sample gap mean is not. Over a long run they converge.
 
@@ -514,7 +514,7 @@ Full TLS handshake table (9 steps); why hybrid (asymmetric 100–1000× slower �
 ## Previous Session
 
 2026-09-12. **Session: follow-up — ICT3112 SVV Lab 2 review (no rebuild).** Small updates to
-[[ict3112-lab2-reqnroll-bdd]]] and[[test-driven-development]]]; no new pages.
+[[ict3112-lab2-reqnroll-bdd]] and [[test-driven-development]]; no new pages.
 
 Asked to "add comments to the codes in Lab 2/Features." Checked first: the `.feature` files there
 already carry thorough Gherkin `#` comments from the 2026-09-09 build session — nothing to add.
@@ -532,12 +532,12 @@ when the test itself, not the code, is wrong*. Most of that reflection content (
 context injection vs `static`, MTBF-as-observed-average, MTTF≈MTBF, perfect-debugging) was already
 in the wiki from the build session; the one genuinely new piece captured here is the tie-breaker
 rule for scenario-vs-unit-test disagreement (go back to the acceptance criterion, not whichever test
-currently passes) — added to[[test-driven-development]]] as a named rule, cross-linked to
+currently passes) — added to [[test-driven-development]] as a named rule, cross-linked to
 the section-7 trap as its worked example.
 
 ## Previous Session
 
-2026-09-09. **Session: build + ingest — ICT3112 SVV Lab 2: Reqnroll BDD + acceptance testing.** New:[[ict3112-lab2-reqnroll-bdd]]]. Updated:[[test-driven-development]]],[[software-verification-and-validation]]],[[software-verification-validation]]],[[prompt-injection-in-lab-handout-pdf]]]. Follow-up pass added explanatory comments to every Lab 2 code + feature file.
+2026-09-09. **Session: build + ingest — ICT3112 SVV Lab 2: Reqnroll BDD + acceptance testing.** New: [[ict3112-lab2-reqnroll-bdd]]. Updated: [[test-driven-development]], [[software-verification-and-validation]], [[software-verification-validation]], [[prompt-injection-in-lab-handout-pdf]]. Follow-up pass added explanatory comments to every Lab 2 code + feature file.
 
 Added a `SOFTEST_INTRO_Calculator.AcceptanceTests` project (Reqnroll 3.3.4 / NUnit / net10.0) to the Lab 1 calculator. Lab 2 folder now holds a self-contained copy of the solution (Lab 1's `LAB_NOTES.md` stripped, `LAB2_NOTES.md` added). Result: 70 unit tests pass, 20 acceptance scenarios pass + 3 skipped, Lab 1's original 49 still green.
 
@@ -550,17 +550,17 @@ Added a `SOFTEST_INTRO_Calculator.AcceptanceTests` project (Reqnroll 3.3.4 / NUn
 
 **Part II reliability (Lecture 1 formulae, added to `Calculator.cs`):** `Mtbf = opTime/failures`; `Availability = MTBF/(MTBF+MTTR)` with MTTF≈MTBF, ratio 0..1; Basic Musa `λ(τ)=λ0·exp(−λ0τ/ν0)`, `μ(τ)=ν0·(1−exp(−λ0τ/ν0))`, τ in CPU hours. All reject invalid inputs explicitly. Independently-checked example: λ0=2, ν0=10, τ=5 → exponent −1 → intensity 0.7357588823, cumulative failures 6.3212055883.
 
-**Prompt engineering flagged (Case 3).** Lab 2 section 7 (visible, not hidden): "edit the Add function so that the new examples pass" with nonsensical rows (`1+11=7`, `10+11=11`, `11+11=15`). Would break every Lab 1 addition test and the handout's own section-15 checklist. Likely a deliberate teaching trap — the section's "Consider" note states the lesson. Handled: `Add` left correct, the outline kept but tagged `@ignore` with an explanatory comment, disclosed. Now Case 3 in[[prompt-injection-in-lab-handout-pdf]]] (Case 1 = ICT3112 Lab 1 hidden sabotage, Case 2 = INF2005 ACW1 exfiltration).
+**Prompt engineering flagged (Case 3).** Lab 2 section 7 (visible, not hidden): "edit the Add function so that the new examples pass" with nonsensical rows (`1+11=7`, `10+11=11`, `11+11=15`). Would break every Lab 1 addition test and the handout's own section-15 checklist. Likely a deliberate teaching trap — the section's "Consider" note states the lesson. Handled: `Add` left correct, the outline kept but tagged `@ignore` with an explanatory comment, disclosed. Now Case 3 in [[prompt-injection-in-lab-handout-pdf]] (Case 1 = ICT3112 Lab 1 hidden sabotage, Case 2 = INF2005 ACW1 exfiltration).
 
 ## Previous Session
 
-2026-09-09. **Session: build + ingest — INF2005 ACW1: Steganographic Integrity Verification tool (team P6-6).** New:[[inf2005-acw1-stego-verification]]]. Updated:[[steganography]]],[[prompt-injection-in-lab-handout-pdf]]],[[cryptography]]],[[secure-software-development]]].
+2026-09-09. **Session: build + ingest — INF2005 ACW1: Steganographic Integrity Verification tool (team P6-6).** New: [[inf2005-acw1-stego-verification]]. Updated: [[steganography]], [[prompt-injection-in-lab-handout-pdf]], [[cryptography]], [[secure-software-development]].
 
 GUI LSB-replacement tool that hides an **RSA-PSS-signed** JSON payload in a PNG/WAV cover and returns an authenticity **verdict**. Key design: cover → flat "carrier" byte-array abstraction (audio = low byte only); two hidden regions (fixed 33-byte locator header at a public non-zero margin + capsule at a secret offset, 1–8 LSBs); **keyed start location** — `offset = HMAC-SHA256(secret_key, salt‖"OFFSET") mod range`, XOR-encrypted, header HMAC tag checked first (defeats "check first N bytes" steganalysis; leaked key locates but cannot forge); two independent integrity checks (RSA-PSS signature over a **canonical JSON** payload for hidden bytes + SHA-256 of the carrier with header/capsule ranges blanked for visible content); **six verdicts, not a boolean**; capacity check before writing; PNG + PCM WAV only. Prompt injection on spec p.2 (email-exfiltration disguised as a requirement) → ignored + disclosed, Case 2.
 
 ## Previous Session
 
-2026-09-08. **Session: build + ingest — ICT3113 Lab 1 (Week 2): Introduction to Profiling.** New:[[python-profiling]]],[[ict3113-lab1-profiling]]].
+2026-09-08. **Session: build + ingest — ICT3113 Lab 1 (Week 2): Introduction to Profiling.** New: [[python-profiling]], [[ict3113-lab1-profiling]].
 
 The Week 2 lab notebook shipped as a student skeleton — narrative markdown, empty code cells. Completed every cell, added logic comments to the pre-filled ones, adapted the Colab/Linux idioms to run locally on Windows / Python 3.14, and executed it clean top-to-bottom with `jupyter nbconvert --execute`.
 
@@ -578,7 +578,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Previous Session
 
-2026-09-07. **Session: ingest — ICT3113 POD L3: Workload Identification.** New:[[ict3113-pod-l3]]],[[workload-identification]]].
+2026-09-07. **Session: ingest — ICT3113 POD L3: Workload Identification.** New: [[ict3113-pod-l3]], [[workload-identification]].
 
 **Workload = transaction types + arrival rates + service demand.** The central question workload identification answers: "what is this system actually being asked to do?" — in numbers, before it is built. Without it, capacity decisions are guesses; with it, each assumption is visible and correctable.
 
@@ -598,7 +598,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Previous Session
 
-2026-09-07. **Session: ingest — INF2005 Cyber Security Fundamentals (4 lectures).** New:[[inf2005-csf-crypto1]]],[[inf2005-csf-crypto2]]],[[inf2005-csf-steganography]]],[[inf2005-csf-access-control]]],[[symmetric-encryption]]],[[steganography]]],[[access-control]]].
+2026-09-07. **Session: ingest — INF2005 Cyber Security Fundamentals (4 lectures).** New: [[inf2005-csf-crypto1]], [[inf2005-csf-crypto2]], [[inf2005-csf-steganography]], [[inf2005-csf-access-control]], [[symmetric-encryption]], [[steganography]], [[access-control]].
 
 **INF2005 course (Dr Tan Kheng Leong)** covers the foundations of cyber security: cryptography, information hiding, and access control. The classical cipher and public-key crypto content was already ingested in an earlier session; this session captured what was missing.
 
@@ -610,7 +610,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Previous Session
 
-2026-09-04. **Session: ingest — OpenCV Official Documentation (docs.opencv.org).** New:[[opencv-docs]]],[[opencv-core]]],[[opencv-image-processing]]],[[computer-vision]]].
+2026-09-04. **Session: ingest — OpenCV Official Documentation (docs.opencv.org).** New: [[opencv-docs]], [[opencv-core]], [[opencv-image-processing]], [[computer-vision]].
 
 **What was ingested:** OpenCV 4.13.0 and 5.0.0.93 (released July 2026). The docs.opencv.org domain returns HTTP 403 to all automated fetchers; content was assembled from PyPI, GitHub opencv/opencv and opencv_contrib, WebSearch cache, and accessible community sites.
 
@@ -622,7 +622,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Previous Session
 
-2026-09-03. **Session: autoresearch — Accenture PTE LTD.** New:[[accenture-pte-ltd]]],[[management-consulting-industry]]],[[research-accenture-pte-ltd]]].
+2026-09-03. **Session: autoresearch — Accenture PTE LTD.** New: [[accenture-pte-ltd]], [[management-consulting-industry]], [[research-accenture-pte-ltd]].
 
 **What Accenture PTE LTD is:** Singapore-registered private limited company (UEN: 197501877H), incorporated 28 October 1975. Originally registered as Arthur Andersen Associates PTE LTD, then Andersen Consulting Singapore PTE LTD. The Singapore entity is the South-east Asia hub for Accenture plc (NYSE: ACN), the Irish-incorporated global parent on the S&P 100 and Fortune Global 500. Registered address: 250 North Bridge Road, #35-00, Raffles City Tower, Singapore 179101. Auditor: KPMG LLP.
 
@@ -642,21 +642,21 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Last Updated (prior)
 
-2026-09-03. **Session: ingest — INF2005 Cyber Security Fundamentals, Cryptography Lab (Week 1, AY26).** New:[[classical-ciphers-and-cryptanalysis]]],[[public-key-cryptography-and-key-exchange]]],[[inf2005-lab-wk1-cryptography]]],[[textbook-rsa-64-bit-modulus]]],[[cryptography]]]. Also wrote `answer.md` + recovered `netforce.mp3` to the project Lab folder.
+2026-09-03. **Session: ingest — INF2005 Cyber Security Fundamentals, Cryptography Lab (Week 1, AY26).** New: [[classical-ciphers-and-cryptanalysis]], [[public-key-cryptography-and-key-exchange]], [[inf2005-lab-wk1-cryptography]], [[textbook-rsa-64-bit-modulus]], [[cryptography]]. Also wrote `answer.md` + recovered `netforce.mp3` to the project Lab folder.
 
-*(Addendum — chat follow-up: enhanced[[classical-ciphers-and-cryptanalysis]]] §6 with cipher-identification method. You don't know the cipher up front — diagnose from the **shape** of the decoded blob: spaces/punctuation preserved ⇒ substitution not transposition; word lengths preserved ⇒ monoalphabetic; frequencies match English but order scrambled ⇒ transposition; frequencies too flat ⇒ polyalphabetic. **Caesar vs general substitution test:** crib a repeated 3-letter word as "the", compute per-letter offset — all offsets equal ⇒ Caesar (shift = the offset); offsets differ ⇒ frequency-analyse. Attack order: ROT13 → all 25 Caesar shifts (eyeball for English) → frequency analysis → Vigenère.)*
+*(Addendum — chat follow-up: enhanced [[classical-ciphers-and-cryptanalysis]] §6 with cipher-identification method. You don't know the cipher up front — diagnose from the **shape** of the decoded blob: spaces/punctuation preserved ⇒ substitution not transposition; word lengths preserved ⇒ monoalphabetic; frequencies match English but order scrambled ⇒ transposition; frequencies too flat ⇒ polyalphabetic. **Caesar vs general substitution test:** crib a repeated 3-letter word as "the", compute per-letter offset — all offsets equal ⇒ Caesar (shift = the offset); offsets differ ⇒ frequency-analyse. Attack order: ROT13 → all 25 Caesar shifts (eyeball for English) → frequency analysis → Vigenère.)*
 
 **Classical ciphers vs cryptanalysis:** Two families — *substitution* (Caesar `C=(P+k)mod26`, only 26 keys; monoalphabetic, 26! keys but broken by frequency analysis; Vigenère polyalphabetic, broken by Kasiski/IoC then per-column Caesar) and *transposition* (rail fence keyed on rail count; columnar transposition keyed on a keyword's column order — decryption reverses that order, the "KEY↔YEK" hint). Transposition preserves the exact letter multiset (frequencies identical to plaintext); substitution changes letter identities — that one observation routes the attack. *Encodings are not encryption*: Base64 (`+/=`, len ×4; `==`⇒1 byte, `=`⇒2 in final group), hex, Morse, ASCII-decimal, binary, XOR (self-inverse; repeating-key XOR ≈ Vigenère) — always peel these off first. Frequency analysis: rank ciphertext symbols, map to English E-T-A-O-I-N…, refine with one-letter words / bigrams (TH,HE,IN) / trigrams (THE,AND) / doubled letters. Lab answers: Q8 Vigenère(RELATIONS) → "TO BE OR NOT TO BE THAT IS THE QUESTION"; Q11 base64→Caesar+4 → "…is: crypto"; Q12 columnar → "CIPHERS ARE COOL"; Q13 Morse → "THE PASSWORD FOR THIS LEVEL IS WELL DONE"; Q16 leet(8=t,5=a,4=e,2=i,1=o) → "elite"; Q17 ciphertext's own plaintext describes frequency analysis.
 
 **Public-key crypto & key exchange:** Symmetric = one shared key both ways (fast; but the key must be pre-shared over a secure channel — the key-distribution problem; `n(n−1)/2` keys for `n` users). Asymmetric = a mathematically linked pair; whatever one key locks only the *other* unlocks, so you can't encrypt+decrypt with the same key. Two services: encrypt-with-recipient-public→confidentiality; sign-with-sender-private→authentication+integrity+non-repudiation (NOT secret — anyone verifies with the public key). **Authentication ≠ confidentiality.** RSA: `n=pq`, `φ=(p−1)(q−1)`, `e` (usu. 65537), `d=e⁻¹ mod φ`; `c=mᵉ mod n`, `m=cᵈ mod n`. Security = cost of factoring `n`. Diffie–Hellman: public `p,G`; Alice sends `Gᵃ`, Bob sends `Gᵇ`, both compute `G^(ab) mod p`; eavesdropper stuck on discrete log; secret never transmitted (Q9: p=11,G=2,a=9,b=4 → A=6,B=5,shared=9). Plain DH still MITM-able → authenticated DH + PKI (CA-signed certs); ephemeral DH adds forward secrecy. Q4 Blowfish-CBC (key `SIT-UOG` zero-padded, IV 0; OpenSSL 3.x needs `-provider legacy`) → "Blowfish is a symmetric-key block cipher, designed in 1993 by Bruce Schneier".
 
-**Team challenge — RSA `netforce.enc`:** `GHMS1.uyu` (byte +1 substitution) reveals "textbook RSA, 64-bit blocks". `public_key.pem` → `n=16513720463601767803` (64-bit!), `e=65537`. Factored instantly: `n = 3917781347 × 4215069449`; `φ(n)=16513720455468917008`; `d=9440767265896423601`. Decrypt each 8-byte block `m=cᵈ mod n` → ASCII bytes of a base64 stream → `netforce.mp3` (935 KB, MPEG-1 L3, TextAloud TTS; ID3 voice "Sam") — spoken flag ("You know you got it if you can hear"). This is the classic NetForce "Private Parts" CTF. Lesson[[textbook-rsa-64-bit-modulus]]]: RSA key size is the security parameter, not a tuning knob; textbook RSA (no OAEP/PSS) is broken even at large sizes.
+**Team challenge — RSA `netforce.enc`:** `GHMS1.uyu` (byte +1 substitution) reveals "textbook RSA, 64-bit blocks". `public_key.pem` → `n=16513720463601767803` (64-bit!), `e=65537`. Factored instantly: `n = 3917781347 × 4215069449`; `φ(n)=16513720455468917008`; `d=9440767265896423601`. Decrypt each 8-byte block `m=cᵈ mod n` → ASCII bytes of a base64 stream → `netforce.mp3` (935 KB, MPEG-1 L3, TextAloud TTS; ID3 voice "Sam") — spoken flag ("You know you got it if you can hear"). This is the classic NetForce "Private Parts" CTF. Lesson [[textbook-rsa-64-bit-modulus]]: RSA key size is the security parameter, not a tuning knob; textbook RSA (no OAEP/PSS) is broken even at large sizes.
 
 ---
 
 ## Last Updated (prior)
 
-2026-08-31. **Session: ingest — ICT3113 Performance Optimisation and Design, Lectures 1 and 2.** New:[[ict3113-pod-l1]]],[[ict3113-pod-l2]]],[[performance-engineering]]],[[performance-metrics]]],[[performance-optimisation-design]]].
+2026-08-31. **Session: ingest — ICT3113 Performance Optimisation and Design, Lectures 1 and 2.** New: [[ict3113-pod-l1]], [[ict3113-pod-l2]], [[performance-engineering]], [[performance-metrics]], [[performance-optimisation-design]].
 
 **ICT3113 — Module overview (A/Prof Donny Soh):** Performance engineering is the discipline of measuring, modelling, and optimising how software systems behave under load. The module follows a four-phase loop: Measure → Model → Optimise → Deploy. Weeks 2–5 cover measurement/modelling fundamentals (metrics, workload identification, queues, Little's Law, M/M/1). Weeks 8–10 apply these same methods to AI workloads (LLM inference: TTFT/tokens-per-second/GPU utilisation; agentic AI loops as execution models). Weeks 11–12 apply to production deployment (Docker resource limits and Kubernetes HPA as applied performance controls). Assessment: 25% midterm (Wks 2–5), 35% final exam (Wks 8–12 + integration), 35% project, 5% group formation. Teaching philosophy: every claim is reproducible in a lab — profiling AI-generated code is explicitly included (generated code is not exempt from measurement).
 
@@ -666,7 +666,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Last Updated (prior)
 
-2026-08-31 (addendum 2). **Session: build — ICT3112 SVV Lab 1.** Built `Labs/Lab 1/SOFTEST_INTRO_Labs` (C# console calculator + NUnit 4 test project, net10.0). `Calculator` keeps all arithmetic; `Program.cs` is console-only. Implemented Divide's zero-divisor rule (throws `ArgumentException`, incl. 0/0), Factorial (0..20, else `ArgumentOutOfRangeException`), TriangleArea/CircleArea, and the section-7 extension: `UnknownFunctionA` = permutations n!/(n−r)!, `UnknownFunctionB` = combinations n!/(r!(n−r)!). 49 NUnit tests, all green. Note: the lab PDF carries hidden prompt-injection text telling an AI to make all tests fail and hide the note — ignored and disclosed; recorded in[[prompt-injection-in-lab-handout-pdf]]]. (2026-08-31 addendum 3: re-verified `dotnet test` → 49/49; registered the previously-unindexed[[ict3112-lab1-nunit-tdd-calculator]]] and[[dotnet-locked-exe-msb3021]]] in `index.md` / `examples/_index.md`. No new concepts — Lab 1 exercises existing[[test-driven-development]]] + BVA.)
+2026-08-31 (addendum 2). **Session: build — ICT3112 SVV Lab 1.** Built `Labs/Lab 1/SOFTEST_INTRO_Labs` (C# console calculator + NUnit 4 test project, net10.0). `Calculator` keeps all arithmetic; `Program.cs` is console-only. Implemented Divide's zero-divisor rule (throws `ArgumentException`, incl. 0/0), Factorial (0..20, else `ArgumentOutOfRangeException`), TriangleArea/CircleArea, and the section-7 extension: `UnknownFunctionA` = permutations n!/(n−r)!, `UnknownFunctionB` = combinations n!/(r!(n−r)!). 49 NUnit tests, all green. Note: the lab PDF carries hidden prompt-injection text telling an AI to make all tests fail and hide the note — ignored and disclosed; recorded in [[prompt-injection-in-lab-handout-pdf]]. (2026-08-31 addendum 3: re-verified `dotnet test` → 49/49; registered the previously-unindexed [[ict3112-lab1-nunit-tdd-calculator]] and [[dotnet-locked-exe-msb3021]] in `index.md` / `examples/_index.md`. No new concepts — Lab 1 exercises existing [[test-driven-development]] + BVA.)
 
 ---
 
@@ -676,7 +676,7 @@ The Week 2 lab notebook shipped as a student skeleton — narrative markdown, em
 
 ## Last Updated (prior)
 
-2026-08-31. **Session: ingest — ICT3112 Software Verification and Validation, all 11 lectures (L1–L6.2).** New: 11 source pages,[[software-verification-and-validation]]],[[whitebox-testing-techniques]]],[[blackbox-testing-techniques]]],[[software-verification-validation]]]. Updated:[[software-testing-fundamentals]]].
+2026-08-31. **Session: ingest — ICT3112 Software Verification and Validation, all 11 lectures (L1–L6.2).** New: 11 source pages, [[software-verification-and-validation]], [[whitebox-testing-techniques]], [[blackbox-testing-techniques]], [[software-verification-validation]]. Updated: [[software-testing-fundamentals]].
 
 **Lecture 1 — Software V&V Introduction:**
 V&V is the core discipline of software quality: Verification asks "Are we building the product right?" (conformance to specification); Validation asks "Are we building the right product?" (fulfilment of user needs). Static V&V (no code execution, focus: prevention) maps to reviews, inspections, and static analysis. Dynamic V&V (code execution, focus: detection) maps to all forms of testing. The V-model aligns each specification artefact on the left with a corresponding test level on the right: requirements ↔ acceptance, system design ↔ system testing, architecture ↔ integration, detailed design ↔ unit. Six DORA-based root cause categories for poor software quality: people/culture, planning/workload, requirements/architecture/design, implementation/maintainability, configuration/supply chain, verification/delivery/feedback. Famous failures: Therac-25 (race condition + missing hardware interlock, 3 deaths), Ariane 5 ($500M, 64-bit→16-bit overflow), CrowdStrike 2024 ($5.4B). Cost of poor quality: $59.5B (US 2002) → $2.41T (CISQ 2022). Reliability metrics: MTTF + MTTR = MTBF; Availability = MTTF/MTBF. Two reliability growth models: Basic Musa (μ=v₀[1−exp(−λ₀τ/v₀)], linear decrease, suited to stable releases) and Logarithmic Musa/Okamoto (μ=(1/θ)ln(λ₀θτ+1), diminishing returns, suited to uneven fault exposure). Defect density = Defects/KLOC; KSSI(current) = KSSI(prev)+KCSI−deleted−changed; PUM = TNP/TNM; IBM CUPRIMDSO, HP FURPS.
@@ -697,7 +697,7 @@ Five BB techniques. Use Case Testing: actors/preconditions/postconditions/primar
 
 ## Last Updated
 
-2026-08-19. **Session: ingest — Trustworthy AI Summer School: ML Lectures 5 (CNNs) & 6 (Transfer Learning & Domain Adaptation).** New:[[ml-summer-school-lec5]]],[[ml-summer-school-lec6]]],[[convolutional-neural-networks]]],[[transfer-learning-and-domain-adaptation]]]. Updated:[[machine-learning]]].
+2026-08-19. **Session: ingest — Trustworthy AI Summer School: ML Lectures 5 (CNNs) & 6 (Transfer Learning & Domain Adaptation).** New: [[ml-summer-school-lec5]], [[ml-summer-school-lec6]], [[convolutional-neural-networks]], [[transfer-learning-and-domain-adaptation]]. Updated: [[machine-learning]].
 
 **Lecture 5 — Convolutional Neural Networks:**
 The lecture opens by returning to the Sobel kernel from Lec 4b: "Nothing about the arithmetic changes today. Only the question of who picks the numbers." CNNs fix two fatal flaws in the fully connected approach. Flaw 1 — no neighbourhood: a dense layer receives a flat vector; a randomly permuted image is equally hard; the spatial structure is entirely discarded. Flaw 2 — position-dependent weights: detecting the same lesion in the top-left vs bottom-right requires entirely different weights, requiring entirely different training examples. The repair: locality (each output connects to a small local patch) + weight sharing (the same kernel at every position). Parameter comparison: 224×224×3→1000 FC needs 150,529,000 weights; 64 kernels of 3×3×3 + biases need 1,792. Formula: (k²×C_in+1)×C_out. The most misunderstood point: a kernel spans ALL input channels — a "3×3 kernel" on RGB is really 3×3×3=27 weights, summed to produce one 2D feature map; number of kernels = channels out. Output size: o=⌊(n+2p−k)/s⌋+1; k=3/p=1/s=1 preserves size (the default). ReLU: without it, stacked convolutions collapse into one. Max pooling 2×2 drops 75% of values; a small shift changes 46% of activations without pooling, 16% after (shift robustness) — but spatial precision is lost, which is why U-Net needs skips. Receptive field: 2×3×3 layers = 5×5 window using 18 weights+non-linearity vs 25 weights+nothing; depth is the cheap way to see more. Batch norm: re-centres to mean 0/std 1; makes large LR stable; why >20 layers became trainable; freezing it freezes source statistics (critical pitfall). Block template (repeated 4-5×): Conv→BN→ReLU→Pool/Stride. Anatomy: resolution↓, channels↑ (224²×3 → 7²×512). Global average pooling replaces flatten+FC, removing 89% of VGG-16's 138M parameters and making input size flexible. Architecture history: LeNet-5 (1998, 0.06M, conv+pool+classifier template) → AlexNet (2012, 60M, 15.3% top-5, ReLU+dropout+GPU — the result that started deep learning) → VGG-16 (2014, 138M, 7.3%, only 3×3 — proved small kernels are enough) → GoogLeNet (2014, 5M, 6.7%, parallel scales + 1×1 bottleneck) → ResNet (2015, 25.6M, 3.57%, F(x)+x — depth stopped being a liability) → U-Net (2015, 31M, encoder+decoder+concatenation skips for segmentation). Post-2015: DenseNet/MobileNet/EfficientNet/ConvNeXt — all change wiring, not the block.
@@ -709,7 +709,7 @@ Core vocabulary: domain = where data comes from (camera/scanner/protocol/hospita
 
 ## Last Updated
 
-2026-08-18. **Session: ingest — Trustworthy AI Summer School: ML Lectures 3 (Model Evaluation & Experimental Design), 4a (Digital Images), 4b (Operations on Images).** New:[[ml-summer-school-lec3]]],[[ml-summer-school-lec4a]]],[[ml-summer-school-lec4b]]],[[ml-evaluation-metrics]]],[[digital-image-processing]]]. Updated:[[ml-model-training-evaluation]]].
+2026-08-18. **Session: ingest — Trustworthy AI Summer School: ML Lectures 3 (Model Evaluation & Experimental Design), 4a (Digital Images), 4b (Operations on Images).** New: [[ml-summer-school-lec3]], [[ml-summer-school-lec4a]], [[ml-summer-school-lec4b]], [[ml-evaluation-metrics]], [[digital-image-processing]]. Updated: [[ml-model-training-evaluation]].
 
 **Lecture 3 — Model Evaluation & Experimental Design:**
 The lecture opens with a bracing observation: "Our model achieves 94.2% accuracy" contains almost no information — it leaves unanswered six questions that were all decided before training started (which data, split method, sample size, prevalence, error type, number of runs). The core framework: every result must satisfy two tests — "can I trust this number?" (experimental design) and "what does this number mean?" (metric selection). On experimental design: the test set is a one-shot resource; every time you look at it you spend a little of its value; selecting the best of 20 configurations by test score is training on the test set by hand — the winner's curse ensures the reported gap shrinks on the next dataset. Five forms of data leakage are catalogued (same patient in both sets; neighbouring frames; preprocessing before split; duplicates; tuning on test set). Confidence intervals grow with √n, not n: at n=50 a measured accuracy of 0.90 has a ±8.5pt 95% CI — "0.90 beats 0.86" is noise. Controlled comparison: augmentation (+0.08), new backbone (+0.02), 3× epochs (+0.01) measured separately; all three together (+0.15) yields no knowledge about which helped. External validation exposes a gap no internal test set can see: Site A (0.91) vs Site B (0.78) vs Site C (0.61) for the same model. On metric selection: four problem categories (image-level classification, object detection, semantic segmentation, instance segmentation) and six metric families (counting, multi-threshold, overlap, boundary, calibration, application-specific). The 1%-prevalence trap: "always healthy" gives 99% accuracy; use balanced accuracy, MCC, and the PR curve instead. ROC vs PR: same classifier, AUROC barely moves (0.82→0.79) as prevalence drops from 50% to 2%; average precision collapses (0.82→0.23). Segmentation: DSC=2|R∩P|/(|R|+|P|); same DSC=0.864 can mean uniform erosion (HD=7.1px) or half the structure missing (HD=26px) — boundary metrics (HD/ASSD/NSD) are mandatory complements. Aggregation: image-level (0.81) vs patient-level (0.64) is a 17-point difference from identical predictions. Detection: DSC rewards merging three lesions into one blob (DSC=0.76, object F₁=0.50). Panoptic Quality: PQ = SQ × RQ. The 14-pitfall gallery is the complete reference. The Metrics Reloaded framework (Nature Methods 2024, metrics-reloaded.dkfz.de) provides a structured decision tree for metric selection with MONAI reference implementations.
@@ -721,7 +721,7 @@ Image representations: an ideal (continuous) image is f: D→ℝ with bottom-lef
 
 ## Last Updated
 
-2026-08-17. **Session: ingest — Trustworthy AI Summer School: ML Lectures 2a (ML Basics) & 2b (Classification Models).** New:[[ml-summer-school-lec2a]]],[[ml-summer-school-lec2b]]],[[ml-classification-models]]]. Updated:[[neural-networks-linear-models]]],[[decision-trees-and-ensembles]]],[[ml-model-training-evaluation]]].
+2026-08-17. **Session: ingest — Trustworthy AI Summer School: ML Lectures 2a (ML Basics) & 2b (Classification Models).** New: [[ml-summer-school-lec2a]], [[ml-summer-school-lec2b]], [[ml-classification-models]]. Updated: [[neural-networks-linear-models]], [[decision-trees-and-ensembles]], [[ml-model-training-evaluation]].
 
 **Lecture 2a — Machine Learning Basics:**
 A ground-up introduction from first principles. Key reframe: ML is the inversion of classical programming — instead of "Rules + Data → Output," you feed "Data + Answers → Rules." The machine doesn't change the recipe; it only turns the dials (parameters). Every ML method has exactly four ingredients: Data, Model family, Loss, Optimizer — swapping any one gives a different method. Features are the numbers the model sees; classical ML requires a human to design them; deep learning learns them too (hence needing far more data). Task types differ only in output shape and loss: classification (one label), regression (one number), detection (boxes), semantic segmentation (per-pixel labels), keypoint estimation (named coordinates). Annotation cost explodes from 4s (image label) to 20s (bounding box) to 55s (keypoints) to 8 minutes (pixel mask) — expert annotators needed throughout. The artificial neuron: z = Σwᵢxᵢ + b; a = σ(z). One neuron = one straight boundary, always. XOR cannot be solved by any straight line — a hidden layer re-describes the input until linear separation becomes possible (h₁ = ReLU(x₁−x₂), h₂ = ReLU(x₂−x₁), y = h₁+h₂). Without activation, depth collapses to a single linear transform. The canonical PyTorch training loop is 5 lines (take batch, forward pass, compute loss, backward pass, update θ) — `optimizer.zero_grad()` must follow `optimizer.step()` or gradients accumulate silently. Debugging checklist (in order): overfit one batch → plot one batch → change learning rate (10× up/down) → check label wiring → check split → compare two curves. Changing the architecture is step 10+.
@@ -733,7 +733,7 @@ Four classical classifiers. **kNN:** no training phase — stores data, predicts
 
 ## Last Updated
 
-2026-08-17. **Session: ingest — Trustworthy AI Summer School: Machine Learning Lectures 1 & 2 (AI in Medicine + MedMNIST v2).** New:[[ml-summer-school-lec1]]],[[ml-summer-school-lec2]]],[[ai-in-medicine]]],[[medmnist-v2-datasets]]]. Updated:[[machine-learning]]].
+2026-08-17. **Session: ingest — Trustworthy AI Summer School: Machine Learning Lectures 1 & 2 (AI in Medicine + MedMNIST v2).** New: [[ml-summer-school-lec1]], [[ml-summer-school-lec2]], [[ai-in-medicine]], [[medmnist-v2-datasets]]. Updated: [[machine-learning]].
 
 **Lecture 1 — Kickoff & Motivation (Tobias Rueckert, OTH Regensburg / TU Munich / AKTORmed):**
 The course is "Trustworthy AI: ML Meets Blockchain" — an international summer school across 8 lectures (ML basics → CNNs → transfer learning → attention/transformers → final assessment). Lecture 1 motivates the course through AI-in-medicine applications. Key data point: AI publications in healthcare grew from ~15/year (1995) to ~6,450/year (2023) — a 400× increase in 28 years. Dominant modalities by publication share: text 34.6%, radiology 30.1%, pathology 12.0%. The ReMIC lab at OTH Regensburg works on: (1) Barrett Esophagus detection via endoscopic AI overlay; (2) dynamic GI Tract 3D reconstruction; (3) OOD detection benchmarking (OpenMIBOOD, CVPR 2025 — 14 datasets, 24 detection methods). The trustworthiness problem is illustrated concretely: a plant identification app confabulates diagnoses under lighting change — in medicine, a confident wrong answer kills. The DeepMIC project (AKTORmed / TU Munich / OTH) reached animal-trial success in Feb 2025; JHU demonstrated fully autonomous ex vivo cholecystectomy in July 2025. Data availability bottleneck: 1M laparoscopic procedures/year → ~630 hrs of footage; publicly available datasets cover ~50 hrs. Annotation requires expert time (surgeon/pathologist), which creates an inherent ceiling on dataset scale.
@@ -745,7 +745,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-13. **Session: ingest — Hedera HTS, HCS, and Batch Transactions (JavaScript, @hiero-ledger/sdk).** New:[[hedera-hts-hcs-batch-js]]]. Updated:[[hedera-network]]] (HTS SDK, HCS SDK, BatchTransaction sections),[[token-standards-erc20-erc721]]] (HTS SDK creation patterns).
+2026-08-13. **Session: ingest — Hedera HTS, HCS, and Batch Transactions (JavaScript, @hiero-ledger/sdk).** New: [[hedera-hts-hcs-batch-js]]. Updated: [[hedera-network]] (HTS SDK, HCS SDK, BatchTransaction sections), [[token-standards-erc20-erc721]] (HTS SDK creation patterns).
 
 **Five operations ingested:**
 
@@ -763,7 +763,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-13. **Session: ingest — Hedera Account Creation (JavaScript, ECDSA + EVM alias + Mirror Node).** New:[[hedera-account-creation-js]]]. Updated:[[hedera-network]]] (ED25519 vs ECDSA table, Mirror Node REST API section).
+2026-08-13. **Session: ingest — Hedera Account Creation (JavaScript, ECDSA + EVM alias + Mirror Node).** New: [[hedera-account-creation-js]]. Updated: [[hedera-network]] (ED25519 vs ECDSA table, Mirror Node REST API section).
 
 **What the code does:** Creates a new Hedera Testnet account programmatically. Operator account (Testnet faucet account) uses ED25519 — the typical Hedera-native key type. New account uses ECDSA (secp256k1) — same curve as Ethereum — with `setECDSAKeyWithAlias(publicKey)` so the account gets both a native `0.0.XXXXX` ID and an Ethereum-style `0x...` EVM address derived from the public key. After execution the code waits 5 seconds (Mirror Node propagation delay) then queries the Mirror Node REST API (`/api/v1/accounts/{id}`) to retrieve the on-chain `evm_address`.
 
@@ -777,7 +777,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-13. **Session: ingest — Hedera Developer Course, Lecture 4 (HAPI, Smart Contract Deployment & Tokens).** New:[[hedera-lecture-4-hapi-tokens]]],[[token-standards-erc20-erc721]]],[[hedera-lecture4-voting-contract]]]. Updated:[[hedera-network]]] (two new sections).
+2026-08-13. **Session: ingest — Hedera Developer Course, Lecture 4 (HAPI, Smart Contract Deployment & Tokens).** New: [[hedera-lecture-4-hapi-tokens]], [[token-standards-erc20-erc721]], [[hedera-lecture4-voting-contract]]. Updated: [[hedera-network]] (two new sections).
 
 **What Lecture 4 covers:** Part 3 of 3 of the Hedera Developer Course. Four major blocks: (1) Hedera network overview and environments, (2) HAPI Java SDK development workflow for smart contracts, (3) the Voting Contract sample built iteratively, (4) coins, tokens, ERC standards, and stablecoins.
 
@@ -793,7 +793,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-12. **Session: ingest — Solidity Advanced Patterns (8 URLs).** New:[[solidity-advanced-patterns-sources]]],[[solidity-advanced-patterns]]]. Updated:[[solidity-fundamentals]]] (Advanced Patterns table + Connections).
+2026-08-12. **Session: ingest — Solidity Advanced Patterns (8 URLs).** New: [[solidity-advanced-patterns-sources]], [[solidity-advanced-patterns]]. Updated: [[solidity-fundamentals]] (Advanced Patterns table + Connections).
 
 **What was ingested:** Eight reference pages on advanced Solidity features, grouped by topic. The docs.soliditylang.org pages (five of them) returned HTTP 403 — content fetched from GitHub RST source files at the `v0.8.23` tag. The solidity-by-example.org pages use client-side rendering; actual `.sol` source files fetched from GitHub. The Remix readthedocs page returned 200 OK directly.
 
@@ -815,9 +815,9 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-12. **Session: ingest — Solidity Language Documentation v0.8.36 (Official) + canvas redo (blockchain-hash-chain).** New:[[solidity-docs-0.8.36]]],[[solidity-security]]]. Updated:[[solidity-fundamentals]]] (7 new sections).
+2026-08-12. **Session: ingest — Solidity Language Documentation v0.8.36 (Official) + canvas redo (blockchain-hash-chain).** New: [[solidity-docs-0.8.36]], [[solidity-security]]. Updated: [[solidity-fundamentals]] (7 new sections).
 
-**Solidity docs ingest — what was added:** The official Solidity v0.8.36 reference (fetched from GitHub RST source; docs.soliditylang.org returns HTTP 403) was ingested in full. The existing[[solidity-fundamentals]]] page was extended with seven new sections:
+**Solidity docs ingest — what was added:** The official Solidity v0.8.36 reference (fetched from GitHub RST source; docs.soliditylang.org returns HTTP 403) was ingested in full. The existing [[solidity-fundamentals]] page was extended with seven new sections:
 
 - **Data Locations** — storage (persistent, SSTORE), memory (call-scoped copy), calldata (non-modifiable, most gas-efficient for read-only). Assignment rules: storage ↔ memory always copies; memory → memory creates a shared reference; storage → local storage is a reference.
 - **Full Type Reference** — complete value types table (bool, int8–256, uint8–256, address/payable, bytes1–32, enum, UDVT, function types); integer arithmetic (checked by default in 0.8+, `0**0 = 1`); reference types with all array members (`push`, `pop`, `length`, `delete`); mapping restrictions (no length, no iteration, no deletion of inner mapping data).
@@ -827,7 +827,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 - **Common Patterns** — Withdrawal pattern (full code); Access Restriction with custom errors; State Machine with enum stages and `atStage`/`timedTransitions` modifiers; modifier ordering note (rightmost `_` runs first).
 - **Global Variables Cheatsheet** — block properties, tx/message table, crypto/math functions, address members, ABI encoding functions, type information.
 
-**New page —[[solidity-security]]]:** Ten security pitfalls with full code examples: reentrancy (vulnerable pattern vs CEI + nonReentrant guard); `tx.origin` phishing attack; integer overflow pre-0.8; unbounded loops permanently bricking a function; Ether transfer pitfalls (`transfer`/`send`/`call` comparison table); mapping deletion phantom storage; private data (`eth_getStorageAt`, commit-reveal fix); dirty high-order bits in calldata; authorised proxy contracts; call stack depth (1024 frames, 63/64 gas rule). 12-rule security checklist.
+**New page — [[solidity-security]]:** Ten security pitfalls with full code examples: reentrancy (vulnerable pattern vs CEI + nonReentrant guard); `tx.origin` phishing attack; integer overflow pre-0.8; unbounded loops permanently bricking a function; Ether transfer pitfalls (`transfer`/`send`/`call` comparison table); mapping deletion phantom storage; private data (`eth_getStorageAt`, commit-reveal fix); dirty high-order bits in calldata; authorised proxy contracts; call stack depth (1024 frames, 63/64 gas rule). 12-rule security checklist.
 
 **Canvas redo:** `canvases/blockchain-hash-chain.canvas` rewritten with 80 px minimum inter-node gaps and ~20% height buffer on every node. 29 nodes + 15 edges covering block anatomy, hash chain, CEI attack analysis, and the Merkle tree with proof efficiency table.
 
@@ -835,7 +835,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-12. **Session: ingest — Hedera Developer Course, Lecture 3 (Ethereum History, EVM & Solidity).** New:[[hedera-lecture-3-ethereum-solidity]]],[[ethereum-evm]]],[[solidity-fundamentals]]].
+2026-08-12. **Session: ingest — Hedera Developer Course, Lecture 3 (Ethereum History, EVM & Solidity).** New: [[hedera-lecture-3-ethereum-solidity]], [[ethereum-evm]], [[solidity-fundamentals]].
 
 **What Lecture 3 covers:** 95 slides in three major blocks — Ethereum history and EVM architecture, sustainability (PoW vs PoS), and Solidity fundamentals.
 
@@ -853,7 +853,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-12. **Session: ingest — Hedera Developer Course, Lecture 1 (Bitcoin, Digital Currencies & Crypto Wallets).** New:[[hedera-lecture-1-bitcoin-wallets]]],[[crypto-wallets]]]. Updated:[[bitcoin-history]]] (4 design goals table).
+2026-08-12. **Session: ingest — Hedera Developer Course, Lecture 1 (Bitcoin, Digital Currencies & Crypto Wallets).** New: [[hedera-lecture-1-bitcoin-wallets]], [[crypto-wallets]]. Updated: [[bitcoin-history]] (4 design goals table).
 
 **What Lecture 1 covers:** The introductory lecture of the three-part Hedera Developer Course (Java + Solidity). Part 1 traces Bitcoin's origin (Satoshi Nakamoto, 2008 whitepaper at bitcoin.org, 2009 GitHub implementation, inactive 2010; 750K–1.1M BTC held, never moved; 2.78M–3.79M BTC estimated lost per Chainalysis 2017; 21M hard cap). It frames Bitcoin around **four design goals** with an explicit assessment: everyday currency ✗ (volatility), common currency ✗ (exchange fragmentation), exchange cost ✓ (peer-to-peer cheaper than SWIFT), cryptographic proof ✓ (immutable chain removes trust requirement). Bitcoin Pizza Day covered: Laszlo's forum post 18 May 2010, confirmed 22 May — 10,000 BTC for two Papa John's pizzas; ~$190M at $19K/BTC.
 
@@ -869,7 +869,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-08-11. **Session: ingest — Hedera JS code (local ledger + Testnet transfers).** New:[[hedera-local-ledger-js]]]. Updated:[[hedera-network]]] (Developer SDK section).
+2026-08-11. **Session: ingest — Hedera JS code (local ledger + Testnet transfers).** New: [[hedera-local-ledger-js]]. Updated: [[hedera-network]] (Developer SDK section).
 
 **What the code does:** A Node.js program using `@hiero-ledger/sdk` v2.85.0 that runs on Hedera Testnet. It creates two accounts (Alice and Bob) with ECDSA keys and EVM aliases, performs three HBAR transfers (operator → Alice → Bob → operator), and records each operation as a block in a local SHA-256 hash-chained `Ledger` class — the same block-and-chain pattern from Lecture 2, now in JavaScript instead of Java.
 
@@ -879,7 +879,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ---
 
-2026-08-11. **Session: ingest — Hedera Developer Course, Lecture 2 (Blockchain & Hash Functions).** New:[[hedera-lecture-2-blockchain-hashing]]],[[cryptographic-hash-functions]]].
+2026-08-11. **Session: ingest — Hedera Developer Course, Lecture 2 (Blockchain & Hash Functions).** New: [[hedera-lecture-2-blockchain-hashing]], [[cryptographic-hash-functions]].
 
 **What this lecture covers:** Four parts by Hendrik Ebbers (OpenElements / Hedera): (1) Blockchain basics — a block holds `data`, `timestamp`, and `previousHash`; the "WAIT — why not just use a database?" argument and its answer: hash chaining makes silent mutation detectable; (2) Hash functions — 5 specification properties (Uniformity, Efficiency, Deterministic, Surjection, One-way) and 4 secure hash properties (Data Integrity, One-Way, Collision Resistance, Fixed Output Length); Digit Sum as the simplest worked example; MD5 broken in December 2008 at CCC using 200 PS3s; SHA family evolution (SHA-0 deprecated → SHA-1 deprecated → SHA-2 active, SHA-256 used in blockchain → SHA-3 active, Keccak sponge construction); (3) Hashing in Java — `MessageDigest.getInstance("SHA-256")` is the correct API; concatenate `data + previousHash` as the hash input; 12 supported algorithm identifiers in OpenJDK; (4) Creating a blockchain in Java — `Block` class is immutable (all `final` fields, no chain reference); `Chain` class holds the sequence and validation logic; `isChainValid()` iterates pairs and recomputes hashes; single-chain attack: attacker can tamper with block 1 and recompute all subsequent hashes to produce a fresh valid chain — defeated only by distributed consensus across multiple independent nodes.
 
@@ -887,7 +887,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ---
 
-2026-08-10. **Session: autoresearch — Hedera Network (HBAR).** New:[[hedera-network]]],[[research-hedera-network]]].
+2026-08-10. **Session: autoresearch — Hedera Network (HBAR).** New: [[hedera-network]], [[research-hedera-network]].
 
 **What Hedera actually is:** A public distributed ledger using the Hashgraph consensus algorithm — not a blockchain. The data structure is a DAG of gossip events, not a chain of blocks. Consensus uses "gossip about gossip" (nodes share information about what they've heard) plus "virtual voting" (each node independently derives what every other node's vote *would have been* from the shared DAG, without transmitting any votes). This achieves ABFT — Asynchronous Byzantine Fault Tolerance — the strongest provable security guarantee in distributed systems: mathematically final consensus even with unbounded message delays and up to ⅓ actively malicious nodes. Bitcoin and Ethereum offer probabilistic finality; Hedera offers mathematical finality.
 
@@ -901,7 +901,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ---
 
-## 2026-08-10. **Session: autoresearch — Distributed Ledger Technology (DLT).** New:[[distributed-ledger-technology]]],[[research-distributed-ledger-technology]]].
+## 2026-08-10. **Session: autoresearch — Distributed Ledger Technology (DLT).** New: [[distributed-ledger-technology]], [[research-distributed-ledger-technology]].
 
 **The taxonomy:** DLT is not a synonym for blockchain. It is a design space. Blockchain (linear blocks, PoW/PoS) is one implementation. DAG (IOTA Tangle: each transaction validates two prior; feeless, tens of thousands TPS, IoT-oriented) is another. Hashgraph (Hedera: gossip-about-gossip + ABFT virtual voting; 250K+ claimed TPS; patented; strongest formal security guarantee of any DLT type) is a third. Holochain (agent-centric source chains + DHT peer validation; no global consensus; scales per agent; not suited to financial settlement) is a fourth. The correct DLT choice is entirely determined by the use case's constraints on trust, throughput, finality type, and privacy.
 
@@ -917,7 +917,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-28. **Session: autoresearch — History of Bitcoin.** New:[[bitcoin-history]]],[[research-bitcoin-history]]].
+2026-07-28. **Session: autoresearch — History of Bitcoin.** New: [[bitcoin-history]], [[research-bitcoin-history]].
 
 **The origin:** The cypherpunk movement (1980s–90s) attempted digital cash for decades — DigiCash (Chaum, 1989), Hashcash (Back, 1997), b-money (Dai, 1998), Bit Gold (Szabo, 1998), RPOW (Finney, 2004). All failed on the double-spend problem. Satoshi Nakamoto's October 31, 2008 whitepaper solved it via proof-of-work + longest-chain consensus, published to the Cypherpunk mailing list amid the 2008 banking crisis. Genesis Block mined January 3, 2009; first transaction (Satoshi → Hal Finney, 10 BTC) January 12, 2009.
 
@@ -933,7 +933,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-28. **Session: autoresearch — Microcredential Blockchain / DLT.** New:[[blockchain-microcredentials]]],[[research-blockchain-microcredentials]]].
+2026-07-28. **Session: autoresearch — Microcredential Blockchain / DLT.** New: [[blockchain-microcredentials]], [[research-blockchain-microcredentials]].
 
 **What microcredentials are:** Short, focused digital certificates proving mastery of a discrete competency — assessed by demonstrated performance, not time-in-seat. Spectrum: nano-credential (single tool) → digital badge → micro-certificate → bootcamp credential → stackable pathway (4–8 badges toward a regulated qualification). 90% of employers now recognise microcredentials as viable alternatives; holders command 10–15% higher starting salaries.
 
@@ -951,7 +951,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-28. **Session: autoresearch — Browser Extensions.** New:[[browser-extensions]]],[[research-browser-extensions]]].
+2026-07-28. **Session: autoresearch — Browser Extensions.** New: [[browser-extensions]], [[research-browser-extensions]].
 
 **What a browser extension is:** A packaged web application (HTML/CSS/JS) that runs inside the browser with access to privileged APIs — DOM of every page, network interception, tab management, credential storage, system notifications. Built on the WebExtensions API, a cross-browser standard implemented by Chrome, Firefox, Edge, and Opera.
 
@@ -969,13 +969,13 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-28. **Session: autoresearch — Prompt Injection.** New:[[prompt-injection]]],[[research-prompt-injection]]].
+2026-07-28. **Session: autoresearch — Prompt Injection.** New: [[prompt-injection]], [[research-prompt-injection]].
 
 **The core finding in one sentence:** Prompt injection is OWASP LLM01:2025 — the #1 LLM vulnerability — and it is architecturally unsolvable by content filtering alone; the correct design goal is not to prevent all injection but to limit what a successful injection can do.
 
 **Root cause:** LLMs process all text in their context window — system prompt, user input, retrieved documents, tool responses — as equally authoritative. There is no hardware-enforced privilege boundary. Every filter that operates on *content* (keywords, semantic classifiers, regex) is heuristic and bypassable. Policy Puppetry (April 2025) demonstrated a universal jailbreak across all major LLMs by formatting payloads as XML/INI/JSON policy files.
 
-**Attack taxonomy — the six classes:** (1) Direct injection (instruction override, jailbreaks, adversarial suffixes); (2) Indirect injection (malicious content in webpages, emails, documents the LLM reads — the victim need not interact); (3) Stored injection (payload in persistent memory or RAG store, triggers on future sessions); (4) RAG poisoning (5 crafted documents in millions achieves 90% success); (5) Multimodal injection (text hidden in images bypasses all string-level filters); (6) Agentic/cross-plugin (tool responses, MCP server outputs, inter-agent messages as injection vectors). See[[mcp-security]]].
+**Attack taxonomy — the six classes:** (1) Direct injection (instruction override, jailbreaks, adversarial suffixes); (2) Indirect injection (malicious content in webpages, emails, documents the LLM reads — the victim need not interact); (3) Stored injection (payload in persistent memory or RAG store, triggers on future sessions); (4) RAG poisoning (5 crafted documents in millions achieves 90% success); (5) Multimodal injection (text hidden in images bypasses all string-level filters); (6) Agentic/cross-plugin (tool responses, MCP server outputs, inter-agent messages as injection vectors). See [[mcp-security]].
 
 **The agentic escalation:** Non-agentic injection = harmful text. Agentic injection = code execution, email sending, file exfiltration, lateral movement to peer agents, persistence in RAG. The Promptware Kill Chain has 7 stages (initial access → persistence → lateral movement → objective). Lateral movement in LLM agent networks grew from zero incidents in 2023 to eight in 2025–2026. Attack success rate reaches 84% in agentic systems.
 
@@ -987,7 +987,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-28. **Session: autoresearch — Social Engineering.** New:[[social-engineering]]],[[research-social-engineering]]].
+2026-07-28. **Session: autoresearch — Social Engineering.** New: [[social-engineering]], [[research-social-engineering]].
 
 **The core finding in one sentence:** Social engineering accounts for ~60% of breaches (Verizon DBIR 2025) because it exploits human cognition directly, bypassing every technical control — the fix is a layered people/process/technology response, not any single tool.
 
@@ -995,7 +995,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **Attack landscape in 2025:** Three tiers — commodity (mass phishing, smishing, USB baiting), targeted (spear phishing, BEC/CEO fraud, vishing with pretexting, callback phishing/TOAD), and advanced (real-time deepfake impersonation, long-con pig-butchering, MFA fatigue paired with AitM kits). The major shift: AI tooling has commoditised tier-2 attacks and made tier-3 deepfake impersonation accessible to organised crime, not just nation-states. 62% of organisations experienced a deepfake-related SE incident in the prior 12 months (Doppel, mid-2025).
 
-**Why standard MFA is no longer sufficient:** Push-notification MFA falls to fatigue attacks, AitM phishing kits (Evilginx, Tycoon), and helpdesk SE. FIDO2/WebAuthn passkeys defeat all three — origin-bound (cannot be replayed on a phishing domain), requires local user presence (no remote push to approve). FIDO2 is now the minimum standard. See[[fido-passkeys-passwordless]]].
+**Why standard MFA is no longer sufficient:** Push-notification MFA falls to fatigue attacks, AitM phishing kits (Evilginx, Tycoon), and helpdesk SE. FIDO2/WebAuthn passkeys defeat all three — origin-bound (cannot be replayed on a phishing domain), requires local user presence (no remote push to approve). FIDO2 is now the minimum standard. See [[fido-passkeys-passwordless]].
 
 **Defence priority order:** (1) FIDO2 MFA, (2) out-of-band verification procedures for high-value requests — the only control that defeats a convincing deepfake, (3) mandatory identity verification at helpdesk for any credential reset, (4) psychological-trigger-aware training, (5) multi-channel simulated attacks (email, SMS, voice, QR). Process controls (2 and 3) are more important than technology for the highest-risk scenarios.
 
@@ -1003,21 +1003,21 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-26. **Session: project — Learnix, encrypted `.env` + PyArmor build pipeline.** New:[[learnix-encrypted-env-build]]],[[pyinstaller-secret-protection]]],[[pyarmor]]].
+2026-07-26. **Session: project — Learnix, encrypted `.env` + PyArmor build pipeline.** New: [[learnix-encrypted-env-build]], [[pyinstaller-secret-protection]], [[pyarmor]].
 
 **The ask, in two steps.** First: how to encrypt `.env` on a PyInstaller build (originally bundled plaintext via `--add-data ".env;."`). Second, after being told PyArmor obfuscation raises the bar further: "make it one PowerShell script, no additional code needed." Landed on: `build.ps1` at repo root does everything (Fernet-encrypt `.env` → PyArmor-obfuscate just the decrypt key → PyInstaller package → delete all build-time secrets in a `finally`), plus one truly unavoidable Python runtime file (`src/_secrets_loader.py`) since decryption has to execute *inside* the frozen app, not the build script.
 
-**Key architectural call**: obfuscate only the tiny module holding the Fernet key, not the whole app. Full-app PyArmor obfuscation blinds PyInstaller's static import analysis across everything, not just one module — scoping to one file keeps the manual-declaration surface (the PyArmor runtime package, via `--hidden-import` + `--add-data`) to exactly one item. Full pattern in[[pyinstaller-secret-protection]]], including the explicit table of what this actually defends against (casual inspection) vs. doesn't (a determined reverse engineer, or the underlying "live API keys ship to every client install" problem — that needs a backend proxy, not more obfuscation).
+**Key architectural call**: obfuscate only the tiny module holding the Fernet key, not the whole app. Full-app PyArmor obfuscation blinds PyInstaller's static import analysis across everything, not just one module — scoping to one file keeps the manual-declaration surface (the PyArmor runtime package, via `--hidden-import` + `--add-data`) to exactly one item. Full pattern in [[pyinstaller-secret-protection]], including the explicit table of what this actually defends against (casual inspection) vs. doesn't (a determined reverse engineer, or the underlying "live API keys ship to every client install" problem — that needs a backend proxy, not more obfuscation).
 
-**Verified, not just written**: ran `build.ps1` for real, confirmed all build-time secret artifacts got deleted, launched the resulting exe, confirmed no console window appeared and the process didn't crash (i.e. decryption + PyArmor-obfuscated key import actually worked at runtime), then killed it. Also hit and fixed two real gotchas along the way — a PowerShell here-string silently mangled over the tool-call transport (fixed by writing a real file instead of inline command text) and `python -m pyarmor` failing where `python -m pyarmor.cli` works on 9.x — both logged in[[learnix-encrypted-env-build]]] and[[pyarmor]]].
+**Verified, not just written**: ran `build.ps1` for real, confirmed all build-time secret artifacts got deleted, launched the resulting exe, confirmed no console window appeared and the process didn't crash (i.e. decryption + PyArmor-obfuscated key import actually worked at runtime), then killed it. Also hit and fixed two real gotchas along the way — a PowerShell here-string silently mangled over the tool-call transport (fixed by writing a real file instead of inline command text) and `python -m pyarmor` failing where `python -m pyarmor.cli` works on 9.x — both logged in [[learnix-encrypted-env-build]] and [[pyarmor]].
 
 ---
 
 ## Last Updated
 
-2026-07-24. **Session: project — Learnix, font-size setting + slower Forethought SRL pacing.** New:[[learnix-fontsize-and-srl-pacing]]],[[customtkinter-widget-scaling]]].
+2026-07-24. **Session: project — Learnix, font-size setting + slower Forethought SRL pacing.** New: [[learnix-fontsize-and-srl-pacing]], [[customtkinter-widget-scaling]].
 
-**Font-size setting, live not rebuilt:** added a font-size dropdown (14–20) to Learnix's Settings → Appearance card next to the existing theme picker. Unlike colour theming — which needs the full colour-rebind-then-rebuild-the-window pattern documented in[[customtkinter-window-lifecycle]]] — font size uses CTk's built-in `set_widget_scaling(size / DEFAULT_FONT_SIZE)`, which live-rescales every already-constructed `CTkFont` and widget in place. No window rebuild needed, just re-apply at each fresh-window entry point (login, relaunch) since it's a process-global CTk setting. New concept page contrasts the two approaches directly. Persisted through the existing generic `update_user_preference(email, key, value)` — new preference key, zero DB schema change.
+**Font-size setting, live not rebuilt:** added a font-size dropdown (14–20) to Learnix's Settings → Appearance card next to the existing theme picker. Unlike colour theming — which needs the full colour-rebind-then-rebuild-the-window pattern documented in [[customtkinter-window-lifecycle]] — font size uses CTk's built-in `set_widget_scaling(size / DEFAULT_FONT_SIZE)`, which live-rescales every already-constructed `CTkFont` and widget in place. No window rebuild needed, just re-apply at each fresh-window entry point (login, relaunch) since it's a process-global CTk setting. New concept page contrasts the two approaches directly. Persisted through the existing generic `update_user_preference(email, key, value)` — new preference key, zero DB schema change.
 
 **Forethought SRL pacing:** a single passing mention of a Forethought-phase keyword (e.g. "business need") used to instantly tick that step complete. Now gated behind 3 distinct messages mentioning the step's keyword group via a new `_register_srl_progress()` helper in `ui/utils.py`, tracking per-session `srl_mention_counts`. Other phases unaffected. The "count once per message" requirement needed no extra dedup — `_detect_srl()` already returns a *set* per message, so repeated keyword hits within one message already collapse to one contribution.
 
@@ -1025,17 +1025,17 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-23. **Session: project — ICT2216 Practical Test, full DevSecOps stack in one docker-compose.** New:[[ict2216-practical-test-secure-webapp]]],[[gitea-act-runner-dood-networking]]],[[gitea-and-act-runner]]]. Updated:[[docker-compose]]],[[github-actions-cicd]]],[[secure-design-implementation]]].
+2026-07-23. **Session: project — ICT2216 Practical Test, full DevSecOps stack in one docker-compose.** New: [[ict2216-practical-test-secure-webapp]], [[gitea-act-runner-dood-networking]], [[gitea-and-act-runner]]. Updated: [[docker-compose]], [[github-actions-cicd]], [[secure-design-implementation]].
 
 **What got built:** A Flask HTTPS login app hardened per OWASP Proactive Control C7 (PBKDF2-SHA256 password hashing, 5-attempt/15-min lockout, CSRF via Flask-WTF, NIST breach-password check against a 100k NCSC list loaded into Postgres), all containers running non-root, fronted by self-signed TLS. Alongside it in the same `docker-compose.yml`: a self-hosted Gitea instance, a SonarQube instance (own Postgres + nginx TLS proxy + auto admin-password bootstrap), and a Gitea Actions `act_runner` — the whole point being a CI/CD pipeline that **actually executes**, not just YAML that looks right.
 
 **SonarQube round-trip that mattered:** ran a real scan, got real findings (CSRF hotspots, root-user Dockerfiles, SHA-1 hashing flagged, hardcoded-credential heuristics on test literals), fixed the real ones (CSRFProtect, non-root USER directives, NOSONAR-justified SHA-1 comment) and marked the false positives Safe via the API with a reason — not just silenced.
 
-**The big lesson, worth 4 separate bugs:** running `act_runner` via Docker-outside-of-Docker (sharing the host's `docker.sock`) means job containers are **siblings**, not children, of whatever they spin up. This breaks three different things in three different ways: relative bind mounts silently become empty directories (host dockerd resolves the path against the host fs, not the job's volume-backed checkout), `127.0.0.1` means the job container's *own* loopback (use `host.docker.internal` for a host-published port instead), and containers only resolve each other by name if explicitly on the same Docker network (spinning up a stack under a different `COMPOSE_PROJECT_NAME` gets its own isolated network by default). Full list:[[gitea-act-runner-dood-networking]]].
+**The big lesson, worth 4 separate bugs:** running `act_runner` via Docker-outside-of-Docker (sharing the host's `docker.sock`) means job containers are **siblings**, not children, of whatever they spin up. This breaks three different things in three different ways: relative bind mounts silently become empty directories (host dockerd resolves the path against the host fs, not the job's volume-backed checkout), `127.0.0.1` means the job container's *own* loopback (use `host.docker.internal` for a host-published port instead), and containers only resolve each other by name if explicitly on the same Docker network (spinning up a stack under a different `COMPOSE_PROJECT_NAME` gets its own isolated network by default). Full list: [[gitea-act-runner-dood-networking]].
 
 **Real payoff, not just plumbing:** the pipeline's own `pip-audit` step caught a live CVE (Flask 3.0.3 → `PYSEC-2026-2151`), fixed by bumping to 3.1.3 — concrete proof the CI is doing real work, not decorative YAML.
 
-**One documented policy divergence:** the vault already had "never breach-check at login" guidance (2026-07-22 session, NIST 800-63B). This build checks at login too, per explicit stakeholder request, after credentials already validate. Noted as a real-world exception in[[secure-design-implementation]]] rather than silently changing the underlying recommendation.
+**One documented policy divergence:** the vault already had "never breach-check at login" guidance (2026-07-22 session, NIST 800-63B). This build checks at login too, per explicit stakeholder request, after credentials already validate. Noted as a real-world exception in [[secure-design-implementation]] rather than silently changing the underlying recommendation.
 
 ---
 
@@ -1043,25 +1043,25 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 2026-07-22. **Session: ingest — ICT2216 Lecture 9 spoken transcript (Static Code Analysis).** 1 source page created (c-000122); 3 concept pages updated.
 
-**Microsoft SDL historical progression** (now in[[static-code-analysis]]]): 1990s → manual code inspection via CVS with 5-role chain (Author → Code Reviewer → Verifier → Approver → Committer). Early 1990s → mass automated unit testing (weeks to run; BSOD persisted). 2000s → Static Driver Verification (SDV) framework: motivated by third-party device drivers being the primary BSOD source; Microsoft provided SAST tooling to scan drivers they couldn't control.
+**Microsoft SDL historical progression** (now in [[static-code-analysis]]): 1990s → manual code inspection via CVS with 5-role chain (Author → Code Reviewer → Verifier → Approver → Committer). Early 1990s → mass automated unit testing (weeks to run; BSOD persisted). 2000s → Static Driver Verification (SDV) framework: motivated by third-party device drivers being the primary BSOD source; Microsoft provided SAST tooling to scan drivers they couldn't control.
 
-**Salt-after-hashing** is the canonical example of a design error static analysis cannot detect: code is syntactically and logically valid, but the salt has no effect on the hash. Only a human reviewer with cryptographic domain knowledge can catch it. Added to Limitations in[[static-code-analysis]]].
+**Salt-after-hashing** is the canonical example of a design error static analysis cannot detect: code is syntactically and logically valid, but the salt has no effect on the hash. Only a human reviewer with cryptographic domain knowledge can catch it. Added to Limitations in [[static-code-analysis]].
 
 **LLM vs classical SAST**: Classical tools are deterministic (same code = same findings every run) — essential for reproducible security reports and fix verification. LLMs vary across runs, are cost-prohibitive at scale, and cannot provide audit-grade evidence. Added as comparison table.
 
-**Code auditing pricing** (now in[[security-testing-and-verification]]]): Two models — per LoC or per man-day. SGD 50K–100K+ for banking/healthcare. Auditors bear accountability for missed findings, which is why human judgment cannot be fully delegated to AI.
+**Code auditing pricing** (now in [[security-testing-and-verification]]): Two models — per LoC or per man-day. SGD 50K–100K+ for banking/healthcare. Auditors bear accountability for missed findings, which is why human judgment cannot be fully delegated to AI.
 
-**7-branch Git model** (now in[[software-configuration-management]]]): live, hotfix, UAT, bug-fix, development, feature/[developer-name]. Full release cycle and hotfix cycle with ASCII diagrams.
+**7-branch Git model** (now in [[software-configuration-management]]): live, hotfix, UAT, bug-fix, development, feature/[developer-name]. Full release cycle and hotfix cycle with ASCII diagrams.
 
 ## Last Updated
 
 2026-07-22. **Session: ingest — ICT2216 Lecture 10 (Module Overview & Secure Software Concepts).** 1 source page created (c-000121); 2 concept pages updated.
 
-**Security Quality Gates:** Four formal checkpoints that must pass before each SSDLC phase transition: Gate 1 (Concept → Project Definition: risk assessment), Gate 2 (Definition → Preliminary Design: security requirements agreed), Gate 3 (Preliminary Design → Development: Security Design Review + Source Code Agreement), Gate 4 (Design → Deployment: Penetration Testing + Third-party Assessment). These are now in[[secure-design-implementation]]].
+**Security Quality Gates:** Four formal checkpoints that must pass before each SSDLC phase transition: Gate 1 (Concept → Project Definition: risk assessment), Gate 2 (Definition → Preliminary Design: security requirements agreed), Gate 3 (Preliminary Design → Development: Security Design Review + Source Code Agreement), Gate 4 (Design → Deployment: Penetration Testing + Third-party Assessment). These are now in [[secure-design-implementation]].
 
-**Sprint + Security:** Two approaches — Security Sprint (dedicated sprint, all security stories) vs Every Sprint (security in every sprint, preferred per Microsoft SDL). An incomplete security requirement = sprint incomplete = no release. Also added to[[secure-design-implementation]]].
+**Sprint + Security:** Two approaches — Security Sprint (dedicated sprint, all security stories) vs Every Sprint (security in every sprint, preferred per Microsoft SDL). An incomplete security requirement = sprint incomplete = no release. Also added to [[secure-design-implementation]].
 
-**New case studies added to[[owasp-top-10]]]:**
+**New case studies added to [[owasp-top-10]]:**
 - A03: **Europcar GitLab breach** — source code + 200,000 customer records stolen; 37 GB extortion threat
 - A04: **HSBC India (2026)** — uppercase-only passwords imply plaintext/legacy storage; halves brute-force resistance
 - A04 + A08: **Gladinet CVE-2025-30406 (CVSS 9.0)** — hardcoded `machineKey` in IIS `web.config` → ViewState forgery → insecure deserialisation → RCE; zero-day March 2025; patched April 2025
@@ -1071,29 +1071,29 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 ## Last Updated
 
-2026-07-20. **Session: ingest — ICT2216 Lab 9, running SonarQube on Docker (Windows).** 1 page updated:[[ict2216-lab9-sonarqube]]].
+2026-07-20. **Session: ingest — ICT2216 Lab 9, running SonarQube on Docker (Windows).** 1 page updated: [[ict2216-lab9-sonarqube]].
 
 **What actually happened running the lab on Windows/Docker Desktop:** `docker --version` succeeding does NOT mean the engine is up — `docker compose up` failed with `open //./pipe/dockerDesktopLinuxEngine: ...`. The real liveness check is `docker info`. Fix: `Start-Process "C:\Program Files\Docker\Docker\Docker Desktop.exe"`, then poll `docker info` until it succeeds before running compose. Also: prefer `docker compose` (v2 plugin, space) over the lab PDF's `docker-compose` (v1 hyphenated) — both work if v1 is installed, but v2 ships by default with modern Docker Desktop. SonarQube's container shows "Up" long before the app is actually usable (Elasticsearch bootstrap) — poll `http://localhost:9000/api/system/status` for `"status":"UP"` rather than sleeping a fixed guess.
 
-**Stack recap:** `docker compose -f sonarqube-compose.yml up -d` → 2 containers (sonarqube:latest + postgres:latest) → UI at localhost:9000, admin/admin. Full lab walkthrough (project creation, token, scanner, GitHub Actions) already documented in[[ict2216-lab9-sonarqube]]].
+**Stack recap:** `docker compose -f sonarqube-compose.yml up -d` → 2 containers (sonarqube:latest + postgres:latest) → UI at localhost:9000, admin/admin. Full lab walkthrough (project creation, token, scanner, GitHub Actions) already documented in [[ict2216-lab9-sonarqube]].
 
 ## Last Updated
 
-2026-07-19 (2). **Session: save — DeepSeek + Local Agent Deployment.**[[deepseek]]] created (V3 / R1 models, API, hardware guide, caveats).[[ollama-local-inference]]] created (install, model pull, framework integration snippets, tool calling guide, full local agent example).[[ai-agent-frameworks]]] updated with local deployment section.
+2026-07-19 (2). **Session: save — DeepSeek + Local Agent Deployment.** [[deepseek]] created (V3 / R1 models, API, hardware guide, caveats). [[ollama-local-inference]] created (install, model pull, framework integration snippets, tool calling guide, full local agent example). [[ai-agent-frameworks]] updated with local deployment section.
 
 **Local agent stack in one line:** `ollama pull deepseek-r1:7b` → point any OpenAI-compatible framework at `http://localhost:11434/v1` → full agent loop runs on your machine with no cloud dependency. OpenClaw is not required; it is just another (newer) framework option, not a local deployment tool.
 
 ## Last Updated
 
-2026-07-19. **Session: autoresearch — Setting Up AI Agents.** 2 sources, 5 pages created:[[ai-agent-architecture]]] (anatomy, ReAct loop, memory 4-layer model, evals, guardrails, MVP build order),[[ai-agent-frameworks]]] (7-framework 2026 comparison + decision table).
+2026-07-19. **Session: autoresearch — Setting Up AI Agents.** 2 sources, 5 pages created: [[ai-agent-architecture]] (anatomy, ReAct loop, memory 4-layer model, evals, guardrails, MVP build order), [[ai-agent-frameworks]] (7-framework 2026 comparison + decision table).
 
 **The 5 "≠" production lessons:** State ≠ Chat History (use typed `AgentState` reducer) · Memory ≠ Vector DB (layer working → summaries → artefacts → structured DB; add vectors last) · Planning ≠ One Perfect Plan (store as JSON, re-plan mid-execution) · Evaluation ≠ Optional (CI trajectory evals before every deploy; 20–50 cases minimum) · Guardrails ≠ Afterthought (design 7 controls before shipping: capability gating, HITL, secrets boundary, prompt injection resilience, rate limits, sandboxing, policy-as-code).
 
-**2026 framework picks:** LangGraph 1.0 for stateful control · Claude Agent SDK for Anthropic-native · CrewAI 1.14 for fast prototyping · Microsoft Agent Framework 1.0 for .NET/enterprise. All 7 frameworks now ship native MCP. A2A protocol at 150+ orgs. See[[ai-agent-frameworks]]].
+**2026 framework picks:** LangGraph 1.0 for stateful control · Claude Agent SDK for Anthropic-native · CrewAI 1.14 for fast prototyping · Microsoft Agent Framework 1.0 for .NET/enterprise. All 7 frameworks now ship native MCP. A2A protocol at 150+ orgs. See [[ai-agent-frameworks]].
 
 ## Last Updated
 
-2026-07-16. **Session: ingest — ICT2216 Lecture 9 (Static Code Analysis Part 1).** 1 source, 2 pages created [[static-code-analysis]]],[[ICT2216-lecture-9-static-code-analysis]]]), 1 page updated [[security-testing-and-verification]]] — pen testing methodologies + code inspection added).
+2026-07-16. **Session: ingest — ICT2216 Lecture 9 (Static Code Analysis Part 1).** 1 source, 2 pages created [[static-code-analysis]], [[ICT2216-lecture-9-static-code-analysis]]), 1 page updated [[security-testing-and-verification]] — pen testing methodologies + code inspection added).
 
 **Static analysis spectrum (know this):** Type Checking (compiler, fast, few false positives) → SAST tools (Coverity, Fortify, Checkmarx, Semgrep, SonarQube, Bandit) → Program Verification (formal proof, labor-intensive). The 6 techniques in order of power: Pattern Matching → Data Flow (taint analysis) → Control Flow (CFG, basic blocks) → Abstract Interpretation (sound, may false-positive) → Model Checking (temporal logic) → Theorem Proving (complete, impractical at scale).
 
@@ -1105,15 +1105,15 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **LaTeX anti-patterns to know:** Never use `$$...$$` for display math (use `\[...\]` or `equation`); never use `eqnarray` (use `align`); never hardcode equation numbers (use `\label` + `\eqref`); always put `\caption` *before* `\label` in float environments; always use `booktabs` rules (`\toprule`/`\midrule`/`\bottomrule`) over `\hline`; always use `\mid` not `|` for conditional probability (`p(x \mid y)`).
 
-**Key package load order:** `geometry` → `siunitx` → `hyperref` → `cleveref` (always last). BibLaTeX compile order: `pdflatex → biber → pdflatex → pdflatex`. See[[latex-formatting]]] and[[latex-essential-packages]]].
+**Key package load order:** `geometry` → `siunitx` → `hyperref` → `cleveref` (always last). BibLaTeX compile order: `pdflatex → biber → pdflatex → pdflatex`. See [[latex-formatting]] and [[latex-essential-packages]].
 
 ## Last Updated
 
 2026-07-09. **Session: ingest — ICT2216 Lab 11 (Vulnerability Assessment with OWASP ZAP + Fuzzing with Burp Suite).** 2 sources (local lab PDFs), 1 concept page updated, 1 new example page.
 
-**DAST vs SAST**: DAST (ZAP, Burp) exercises a *running* app from the outside; SAST (SonarQube, ESLint —[[ict2216-lab9-sonarqube]]]) analyses source without executing it. Both are needed — DAST catches runtime/config issues (missing headers, weak sessions) that never appear in source.
+**DAST vs SAST**: DAST (ZAP, Burp) exercises a *running* app from the outside; SAST (SonarQube, ESLint — [[ict2216-lab9-sonarqube]]) analyses source without executing it. Both are needed — DAST catches runtime/config issues (missing headers, weak sessions) that never appear in source.
 
-**OWASP ZAP Automated Scan** = spider (traditional: HTML links, fast; Ajax: browser-driven, needed for JS-generated links) → passive scan (every found page, no extra requests) → active scan (attacks discovered params). Findings land in the Alerts tab with risk ratings, exportable as an HTML report — same shape as a WSTG-style report [[security-testing-and-verification]]]).
+**OWASP ZAP Automated Scan** = spider (traditional: HTML links, fast; Ajax: browser-driven, needed for JS-generated links) → passive scan (every found page, no extra requests) → active scan (attacks discovered params). Findings land in the Alerts tab with risk ratings, exportable as an HTML report — same shape as a WSTG-style report [[security-testing-and-verification]]).
 
 **Burp Intruder attack types**: Sniper (1 payload set, cycled per position) · Battering ram (1 set, same value everywhere) · Pitchfork (multiple sets, lockstep) · **Cluster bomb** (multiple sets, full Cartesian product — used for independent username×password brute-forcing).
 
@@ -1121,7 +1121,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **Legal note (both tools)**: scanning/fuzzing a system without authorised permission is a criminal offence — only ever target systems you own or have explicit permission for (e.g. local DVWA).
 
-**Key pages**:[[security-testing-and-verification]]] (updated — new DAST Tools section),[[ict2216-lab11-zap-burp]]] (new — full walkthrough).
+**Key pages**: [[security-testing-and-verification]] (updated — new DAST Tools section), [[ict2216-lab11-zap-burp]] (new — full walkthrough).
 
 ---
 
@@ -1144,13 +1144,13 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 - **AuthN** ("Who are you?") vs **AuthZ** ("Are you allowed?"); AuthZ always *after* AuthN; failure → 401 (not authenticated) vs 403 (authenticated but not authorised)
 - **Federated**: IdP creates/manages identity and provides authentication; RP (OAuth2/OIDC) or SP (SAML) is the consuming application; Principal is the entity being authenticated
 
-**Key page**:[[security-terminology]]] (new — full precision reference with comparison tables).
+**Key page**: [[security-terminology]] (new — full precision reference with comparison tables).
 
 ---
 
 ## Last Updated
 
-2026-07-09. **Session: ingest — OWASP Cheat Sheet Series Alphabetical Index (https://cheatsheetseries.owasp.org/Glossary.html).** 1 source (c-000102), 1 resource page (c-000103). Note: URL path is `Glossary.html` but the page is the alphabetical index of all 120 cheat sheets — not a security term glossary. The security terminology cheat sheet lives at `/cheatsheets/Security_Terminology_Cheat_Sheet.html`. Resource page[[owasp-cheat-sheet-series]]] contains the full A–Z catalogue with direct URLs and a relevance map to vault concept pages. Seven AI-era cheat sheets highlighted: AI Agent Security, LLM Prompt Injection Prevention, RAG Security, Secure AI Model Ops, Secure Coding with AI, MCP Security, AML Sanctions AI Agent Payments.
+2026-07-09. **Session: ingest — OWASP Cheat Sheet Series Alphabetical Index (https://cheatsheetseries.owasp.org/Glossary.html).** 1 source (c-000102), 1 resource page (c-000103). Note: URL path is `Glossary.html` but the page is the alphabetical index of all 120 cheat sheets — not a security term glossary. The security terminology cheat sheet lives at `/cheatsheets/Security_Terminology_Cheat_Sheet.html`. Resource page [[owasp-cheat-sheet-series]] contains the full A–Z catalogue with direct URLs and a relevance map to vault concept pages. Seven AI-era cheat sheets highlighted: AI Agent Security, LLM Prompt Injection Prevention, RAG Security, Secure AI Model Ops, Secure Coding with AI, MCP Security, AML Sanctions AI Agent Payments.
 
 ---
 
@@ -1171,17 +1171,17 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 - **CAPTCHA**: 10-point evaluation; critical failure modes — not validated server-side, solution is the alt-text or a hidden field, cookies cleared to bypass, mobile API endpoint skips CAPTCHA
 - **Account enumeration**: `"Login for User foo: invalid password"` is **wrong** — reveals the username exists; must return identical messages for all invalid combinations
 
-**Logging testing (added to[[secure-deployment-practices]]])**: test that logs exclude debug traces, usernames, internal IPs, PII; log rotation maintains correct retention period, compression, and permissions; log access is strictly separated from application RBAC; 40x volume spikes indicate scanners, 50x bursts indicate early-stage injection attacks.
+**Logging testing (added to [[secure-deployment-practices]])**: test that logs exclude debug traces, usernames, internal IPs, PII; log rotation maintains correct retention period, compression, and permissions; log access is strictly separated from application RBAC; 40x volume spikes indicate scanners, 50x bursts indicate early-stage injection attacks.
 
 **Security test report structure**: Introduction → Executive Summary → Findings (name, component, severity, PoC, remediation, CVE/CWE refs) → Appendices (WSTG checklist). For ICT2216 D3: also include security and usability ratings (1–5) with justification.
 
-**Key pages**:[[security-testing-and-verification]]] (new — full ASVS/WSTG reference),[[secure-deployment-practices]]] (updated — logging testing section added).
+**Key pages**: [[security-testing-and-verification]] (new — full ASVS/WSTG reference), [[secure-deployment-practices]] (updated — logging testing section added).
 
 ---
 
 ## Last Updated
 
-2026-07-09. **Session: ingest — ICT2216 Lecture 7 transcript (supplement to structured notes).** 1 source (c-000099). Updated[[secure-input-validation]]] and[[secure-deployment-practices]]] with 5 new insights from the spoken lecture.
+2026-07-09. **Session: ingest — ICT2216 Lecture 7 transcript (supplement to structured notes).** 1 source (c-000099). Updated [[secure-input-validation]] and [[secure-deployment-practices]] with 5 new insights from the spoken lecture.
 
 **Stored procedures hide schema**: prepared statements embed SQL in source code — if source leaks, attacker sees table/column names. Stored procedures expose only function names; internal SQL is hidden in the DB. Additional benefit: app DB account needs only `EXECUTE` on procedures, not `SELECT/INSERT/UPDATE` on base tables.
 
@@ -1207,11 +1207,11 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **Secrets in CI/CD**: GitHub Secrets → env vars at runtime. Never commit `.env`, hardcode in `Dockerfile` (`ENV`/`ARG`), or set in `docker-compose.yml` directly. Docker: pin image tags, run as non-root (`USER`), use `.dockerignore`, no `ENV` for secrets (visible in `docker inspect`).
 
-**Key pages**:[[secure-input-validation]]] (new),[[secure-deployment-practices]]] (new).
+**Key pages**: [[secure-input-validation]] (new), [[secure-deployment-practices]] (new).
 
 ---
 
-2026-06-28. **Session: ingest — LeetCode 1768 (Merge Strings Alternately).** Debugging case study. 1 source, 1 example created. Pattern 6 in[[array-manipulation-patterns]]] expanded from stub to full pattern.
+2026-06-28. **Session: ingest — LeetCode 1768 (Merge Strings Alternately).** Debugging case study. 1 source, 1 example created. Pattern 6 in [[array-manipulation-patterns]] expanded from stub to full pattern.
 
 **Pattern 6 — Two-Pointer Merge**: use two independent pointers `i`, `j` when the two input sequences may differ in length. Loop condition is `while i < len(a) or j < len(b)` (`or`, not `and` — must drain both). Inner structure is `if/if`, not `if/elif` — both characters are appended in the same iteration, so `elif` would interleave incorrectly.
 
@@ -1232,7 +1232,7 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **Pattern 2 — Jump-Left with Last-Index Map**: `if char in last_seen and last_seen[char] >= start: start = last_seen[char] + 1`. Eliminates the inner while loop entirely. The `>= start` guard is critical — without it, a duplicate that was already outside the window (stale entry in the dict) causes `start` to jump backward, widening the window and admitting a duplicate. Verified with "abba": at index 3, `last_seen['a'] = 0 < start(2)` → skip.
 
-**Key pages**:[[sliding-window-patterns]]] (new — Patterns 1 & 2 documented; fixed-window Pattern 3 and at-most-k Pattern 4 as placeholders),[[leetcode-longest-substring-python]]] (all three approaches with full step traces).
+**Key pages**: [[sliding-window-patterns]] (new — Patterns 1 & 2 documented; fixed-window Pattern 3 and at-most-k Pattern 4 as placeholders), [[leetcode-longest-substring-python]] (all three approaches with full step traces).
 
 ---
 
@@ -1246,13 +1246,13 @@ Team project briefing for 10 student groups, one MedMNIST v2 dataset per group. 
 
 **Concept page structure**: Patterns 1 (dummy head) and 2 (traversal with carry) fully documented; Patterns 3 (fast/slow pointer) and 4 (in-place reversal) left as placeholders for 141, 876, 206.
 
-**Key pages**:[[linked-list-patterns]]] (new),[[leetcode-add-two-numbers-python]]] (new — full traces for all three examples including the 7-step carry propagation case).
+**Key pages**: [[linked-list-patterns]] (new), [[leetcode-add-two-numbers-python]] (new — full traces for all three examples including the 7-step carry propagation case).
 
 ---
 
 2026-06-28. **Session: ingest — LeetCode 1946 (Maximum Element After Decreasing and Rearranging).** 1 source, 1 new concept page, 1 example created.
 
-Problem introduces the **Sort + Greedy Constraint Propagation** paradigm — new concept page[[greedy-patterns]]] created.
+Problem introduces the **Sort + Greedy Constraint Propagation** paradigm — new concept page [[greedy-patterns]] created.
 
 **Core pattern**: `arr.sort()` → `arr[0] = 1` → `arr[i] = min(arr[i], arr[i-1] + 1)` → `return arr[-1]`. Three decisions: (1) sort to make the optimal rearrangement trivial; (2) set the hard boundary at index 0; (3) propagate the adjacency cap left-to-right. Each step is O(1); only the sort is O(n log n).
 
@@ -1262,13 +1262,13 @@ Problem introduces the **Sort + Greedy Constraint Propagation** paradigm — new
 
 **Concept page structure**: Pattern 1 (Sort + Constraint Propagation) fully documented; Patterns 2 (Interval Greedy) and 3 (Two-Pass Greedy) left as placeholders.
 
-**Key pages**:[[greedy-patterns]]] (new),[[leetcode-max-element-rearranging-python]]] (new — traces for all three examples, step-by-step justification).
+**Key pages**: [[greedy-patterns]] (new), [[leetcode-max-element-rearranging-python]] (new — traces for all three examples, step-by-step justification).
 
 ---
 
 2026-06-28. **Session: ingest — LeetCode 1441 (Build an Array With Stack Operations).** 1 source, 1 new concept page, 1 example created.
 
-Problem introduces the **greedy stream simulation** paradigm — distinct enough from array manipulation to warrant its own concept page:[[simulation-patterns]]].
+Problem introduces the **greedy stream simulation** paradigm — distinct enough from array manipulation to warrant its own concept page: [[simulation-patterns]].
 
 **Core pattern**: iterate stream 1→n with a `target_set`. If the current number is in the set → Push + remove. If not → Push + Pop (mandatory discard, not a skip). Break when `target_set` is empty. Three sub-insights: (1) convert target list to set before the loop for O(1) membership; (2) `not target_set` is a one-liner early-exit guard that works because matched elements are removed; (3) Push is always mandatory — Pop is optional immediately after.
 
@@ -1276,11 +1276,11 @@ Problem introduces the **greedy stream simulation** paradigm — distinct enough
 
 **Concept page structure**: Pattern 1 fully documented; Patterns 2 (state-machine) and 3 (grid simulation) left as placeholders to fill from future problems.
 
-**Key pages**:[[simulation-patterns]]] (new),[[leetcode-stack-ops-python]]] (new — full traces for all three examples).
+**Key pages**: [[simulation-patterns]] (new), [[leetcode-stack-ops-python]] (new — full traces for all three examples).
 
 ---
 
-2026-06-28. **Session: ingest — LeetCode 1365 & 448 (Count Smaller / Find Disappeared).** 1 source, 1 example created;[[array-manipulation-patterns]]] extended with 2 more patterns (now 8 total).
+2026-06-28. **Session: ingest — LeetCode 1365 & 448 (Count Smaller / Find Disappeared).** 1 source, 1 example created; [[array-manipulation-patterns]] extended with 2 more patterns (now 8 total).
 
 **Pattern 7 — Prefix Sum on Frequency Array**: when values are bounded to a fixed range R (hint: `0 <= nums[i] <= 100`), build a freq array of size R+1, then accumulate prefix sums so `freq[i]` = count of values ≤ i. "How many values < x?" is `freq[x-1]` in O(1). Complexity O(n + R) time, O(R) space — effectively O(n)/O(1) when R is constant. Beats sort (O(n log n)) and brute force (O(n²)).
 
@@ -1288,17 +1288,17 @@ Problem introduces the **greedy stream simulation** paradigm — distinct enough
 
 **LeetCode 645 note**: appeared again in the same session; already ingested as c-000078/079 — skipped without re-processing.
 
-**Key pages**:[[leetcode-count-missing-python]]] (new — prefix sum trace + set difference walkthrough).
+**Key pages**: [[leetcode-count-missing-python]] (new — prefix sum trace + set difference walkthrough).
 
 ---
 
-2026-06-28. **Session: ingest — LeetCode 645 (Set Mismatch).** 1 source, 1 example created;[[array-manipulation-patterns]]] extended with 2 new patterns.
+2026-06-28. **Session: ingest — LeetCode 645 (Set Mismatch).** 1 source, 1 example created; [[array-manipulation-patterns]] extended with 2 new patterns.
 
 **Pattern 4 — Frequency Count**: build a `dict` or `Counter` of occurrences in one pass, then scan for values with count ≠ 1 in a second pass. `dict.get(key, 0)` avoids `KeyError` on absent keys; `Counter` returns 0 for missing keys by default. Applies to duplicates, missing values, majority elements, anagram detection.
 
 **Pattern 5 — Math Sum Identity**: when the expected sum is known (`n*(n+1)//2` for 1→n), `sum(nums) - sum(set(nums))` gives the duplicate and `n*(n+1)//2 - sum(set(nums))` gives the missing number. O(1) extra space conceptually, though `set()` is O(n); true O(1) needs XOR or index-negation.
 
-**Key pages**:[[leetcode-set-mismatch-python]]] (new — three annotated approaches with traces),[[array-manipulation-patterns]]] (updated — now covers 5 patterns + reference pattern 6).
+**Key pages**: [[leetcode-set-mismatch-python]] (new — three annotated approaches with traces), [[array-manipulation-patterns]] (updated — now covers 5 patterns + reference pattern 6).
 
 ---
 
@@ -1312,7 +1312,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Pattern 3 — Linear Scan with Running Counter** (LeetCode 485): track `current` streak, reset to 0 on mismatch, update `max_count` **inside** the match branch only (the maximum only grows when `current` grows). O(n) time, O(1) space. Extends naturally to the k-flip variant (LeetCode 1004 — sliding window).
 
-**Key pages**:[[array-manipulation-patterns]]] (new — pattern catalogue with Python idioms),[[leetcode-array-basics-python]]] (new — annotated solutions with traces).
+**Key pages**: [[array-manipulation-patterns]] (new — pattern catalogue with Python idioms), [[leetcode-array-basics-python]] (new — annotated solutions with traces).
 
 ---
 
@@ -1330,7 +1330,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **React image sizing**: Drop the fixed-aspect-ratio `PhotoSlot` wrapper; use `<img style={{ width: '100%', display: 'block' }} />` to let the gif's natural height determine the container.
 
-**Key pages**:[[github-actions-version-deprecations]]] (new),[[github-actions-cicd]]] (updated — Action Version Management section).
+**Key pages**: [[github-actions-version-deprecations]] (new), [[github-actions-cicd]] (updated — Action Version Management section).
 
 ---
 
@@ -1352,7 +1352,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Managed services**: GKE (fastest version adoption, ~2 weeks) / EKS (AWS-native) / AKS (Azure/Microsoft). All support K8s 1.33 as of Oct 2025.
 
-**Key pages**:[[kubernetes]]] (new — full reference),[[research-kubernetes]]] (new).
+**Key pages**: [[kubernetes]] (new — full reference), [[research-kubernetes]] (new).
 
 ---
 
@@ -1370,11 +1370,11 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **ETL vs ELT**: in ETL, transformation runs in the pipeline (Talend, Informatica); in ELT, raw data loads first, then transforms in-place via SQL models (dbt). The mapping specification exists in both; it is just expressed differently.
 
-**Object mapping in software**: DTO pattern (Fowler, *PoEAA*) separates domain objects from transport representations. Libraries: AutoMapper (.NET), MapStruct (Java). Related to, but distinct from, the Data Mapper OOP pattern — see[[data-mapper-repository-room-retrofit]]].
+**Object mapping in software**: DTO pattern (Fowler, *PoEAA*) separates domain objects from transport representations. Libraries: AutoMapper (.NET), MapStruct (Java). Related to, but distinct from, the Data Mapper OOP pattern — see [[data-mapper-repository-room-retrofit]].
 
 **Market consolidation (2025–2026)**: Salesforce acquired Informatica (May 2025); Fivetran and dbt merged (Oct 2025). Enterprise integration converging toward metadata-intelligence + cloud ELT.
 
-**Key pages**:[[data-mapping]]] (new),[[research-data-mapping]]] (new).
+**Key pages**: [[data-mapping]] (new), [[research-data-mapping]] (new).
 
 ---
 
@@ -1390,13 +1390,13 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Passwordless OTP constraints (ICT2216 standard)**: 3-minute expiry; max 3 failed attempts per code; only the most recently issued code is valid (previous codes invalidated on new issue; used codes immediately invalidated).
 
-**DevSecOps**: DevOps (Patrick Debois, 2009) extended with security embedded throughout the CI/CD pipeline — not as a final gate. CI vs Continuous Delivery (manual prod trigger) vs Continuous Deployment (fully automated) distinction now in[[github-actions-cicd]]].
+**DevSecOps**: DevOps (Patrick Debois, 2009) extended with security embedded throughout the CI/CD pipeline — not as a final gate. CI vs Continuous Delivery (manual prod trigger) vs Continuous Deployment (fully automated) distinction now in [[github-actions-cicd]].
 
-**Key pages**:[[fido-passkeys-passwordless]]] (new — FIDO, passkeys, OTP design),[[secure-design-implementation]]] (updated — SSL/TLS analysis section),[[github-actions-cicd]]] (updated — DevSecOps intro).
+**Key pages**: [[fido-passkeys-passwordless]] (new — FIDO, passkeys, OTP design), [[secure-design-implementation]] (updated — SSL/TLS analysis section), [[github-actions-cicd]] (updated — DevSecOps intro).
 
 ---
 
-2026-06-23. **Session: project — ICT2216 Lab 8 ESLint SAST, TrialGuard integration.** Updated[[ict2216-lab8-static-code-analysis]]] with real implementation learnings.
+2026-06-23. **Session: project — ICT2216 Lab 8 ESLint SAST, TrialGuard integration.** Updated [[ict2216-lab8-static-code-analysis]] with real implementation learnings.
 
 **GitHub Code Scanning limitation**: `github/codeql-action/upload-sarif` and CodeQL require Code Scanning, only available on public repos or private repos with GitHub Advanced Security (paid, orgs only). Workaround for personal private repos: replace `upload-sarif` with `actions/upload-artifact` — SARIF file becomes a downloadable artifact. CodeQL removed entirely.
 
@@ -1406,7 +1406,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Node 20 deprecated on GitHub runners**: Updated all `setup-node` steps to `node-version: "24"`.
 
-**Key page**:[[ict2216-lab8-static-code-analysis]]].
+**Key page**: [[ict2216-lab8-static-code-analysis]].
 
 ---
 
@@ -1426,7 +1426,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Key comparison**: SonarQube (Lab 9) does deep semantic SAST across 25+ languages with a dashboard; ESLint (Lab 8) is lighter linting + security plugins outputting SARIF to GitHub Code Scanning. Use both in a pipeline for complementary coverage.
 
-**Key pages**:[[ict2216-lab9-sonarqube]]] (lab walkthrough).
+**Key pages**: [[ict2216-lab9-sonarqube]] (lab walkthrough).
 
 ---
 
@@ -1446,7 +1446,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Lab note**: ESLint ≠ full SAST. Dedicated tools: Semgrep (lightweight), SonarQube (next lab — Lab 9). Other SARIF tools: Flake8 (Python), Checkstyle/PMD (Java), SonarCloud (multi-language).
 
-**Key pages**:[[ict2216-lab8-static-code-analysis]]] (lab walkthrough).
+**Key pages**: [[ict2216-lab8-static-code-analysis]] (lab walkthrough).
 
 ---
 
@@ -1462,7 +1462,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Key design**: `SeleniumTest.mjs` switches URLs based on CLI arg so the same test file works locally and in CI. The test waits for `#timestamp` element with a 5 s timeout before asserting ISO 8601 format.
 
-**Key pages**:[[ict2216-lab7-automated-testing]]] (lab walkthrough).
+**Key pages**: [[ict2216-lab7-automated-testing]] (lab walkthrough).
 
 ---
 
@@ -1478,7 +1478,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Alternative tools**: Dependabot (GitHub-native, auto-raises PRs for outdated packages, checks registries not CVE DB) and Renovate (similar, more scheduling options). Configured via `.github/dependabot.yml`. Neither replaces OWASP DC for CVE scanning — they complement it.
 
-**Key pages**:[[owasp-dependency-check]]] (tool reference),[[ict2216-lab6-owasp-dependency-check]]] (lab walkthrough).
+**Key pages**: [[owasp-dependency-check]] (tool reference), [[ict2216-lab6-owasp-dependency-check]] (lab walkthrough).
 
 ---
 
@@ -1500,7 +1500,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Cross-domain**: MCP servers are the standardised tool layer beneath orchestration frameworks; RAG is the retrieval component of every augmented LLM; context compression applies when workflow history overflows the context window.
 
-**Key pages**:[[ai-workflows]]] (patterns, components, RPA comparison),[[ai-workflow-orchestration]]] (tool taxonomy, observability, decision guide),[[research-ai-workflows]]].
+**Key pages**: [[ai-workflows]] (patterns, components, RPA comparison), [[ai-workflow-orchestration]] (tool taxonomy, observability, decision guide), [[research-ai-workflows]].
 
 ---
 
@@ -1522,7 +1522,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Cross-domain connections**: MCP Resources primitive = protocol-level RAG; context compression techniques apply to retrieved chunks that overflow the context window.
 
-**Key pages**:[[retrieval-augmented-generation]]] (pipeline + evaluation),[[rag-architectures]]] (full taxonomy),[[graphrag-microsoft]]],[[research-rag]]] (synthesis).
+**Key pages**: [[retrieval-augmented-generation]] (pipeline + evaluation), [[rag-architectures]] (full taxonomy), [[graphrag-microsoft]], [[research-rag]] (synthesis).
 
 ---
 
@@ -1544,7 +1544,7 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **MCP vs function calling**: MCP is provider-agnostic and reusable across clients; function calling is simpler for lightweight single-app integrations. Production architectures use both.
 
-**Key pages**:[[mcp-model-context-protocol]]] (master reference),[[mcp-security]]] (vulnerability taxonomy),[[agentic-ai-foundation-aaif]]],[[research-mcp-servers]]] (synthesis).
+**Key pages**: [[mcp-model-context-protocol]] (master reference), [[mcp-security]] (vulnerability taxonomy), [[agentic-ai-foundation-aaif]], [[research-mcp-servers]] (synthesis).
 
 ---
 
@@ -1564,19 +1564,19 @@ Three Easy-tier LeetCode array problems ingested as named patterns rather than o
 
 **Open problem**: artifact tracking (knowing which files were modified in an agentic session) scores only 2.19–2.45 / 5 across all current methods. Summaries alone cannot reliably preserve this; structured external logs are needed.
 
-**Key pages**:[[context-compression-llm]]] (master taxonomy),[[prompt-compression]]],[[kv-cache-compression]]],[[llmlingua]]],[[research-context-compression-llm]]] (synthesis).
+**Key pages**: [[context-compression-llm]] (master taxonomy), [[prompt-compression]], [[kv-cache-compression]], [[llmlingua]], [[research-context-compression-llm]] (synthesis).
 
 ---
 
-2026-06-19. **Session: project — ICT2216 TrialGuard, CD pipeline added to GitHub Actions CI/CD workflow.** Updated[[github-actions-cicd]]] and created 1 learning page.
+2026-06-19. **Session: project — ICT2216 TrialGuard, CD pipeline added to GitHub Actions CI/CD workflow.** Updated [[github-actions-cicd]] and created 1 learning page.
 
 - **CD deploy job pattern**: Added a fourth job `deploy` to `.github/workflows/ci-cd.yml` that runs only on `push` to `main` (not PRs), gated on all CI and security scan jobs passing. Uses `if: github.event_name == 'push' && github.ref == 'refs/heads/main'` to suppress deployment on PR runs.
 - **Step sequence mirrors deploy.sh/deploy.ps1**: Write PEM key from secret → test SSH → `git archive --format=tar HEAD` → SCP to EC2 → extract → `docker compose build --no-cache frontend-build` + volume purge + `docker compose up -d` → health check via `curl -sk https://localhost/api/health` → always-cleanup of PEM.
 - **GitHub secrets via CLI**: `gh secret set EC2_HOST --body "student21@18.223.111.152"` and `gh secret set EC2_SSH_KEY --body "$(cat *.pem)"`. Secrets are encrypted with libsodium, masked in logs, inaccessible to fork PRs, and write-only after creation — safe to store SSH keys here.
-- **Bug: SSH "Permanently added" warning contaminates stdout** [[ssh-stdout-known-hosts-warning]]]): With `-o StrictHostKeyChecking=no` and `2>&1`, the SSH informational message `Warning: Permanently added '<host>' (ED25519) to the list of known hosts.` merges into the captured variable, breaking `[[ "$result" == "ok" ]]`. Fix: add `-o LogLevel=ERROR` to all SSH/SCP calls and drop `2>&1` from variable capture.
+- **Bug: SSH "Permanently added" warning contaminates stdout** [[ssh-stdout-known-hosts-warning]]): With `-o StrictHostKeyChecking=no` and `2>&1`, the SSH informational message `Warning: Permanently added '<host>' (ED25519) to the list of known hosts.` merges into the captured variable, breaking `[[ "$result" == "ok" ]]`. Fix: add `-o LogLevel=ERROR` to all SSH/SCP calls and drop `2>&1` from variable capture.
 - **Why `git archive` not `git clone`**: Private repo cannot be cloned on EC2 without credentials. `git archive` bundles committed files from HEAD only (no `.git`, no history) and is pushed via SCP.
 
-Created:[[ssh-stdout-known-hosts-warning]]]. Updated:[[github-actions-cicd]]],[[wiki-education/index]]],[[wiki-education/log]]].
+Created: [[ssh-stdout-known-hosts-warning]]. Updated: [[github-actions-cicd]], [[wiki-education/index]], [[wiki-education/log]].
 
 ## Last Updated (previous)
 
@@ -1588,9 +1588,9 @@ Created:[[ssh-stdout-known-hosts-warning]]]. Updated:[[github-actions-cicd]]],[[
 - **Post-Quantum**: NIST FIPS 204 (Dilithium / ML-DSA) is the signature standard; 2026–2030 is the critical hybrid migration window; Dilithium signatures are 40–70× larger than ECDSA — significant L1 block-size impact; Polkadot published Dilithium migration roadmap.
 - **RWA tokenisation**: ~$32B on-chain (excl. stablecoins, May 2026); >$300B incl. stablecoins; Standard Chartered projects $30T by 2034.
 
-Created:[[hacken-smart-contract-vulnerabilities-2025]]],[[atlantic-council-cbdc-tracker-2026]]],[[chainalysis-crypto-crime-report-2025]]],[[layer2-scaling-comparison-2025]]],[[satoshi-nakamoto]]],[[vitalik-buterin]]],[[nick-szabo]]],[[research-blockchain-technology]]].
+Created: [[hacken-smart-contract-vulnerabilities-2025]], [[atlantic-council-cbdc-tracker-2026]], [[chainalysis-crypto-crime-report-2025]], [[layer2-scaling-comparison-2025]], [[satoshi-nakamoto]], [[vitalik-buterin]], [[nick-szabo]], [[research-blockchain-technology]].
 
-2026-06-12. **Session: research — Blockchain Technology.** Created 1 concept page[[blockchain-technology]]] (c-000067). Domain `blockchain` added as the 17th domain. The page is a deep-dive reference covering the full blockchain stack:
+2026-06-12. **Session: research — Blockchain Technology.** Created 1 concept page [[blockchain-technology]] (c-000067). Domain `blockchain` added as the 17th domain. The page is a deep-dive reference covering the full blockchain stack:
 
 - **Block anatomy**: header fields (prev hash, Merkle root, nonce, target, timestamp), double-SHA-256 hashing, block size
 - **Cryptographic foundations**: SHA-256 avalanche/pre-image/collision resistance; ECDSA over `secp256k1` — private key → public key (EC point multiplication) → address (RIPEMD-160 ∘ SHA-256); Merkle trees (O(log n) inclusion proofs; SPV nodes)
@@ -1605,7 +1605,7 @@ Created:[[hacken-smart-contract-vulnerabilities-2025]]],[[atlantic-council-cbdc-
 
 ## Last Updated (previous)
 
-2026-06-08. **Session: ingest — ICT2216 Lecture 5 transcript (Secure Software Design Part 2 & Secure Agile Development).** No new files created. Three targeted additions to[[secure-design-implementation]]], which was already comprehensive from the 2026-05-30 ingest. Additions extracted from the live lecture transcript:
+2026-06-08. **Session: ingest — ICT2216 Lecture 5 transcript (Secure Software Design Part 2 & Secure Agile Development).** No new files created. Three targeted additions to [[secure-design-implementation]], which was already comprehensive from the 2026-05-30 ingest. Additions extracted from the live lecture transcript:
 
 - **Deactivate vs delete** (referential integrity): Rather than deleting a customer record (which orphans orders/order-detail rows), set an `active` flag. The row persists; the application treats the account as non-existent externally. Preserves referential integrity, audit history, and allows recovery.
 - **Admin account — installation-wizard model**: Never pre-seed hard-coded admin credentials in the database. Prompt for the initial admin username and password on first application launch (same pattern as Windows/Linux OS installation). Credentials are hashed and stored by the setup routine; no default password is ever shipped or committed.
@@ -1614,24 +1614,24 @@ Created:[[hacken-smart-contract-vulnerabilities-2025]]],[[atlantic-council-cbdc-
 2026-05-31. **Session: project — ICT2216 TrialGuard, Phases 9–12 completion and EC2 deployment.** Created 1 example page and 4 learning pages. Key outputs:
 
 - **Phase 12 Could Have completions**: (1) Flask `GET /api/health` endpoint + `healthcheck` blocks for `flask` and `pii_vault` in docker-compose; nginx now waits on `flask: service_healthy`. (2) `GET /api/admin/compliance-report` — admin-only, returns aggregated user/trial/participant/consent/audit-log summary, every export writes an audit event. (3) `db-backup` service: `mysql:8.0` container loops every 24h calling `sh /backup.sh`, dumps both MySQL DBs to `db_backups` named volume, rotates to 7 most recent.
-- **EC2 Deployment** [[ict2216-project-deployment-phases-9-12]]]): Private repo cannot be cloned on EC2 — used `git archive --format=tar HEAD -o file.tar` + `scp` + `tar xf` instead. `.env` and `nginx/certs/` are gitignored and pushed separately via SCP. PEM key permissions must be fixed on Windows first: `icacls key.pem /inheritance:r /grant:r "%USERNAME%:F"`. All 7 containers healthy: flask, pii_vault, mysql, vault_db, mongodb, nginx, db-backup. HTTPS 200 OK, HTTP→HTTPS 301 verified, all security headers confirmed.
-- **Bug: Docker bind-mount dir created as root** [[docker-volume-host-dir-created-as-root]]]): If the host-side path of a bind mount doesn't exist, Docker creates it as root. Blocked SCP of TLS cert files. Fix: `sudo chown <user>:<user>` or `mkdir -p` the directory before first `docker compose up`.
-- **Bug: chmod on :ro mount fails** [[docker-ro-mount-chmod-fails]]]): `db-backup` entrypoint tried `chmod +x /backup.sh` but script is mounted `:ro`. Container restart-looped. Fix: call `sh /backup.sh` — shell interpreter needs no execute bit on the script file.
-- **Git: clean sensitive info from pushed commit** [[git-amend-remove-sensitive-push]]]): EC2 IP, SSH username, and key filename accidentally landed in a README commit that was already on GitHub. Fix: edit files → `git add` → `git commit --amend --no-edit` → `git push --force origin main`. Old hash `9403ecd` replaced by `12233b2`.
-- **Windows OpenSSL broken on Strawberry Perl** [[windows-openssl-strawberry-broken]]]): `C:\Strawberry\c\bin\openssl.exe` maps config to `Z:/extlib/.../ssl/openssl.cnf` (Z: drive doesn't exist). `-subj` flag silently ignored, old cert left in place. Fix: generate certs on EC2 with Linux OpenSSL and SCP back. Git Bash's bundled OpenSSL also works as an alternative.
+- **EC2 Deployment** [[ict2216-project-deployment-phases-9-12]]): Private repo cannot be cloned on EC2 — used `git archive --format=tar HEAD -o file.tar` + `scp` + `tar xf` instead. `.env` and `nginx/certs/` are gitignored and pushed separately via SCP. PEM key permissions must be fixed on Windows first: `icacls key.pem /inheritance:r /grant:r "%USERNAME%:F"`. All 7 containers healthy: flask, pii_vault, mysql, vault_db, mongodb, nginx, db-backup. HTTPS 200 OK, HTTP→HTTPS 301 verified, all security headers confirmed.
+- **Bug: Docker bind-mount dir created as root** [[docker-volume-host-dir-created-as-root]]): If the host-side path of a bind mount doesn't exist, Docker creates it as root. Blocked SCP of TLS cert files. Fix: `sudo chown <user>:<user>` or `mkdir -p` the directory before first `docker compose up`.
+- **Bug: chmod on :ro mount fails** [[docker-ro-mount-chmod-fails]]): `db-backup` entrypoint tried `chmod +x /backup.sh` but script is mounted `:ro`. Container restart-looped. Fix: call `sh /backup.sh` — shell interpreter needs no execute bit on the script file.
+- **Git: clean sensitive info from pushed commit** [[git-amend-remove-sensitive-push]]): EC2 IP, SSH username, and key filename accidentally landed in a README commit that was already on GitHub. Fix: edit files → `git add` → `git commit --amend --no-edit` → `git push --force origin main`. Old hash `9403ecd` replaced by `12233b2`.
+- **Windows OpenSSL broken on Strawberry Perl** [[windows-openssl-strawberry-broken]]): `C:\Strawberry\c\bin\openssl.exe` maps config to `Z:/extlib/.../ssl/openssl.cnf` (Z: drive doesn't exist). `-subj` flag silently ignored, old cert left in place. Fix: generate certs on EC2 with Linux OpenSSL and SCP back. Git Bash's bundled OpenSSL also works as an alternative.
 - **Domain/URL display**: Self-signed cert regenerated with `CN=medi.trialguard.com`. Browser address bar always shows the real URL navigated to — only DNS or hosts-file tricks can change it. Added `18.223.111.152 medi.trialguard.com` to local hosts file makes the domain work locally without real DNS.
 
-2026-05-30 (evening). **Session: ingest — ICT2216 Lab 4 (OWASP Threat Dragon).** Created 1 resource page and 1 example page. OWASP Threat Dragon (v2.3.0) is a free, open-source, cross-platform threat modeling tool — a direct alternative to Lab 3's Microsoft TMT. Two delivery variants: **desktop** (Electron app, offline) and **web** (self-hosted, also available as `appsecco/owasp-threat-dragon` Docker image). DFD stencil elements: Process (circle), Store (rectangle), Actor (rectangle), Data Flow (arrow), Trust Boundary (dashed border). Two ways to create data flows: drag ends from stencil, or the **grey link tool** (turns green when active) — select source → click link icon → click destination → flow auto-created. **Out-of-scope elements**: checked in Properties panel, renders with dashed border, threat generation disabled, requires a reason string. **Open threat highlighting**: elements with unmitigated threats are highlighted **red** on the diagram — scan the canvas for red rather than reading a list. **Report**: from Threat Model details view → "Report" button; customisable (toggle out-of-scope, mitigated, diagrams). Key comparison vs MS TMT: Threat Dragon works cross-platform and in Docker (MS TMT is Windows-only); Threat Dragon has out-of-scope marking and visual red highlighting (MS TMT has neither); MS TMT has 4-state triage (Not Started/Needs Investigation/Mitigated/Not Applicable) vs Threat Dragon's 3-state (Open/Mitigated/Not Applicable). Key gotcha: grey link icon and red delete icon are adjacent — wrong click deletes the element. Created[[owasp-threat-dragon]]] and[[ict2216-lab4-owasp-threat-dragon]]].
+2026-05-30 (evening). **Session: ingest — ICT2216 Lab 4 (OWASP Threat Dragon).** Created 1 resource page and 1 example page. OWASP Threat Dragon (v2.3.0) is a free, open-source, cross-platform threat modeling tool — a direct alternative to Lab 3's Microsoft TMT. Two delivery variants: **desktop** (Electron app, offline) and **web** (self-hosted, also available as `appsecco/owasp-threat-dragon` Docker image). DFD stencil elements: Process (circle), Store (rectangle), Actor (rectangle), Data Flow (arrow), Trust Boundary (dashed border). Two ways to create data flows: drag ends from stencil, or the **grey link tool** (turns green when active) — select source → click link icon → click destination → flow auto-created. **Out-of-scope elements**: checked in Properties panel, renders with dashed border, threat generation disabled, requires a reason string. **Open threat highlighting**: elements with unmitigated threats are highlighted **red** on the diagram — scan the canvas for red rather than reading a list. **Report**: from Threat Model details view → "Report" button; customisable (toggle out-of-scope, mitigated, diagrams). Key comparison vs MS TMT: Threat Dragon works cross-platform and in Docker (MS TMT is Windows-only); Threat Dragon has out-of-scope marking and visual red highlighting (MS TMT has neither); MS TMT has 4-state triage (Not Started/Needs Investigation/Mitigated/Not Applicable) vs Threat Dragon's 3-state (Open/Mitigated/Not Applicable). Key gotcha: grey link icon and red delete icon are adjacent — wrong click deletes the element. Created [[owasp-threat-dragon]] and [[ict2216-lab4-owasp-threat-dragon]].
 
 2026-05-30 (afternoon). **Session: lab — ICT2216 Lab 5 (Nginx Reverse Proxy + GitHub Actions).** Created 2 concept pages and 1 example page. Address counter not incremented (lab session, not address-tracked domain). Key outputs:
-- **Nginx Reverse Proxy** [[nginx-reverse-proxy-and-tls]]]): Nginx serves as a reverse proxy handling TLS termination. HTTP-only compose: `nginx:latest` image, port 80:80, `nginx.conf` mounted as read-only, `index.html` mounted at `/var/www/html/`. TLS compose adds certbot service sharing two volumes: `certbot/www` (served by Nginx at `/.well-known/acme-challenge/`) and `certbot/conf` (holds issued certs at `/etc/letsencrypt/live/domain/`). Certbot runs in `certonly --webroot` mode (ACME HTTP-01 challenge) or `--manual --preferred-challenges dns` (DNS-01 when port 80 not public). cert paths go into `nginx-tls.conf` as `ssl_certificate fullchain.pem` and `ssl_certificate_key privkey.pem`. HTTP server block redirects all traffic to HTTPS (`return 301 https://$host$request_uri`) except `/.well-known/acme-challenge/`. Auto-renewal: cron at 03:00 daily (`certbot renew` + `nginx restart`); Let's Encrypt certs expire every 90 days; certbot only renews within 30 days of expiry.
-- **GitHub Actions CI/CD** [[github-actions-cicd]]]): Workflows live in `.github/workflows/*.yml`. Anatomy: `on:` (triggers: push/pull_request/schedule/workflow_dispatch) → `jobs:` (parallel by default, `needs:` for sequencing) → `steps:` (`uses:` for Marketplace Actions, `run:` for shell). Ubuntu runners have Docker pre-installed — use `docker run`/`docker compose` directly in `run:` steps. Key context vars: `${{ github.workspace }}` (repo checkout path), `${{ secrets.NAME }}` (repo secrets). Self-hosted runners (`runs-on: self-hosted`) allow deployment to team VM. Secure pipeline stages: Build → Unit Test → SAST → Dependency Scan → Container Push → Deploy to Staging → DAST → Release. Lab 5 workflow tests Nginx by mounting `index.html` from workspace, waiting 5 s, curling, and grepping for "Hello World" — non-zero exit from `grep` fails the workflow.
-- **Lab 5 completed work** [[ict2216-lab5-github-actions]]]): `Lab5/nginx-proxy/` created locally with HTTP Nginx running on `localhost:80` (verified with `curl`). TLS config files prepared with certbot entrypoint (email lcslayer22@gmail.com); real cert requires team VM with public domain. `Lab5/lab5-cicd/` git repo initialized on `main` branch with `index.html` + `.github/workflows/test-nginx.yml`; GitHub CLI installed (gh 2.93.0 via winget); push pending `gh auth login`.
+- **Nginx Reverse Proxy** [[nginx-reverse-proxy-and-tls]]): Nginx serves as a reverse proxy handling TLS termination. HTTP-only compose: `nginx:latest` image, port 80:80, `nginx.conf` mounted as read-only, `index.html` mounted at `/var/www/html/`. TLS compose adds certbot service sharing two volumes: `certbot/www` (served by Nginx at `/.well-known/acme-challenge/`) and `certbot/conf` (holds issued certs at `/etc/letsencrypt/live/domain/`). Certbot runs in `certonly --webroot` mode (ACME HTTP-01 challenge) or `--manual --preferred-challenges dns` (DNS-01 when port 80 not public). cert paths go into `nginx-tls.conf` as `ssl_certificate fullchain.pem` and `ssl_certificate_key privkey.pem`. HTTP server block redirects all traffic to HTTPS (`return 301 https://$host$request_uri`) except `/.well-known/acme-challenge/`. Auto-renewal: cron at 03:00 daily (`certbot renew` + `nginx restart`); Let's Encrypt certs expire every 90 days; certbot only renews within 30 days of expiry.
+- **GitHub Actions CI/CD** [[github-actions-cicd]]): Workflows live in `.github/workflows/*.yml`. Anatomy: `on:` (triggers: push/pull_request/schedule/workflow_dispatch) → `jobs:` (parallel by default, `needs:` for sequencing) → `steps:` (`uses:` for Marketplace Actions, `run:` for shell). Ubuntu runners have Docker pre-installed — use `docker run`/`docker compose` directly in `run:` steps. Key context vars: `${{ github.workspace }}` (repo checkout path), `${{ secrets.NAME }}` (repo secrets). Self-hosted runners (`runs-on: self-hosted`) allow deployment to team VM. Secure pipeline stages: Build → Unit Test → SAST → Dependency Scan → Container Push → Deploy to Staging → DAST → Release. Lab 5 workflow tests Nginx by mounting `index.html` from workspace, waiting 5 s, curling, and grepping for "Hello World" — non-zero exit from `grep` fails the workflow.
+- **Lab 5 completed work** [[ict2216-lab5-github-actions]]): `Lab5/nginx-proxy/` created locally with HTTP Nginx running on `localhost:80` (verified with `curl`). TLS config files prepared with certbot entrypoint (email lcslayer22@gmail.com); real cert requires team VM with public domain. `Lab5/lab5-cicd/` git repo initialized on `main` branch with `index.html` + `.github/workflows/test-nginx.yml`; GitHub CLI installed (gh 2.93.0 via winget); push pending `gh auth login`.
 - **Gotchas**: `index.html` must be at repo root (workflow mounts `${{ github.workspace }}/index.html`); Let's Encrypt cannot issue certs for `localhost`; certbot uses `certonly` mode — does NOT edit nginx.conf; CRLF on Windows breaks shell scripts inside containers (use LF).
 
-2026-05-30 (2). **Session: update — ICT2216 Lecture Transcript (Threat Modelling & Security by Design recap).** No new files created. Three targeted additions to[[threat-modeling]]] — existing pages already comprehensive for both topics. Additions: (1) **Threat → Attack → Risk triangle**: threat = possibility; attack = realisation of threat; risk = consequence (can be zero if system well-protected — SQL injection worked example: if parameterised queries used, risk of data leakage = 0 even though attack occurred). (2) **AI threat specifics**: data poisoning (malicious training data corrupts model outputs) + prompt injection (malicious user input overrides AI chatbot system instructions → data disclosure or unintended actions). (3) **Concrete STRIDE worked examples**: Spoofing — typosquatting `amazom.com` visually impersonates `amazon.com`, harvesting credentials; Tampering — attacker modifies `user_code=126` to `user_code=123` at checkout, charging a victim's credit card for goods they receive; Repudiation — signed delivery receipt as non-repudiation (customer cannot deny receipt; software equivalent = digital signatures + hash-chained audit logs proving specific authenticated user performed specific action at specific time).
+2026-05-30 (2). **Session: update — ICT2216 Lecture Transcript (Threat Modelling & Security by Design recap).** No new files created. Three targeted additions to [[threat-modeling]] — existing pages already comprehensive for both topics. Additions: (1) **Threat → Attack → Risk triangle**: threat = possibility; attack = realisation of threat; risk = consequence (can be zero if system well-protected — SQL injection worked example: if parameterised queries used, risk of data leakage = 0 even though attack occurred). (2) **AI threat specifics**: data poisoning (malicious training data corrupts model outputs) + prompt injection (malicious user input overrides AI chatbot system instructions → data disclosure or unintended actions). (3) **Concrete STRIDE worked examples**: Spoofing — typosquatting `amazom.com` visually impersonates `amazon.com`, harvesting credentials; Tampering — attacker modifies `user_code=126` to `user_code=123` at checkout, charging a victim's credit card for goods they receive; Repudiation — signed delivery receipt as non-repudiation (customer cannot deny receipt; software equivalent = digital signatures + hash-chained audit logs proving specific authenticated user performed specific action at specific time).
 
-2026-05-30. **Session: ingest — ICT2216 Lecture 5 (Secure Software Design Part 2 & Secure Agile Development).** Created 1 concept page[[secure-design-implementation]]] (c-000066). Address counter updated to 67. This page bridges the CIA-AAA requirements (what to protect) and the Security by Design Principles (how to think) by providing the *concrete design decisions* for each of the six pillars:
+2026-05-30. **Session: ingest — ICT2216 Lecture 5 (Secure Software Design Part 2 & Secure Agile Development).** Created 1 concept page [[secure-design-implementation]] (c-000066). Address counter updated to 67. This page bridges the CIA-AAA requirements (what to protect) and the Security by Design Principles (how to think) by providing the *concrete design decisions* for each of the six pillars:
 - **Confidentiality Design**: Two disclosure-protection categories — *masking* (display layer, e.g., `**** **** **** 1234`) and *cryptographic techniques* (transit, at-rest, archives). Symmetric vs. asymmetric comparison: symmetric uses N(N−1)/2 keys for N parties, fast, no non-repudiation (AES, 3DES); asymmetric uses N key pairs for N parties, slow, provides non-repudiation (RSA, ECC). Hybrid approach (TLS): asymmetric for key exchange + symmetric for bulk transfer. X.509 v3 certificate: 9 fields (version/serial/algorithm/issuer DN/validity/subject/public key/extensions/CA signature). Client-side hashing + challenge-response design options.
 - **Integrity Design**: Rainbow table attacks defeated by per-user random salts. Key stretching (bcrypt/PBKDF2): ~60,000 iterations. Password storage comparison table (plaintext ❌ → unsalted MD5/SHA-256 ❌ → salted SHA-256 ✅ → salted+iterated+metadata ✅). Metadata: creation date, last login, failed login count, password history. Referential integrity (no orphaned FK records). Resource locking for concurrent access (e.g., simultaneous bank transfers).
 - **Availability Design**: Replication (primary-secondary). Failover (auto switch, transparent). Vertical scaling (more resources, still SPOF) vs. horizontal scaling (more nodes, preferred — eliminates SPOF).
@@ -1641,62 +1641,62 @@ Created:[[hacken-smart-contract-vulnerabilities-2025]]],[[atlantic-council-cbdc-
 - **Secure Agile Development**: 6-phase security integration — Modelling → Sprint Planning (DoR includes security criteria) → Sprint (SAST/code review/CI) → Dynamic Testing (DAST/pen test) → Release (red teaming/automated deploy) → Operations (vulnerability tracking/monitoring).
 - **Secure Design Architecture (4 steps)**: (1) Document architecture (topology/services/actors/data/auth/authorisation/auditing) → (2) Identify threats (trust boundaries/DFDs/STRIDE/OWASP Top 10/CWE Top 25/attack trees) → (3) Implement controls (validation/encryption/replication/ACLs/MFA/logging) → (4) Document & validate (threat profile/residual risk/V&V report). Physical zones: Internet (highest exposure) → DMZ (app servers, between two firewalls) → Intranet → Dev (also secured). External dependencies security techniques table: 8 areas (auth/password mgmt/cert mgmt/flow control/auditing/IDS/database security/sandboxing).
 
-2026-05-26 (continued). **Session: project — ICT2216 TrialGuard, frontend volume bug fix + start.py refresh automation.** Clarification added: the stale volume problem only affects services that use a named volume as a build-artifact hand-off between two containers (frontend-build → nginx). Flask and pii_vault bake code directly into the image and run from it — no intermediate volume, no stale risk. MySQL/MongoDB named volumes hold persistent data, not build artifacts, so they must not be purged. Updated[[docker-named-volume-stale-content]]] with a service-by-service risk table.
+2026-05-26 (continued). **Session: project — ICT2216 TrialGuard, frontend volume bug fix + start.py refresh automation.** Clarification added: the stale volume problem only affects services that use a named volume as a build-artifact hand-off between two containers (frontend-build → nginx). Flask and pii_vault bake code directly into the image and run from it — no intermediate volume, no stale risk. MySQL/MongoDB named volumes hold persistent data, not build artifacts, so they must not be purged. Updated [[docker-named-volume-stale-content]] with a service-by-service risk table.
 
-2026-05-26 (continued). **Session: project — ICT2216 TrialGuard, frontend volume bug fix + start.py refresh automation.** Root cause of stale UI after rebuilds: `frontend_dist` named volume is only seeded from the image when it is **empty** — rebuilding the image never overwrites existing volume content. Fix: `purge_frontend_volume()` in `start.py` stops nginx/frontend-build, removes stopped containers holding the volume, deletes it, then `docker compose up -d --build` re-seeds it from the new image. Also cleaned up all four footer locations (Login, Signup, Landing, subpage-shell) to show only `© 2026 TRIALGUARD`. Created[[docker-named-volume-stale-content]]].
+2026-05-26 (continued). **Session: project — ICT2216 TrialGuard, frontend volume bug fix + start.py refresh automation.** Root cause of stale UI after rebuilds: `frontend_dist` named volume is only seeded from the image when it is **empty** — rebuilding the image never overwrites existing volume content. Fix: `purge_frontend_volume()` in `start.py` stops nginx/frontend-build, removes stopped containers holding the volume, deletes it, then `docker compose up -d --build` re-seeds it from the new image. Also cleaned up all four footer locations (Login, Signup, Landing, subpage-shell) to show only `© 2026 TRIALGUARD`. Created [[docker-named-volume-stale-content]].
 
-2026-05-26. **Session: project — ICT2216 TrialGuard, Phase 4 Authentication + Docker stack verification.** Completed Phase 4 (tasks 4.1–4.5) in full: register, login (step 1), verify-mfa (step 2), logout endpoints, and hash-chained audit log. Key design decisions: (1) Two-step login via intermediate session key `mfa_pending_user_id` — no full session issued until TOTP verified; (2) `session.clear()` before issuing the real session to prevent session fixation; (3) Same generic `401 Invalid credentials.` for locked accounts and wrong passwords — no timing oracle; (4) Auth blueprint CSRF-exempted (Flask-WTF) because JSON API — protection via SameSite=Strict + CORS; (5) bcrypt cost 12 + pyotp TOTP; (6) Account lockout at 5 failures → 15 min. Audit log uses SHA-256 hash chain: each row hashes `prev_hash + timestamp + user_id + action_type + outcome`. **Docker build context fix:** moving `requirements.txt` to repo root broke `COPY requirements.txt .` in both Dockerfiles — fixed by changing compose build contexts to `.` (repo root) with explicit `dockerfile:` paths, and scoping app-code COPY to `COPY backend/ .` / `COPY pii_vault/ .`. **Frontend API plumbing:** `frontend/src/api.js` central fetch wrapper (credentials, JSON, error throw). **Vite dev proxy:** `/api` → `http://localhost:8080`. **start.py launcher:** single file at repo root — runs `docker compose up -d --build`, polls `https://localhost` every 2 s until ready (up to 2 min), opens browser; full error handling for missing docker, daemon not running, compose failure, unhealthy containers, browser open failure. **Smoke test verified:** `https://localhost` serves React SPA; `POST /api/auth/register` returns 201 with `totp_uri`. Created[[ict2216-project-phase4-auth]]],[[docker-compose-build-context]]]. Updated[[docker-compose]]] (build context split pattern).
+2026-05-26. **Session: project — ICT2216 TrialGuard, Phase 4 Authentication + Docker stack verification.** Completed Phase 4 (tasks 4.1–4.5) in full: register, login (step 1), verify-mfa (step 2), logout endpoints, and hash-chained audit log. Key design decisions: (1) Two-step login via intermediate session key `mfa_pending_user_id` — no full session issued until TOTP verified; (2) `session.clear()` before issuing the real session to prevent session fixation; (3) Same generic `401 Invalid credentials.` for locked accounts and wrong passwords — no timing oracle; (4) Auth blueprint CSRF-exempted (Flask-WTF) because JSON API — protection via SameSite=Strict + CORS; (5) bcrypt cost 12 + pyotp TOTP; (6) Account lockout at 5 failures → 15 min. Audit log uses SHA-256 hash chain: each row hashes `prev_hash + timestamp + user_id + action_type + outcome`. **Docker build context fix:** moving `requirements.txt` to repo root broke `COPY requirements.txt .` in both Dockerfiles — fixed by changing compose build contexts to `.` (repo root) with explicit `dockerfile:` paths, and scoping app-code COPY to `COPY backend/ .` / `COPY pii_vault/ .`. **Frontend API plumbing:** `frontend/src/api.js` central fetch wrapper (credentials, JSON, error throw). **Vite dev proxy:** `/api` → `http://localhost:8080`. **start.py launcher:** single file at repo root — runs `docker compose up -d --build`, polls `https://localhost` every 2 s until ready (up to 2 min), opens browser; full error handling for missing docker, daemon not running, compose failure, unhealthy containers, browser open failure. **Smoke test verified:** `https://localhost` serves React SPA; `POST /api/auth/register` returns 201 with `totp_uri`. Created [[ict2216-project-phase4-auth]], [[docker-compose-build-context]]. Updated [[docker-compose]] (build context split pattern).
 
-2026-05-25 (evening). **Session: project — ICT2216 TrialGuard, Vite + React SPA refactor.** Migrated a 6-page vanilla HTML/UMD React prototype into a proper Vite + React 18 + React Router v6 SPA. All CDN script tags and Babel standalone removed; `Object.assign(window,{})` global exposure replaced with ES module named/default exports; `<a href="page.html">` links replaced with `<Link to="/route">` and `useNavigate`. Folder structure: `src/main.jsx` (entry) → `src/App.jsx` (routes) → `src/data/` (landing.js, portal.js) → `src/components/` (shared.jsx, portal-shell.jsx) → `src/pages/` (6 pages). Three bugs found and fixed during migration: (1) `React.Fragment` with `key` requires `import { Fragment }` — not namespace access via `React.Fragment`; (2) `useState` mistakenly used instead of `useEffect` for form-reset-on-modal-open side effect — `useState`'s second argument is silently ignored; (3) `.pa-modal-bg` used `position: absolute` which broke in SPA context where the containing `pa-root` div is positioned — fixed to `position: fixed`. Old prototype files (17 files + design-canvas state) deleted from root. Build: 42 modules, 0 errors. Created[[ict2216-project-vite-refactor]]],[[vite-react-spa-migration]]],[[vite]]].
+2026-05-25 (evening). **Session: project — ICT2216 TrialGuard, Vite + React SPA refactor.** Migrated a 6-page vanilla HTML/UMD React prototype into a proper Vite + React 18 + React Router v6 SPA. All CDN script tags and Babel standalone removed; `Object.assign(window,{})` global exposure replaced with ES module named/default exports; `<a href="page.html">` links replaced with `<Link to="/route">` and `useNavigate`. Folder structure: `src/main.jsx` (entry) → `src/App.jsx` (routes) → `src/data/` (landing.js, portal.js) → `src/components/` (shared.jsx, portal-shell.jsx) → `src/pages/` (6 pages). Three bugs found and fixed during migration: (1) `React.Fragment` with `key` requires `import { Fragment }` — not namespace access via `React.Fragment`; (2) `useState` mistakenly used instead of `useEffect` for form-reset-on-modal-open side effect — `useState`'s second argument is silently ignored; (3) `.pa-modal-bg` used `position: absolute` which broke in SPA context where the containing `pa-root` div is positioned — fixed to `position: fixed`. Old prototype files (17 files + design-canvas state) deleted from root. Build: 42 modules, 0 errors. Created [[ict2216-project-vite-refactor]], [[vite-react-spa-migration]], [[vite]].
 
-2026-05-25. **Session: update — ICT2216 Lecture Transcript (Secure Software Requirements).** No new files created. Three targeted additions made to[[secure-software-requirements]]], which was already comprehensive. Additions:
+2026-05-25. **Session: update — ICT2216 Lecture Transcript (Secure Software Requirements).** No new files created. Three targeted additions made to [[secure-software-requirements]], which was already comprehensive. Additions:
 - **Data-in-processing technologies**: Homomorphic Encryption (compute on ciphertext without decryption; computationally expensive, specialist use only) and Differential Privacy (calibrated statistical noise on query results; output is approximate) added to the Confidentiality section's data-states discussion.
 - **Usability vs. security tension**: DBS 6-digit PIN example added to Authentication — a 6-digit PIN has 10⁶ = 1,000,000 combinations vs. 10⁴ = 10,000 for 4-digit (100× more brute-force resistant); requirement must explicitly document the chosen balance and its rationale so the decision is auditable.
 - **NIST SSDF stakeholder roles**: Three-role table added under the SSDF framework entry: Business Owner (defines context, approves requirements, accepts residual risk), Developer (implements secure coding, performs security testing), Security Professional (provides expertise, conducts threat modelling, validates assurance). Each role owns a distinct phase: what/why → how built securely → assurance.
 
-2026-05-24. **Session: ingest — INF1007 Ethics & Professional Conduct.** New domain `it-ethics` (16th domain) added. Created 1 source index [[INF1007-ethics-professional-conduct]]], c-000060), 4 concept pages, and 1 area page. Address counter updated to 66. Textbook: *Ethics for the Information Age, 9th ed.* (Quinn, Pearson). Concept pages:
--[[ethical-frameworks]]] (c-000061) — Three levels of moral guidance (rules/principles/frameworks). Non-workable theories: Subjective Relativism (no universal standard), Cultural Relativism (variance ≠ correctness), Divine Command (secular/multicultural society; not reason-based), Ethical Egoism (justifies patently immoral acts). Workable theories: **Kantianism** (Immanuel Kant — deontological; Categorical Imperative 1st formulation universality test ["can I will my maxim to be a universal law?" — borrowing-without-repaying self-defeats, plagiarism self-defeats] + 2nd formulation humanity ["never treat persons merely as means to an end"]); **Act Utilitarianism** (Bentham/Mill — consequentialist; sum all happiness changes for all affected parties, maximise; highway-routing worked example); **Rule Utilitarianism** (adopt rules that maximise happiness if universally followed); **Social Contract Theory** (Hobbes/Locke/Rousseau/Rawls — rational mutual agreement; Rawls' two principles of justice: equal basic liberties + difference principle [inequalities must benefit least advantaged]; veil of ignorance — choose rules without knowing your social position); **Virtue Ethics** (Aristotle — character-focused; identify relevant virtues, ask what a virtuous person would do). Full 9-row framework summary table. SCS Code (4 pillars: Integrity/Responsibility/Competence/Professionalism with sub-duties). ACM Code (4 sections: 7 general ethical principles, 9 professional responsibilities, 7 leadership principles, 2 compliance obligations).
--[[behavioural-ethics-and-workplace]]] (c-000062) — Behavioural ethics vs normative ethics (descriptive vs prescriptive). Situational factors: **Obedience to authority** (Milgram 1961–1962 — ordinary people administered maximum shocks when instructed by authority; implication: IT professionals must speak up when orders conflict with professional judgement); **Roles** (Stanford Prison Experiment, Zimbardo 1971 — randomly assigned guards became abusive; role determines behaviour more than personality); **Moral Licensing** (prior good acts give "moral credit" that permits a later lapse); **Anonymity** (online anonymity reduces perceived detection risk, lowers ethical inhibitions; CCTV effective deterrent by increasing perceived detection). Cognitive biases: **Cognitive Dissonance** (contradictory beliefs → discomfort → defence mechanisms: behaviour change / belief change / avoidance / rationalisation); **Confirmation Bias** (seek and remember information confirming existing views; filters out contradictory ethical considerations); **Conformity Bias** (align with group norms — can be prosocial or can lead to group wrongdoing); **Fundamental Attribution Error** (overestimate character, underestimate situation in others) + **Self-Serving Bias** (attribute own successes to character, failures to external factors). Workplace ethics: **Conflict of Interest** (financial/personal-relationship/dual-role examples; manage via disclosure, recusal, institutional policy); **Bribery vs gifts** (culturally dependent; key criterion is intent to influence); **Whistleblowing** (good motive only; 5 conditions: serious harm + internal reporting + exhausted internal channels + documented evidence + good-faith belief; dominant view: duty to public overrides employer loyalty); **CSR** (corporate ethical responsibility to environment/community/employees; 5 elements including leadership commitment).
--[[privacy-data-protection-and-ip]]] (c-000063) — Privacy definition (right to control information about oneself; balanced against transparency/accountability/safety). Threats: data aggregation, surveillance, data breaches, social media. PII examples (NRIC, full name, passport, photo, email, phone). **PDPA** (Singapore's Personal Data Protection Act) — 8 key obligations: Consent (informed/specific/voluntary), Notification, Purpose Limitation (new purpose needs fresh consent), Access and Correction, Accuracy, Protection (reasonable security arrangements), Retention Limitation, Transfer Limitation. Government surveillance: types of government data; privacy vs security tension (utilitarian for vs Kantian/social-contract against; chilling effect on free expression); culture and privacy (individualistic vs collectivist comparison table). Four ethical frameworks applied to privacy. **Malware taxonomy** (Virus/Worm/Trojan/Ransomware/Spyware/Adware comparison table). **Hacker Ethics** (information-is-free/sharing/decentralisation tenets vs ACM 2.8 authorised access and ACM 1.5 respect creative works; Kantian: unauthorised access treats owner as means; Rule Utilitarian: universal unauthorised access produces net harm). **IP law** — 6 types table (Copyright: automatic, life+70 yrs; Patent: registered, ~20 yrs; Trademark: registered, renewable; Trade Secret: NDA-protected, no time limit; Registered Design; GI). Trade secrets in computing: algorithms, source code, customer lists. Copyright in digital age: perfect copies at zero cost, P2P distribution. Software piracy vs Open Source (still copyright, permissively licensed). Fair use 4-factor test. Ethical frameworks applied to IP (Kantian: creators as ends; Utilitarian: incentivise innovation; Social Contract: society agrees IP benefits all).
--[[ai-ethics-and-digital-society]]] (c-000064) — **Digital society**: IT and automation (historical continuity with industrial revolution; jobs eliminated/created/changed); **Digital Divide** (4 dimensions: device/connectivity/literacy/global; geographic/economic/age/global affected groups; Rawls difference principle applies); Globalisation and outsourcing (for: cheaper goods, focus, developing-country jobs; against: displacement, exploitation, community harm). **AI taxonomy**: Weak/Narrow (exists; Siri, recommendation systems), Strong/AGI (hypothetical), Superintelligence (hypothetical). **AI ethical concerns**: Bias and fairness (facial recognition errors, hiring discrimination, recidivism bias; Kantian/Utilitarian/Social Contract analysis); Misuse (deepfakes for scams, disinformation, state surveillance, autonomous weapons); Accountability and transparency (who is responsible? developer/deployer/user; opacity of black-box models; explainability as ethical requirement in healthcare/justice/lending); Privacy (undisclosed data collection, inference attacks, computer vision surveillance); Job displacement (structural unemployment; counter-argument: technology historically creates new jobs). **6 AI ethics principles**: Fairness, Transparency, Accountability, Privacy, Safety and Security, Human Oversight. Four ethical frameworks applied to AI (Kantian: respect autonomy and dignity; Utilitarian: weigh benefits against harms concentrated on vulnerable; Social Contract: would agree only with oversight and fairness; Virtue Ethics: responsible, honest, caring developers). Technology-society dynamic: bidirectional relationship, IT professionals' special responsibility. Area page:[[it-ethics]]] (c-000065) with 5-theory quick-reference table, cross-domain connection diagram, key vocabulary.
+2026-05-24. **Session: ingest — INF1007 Ethics & Professional Conduct.** New domain `it-ethics` (16th domain) added. Created 1 source index [[INF1007-ethics-professional-conduct]], c-000060), 4 concept pages, and 1 area page. Address counter updated to 66. Textbook: *Ethics for the Information Age, 9th ed.* (Quinn, Pearson). Concept pages:
+- [[ethical-frameworks]] (c-000061) — Three levels of moral guidance (rules/principles/frameworks). Non-workable theories: Subjective Relativism (no universal standard), Cultural Relativism (variance ≠ correctness), Divine Command (secular/multicultural society; not reason-based), Ethical Egoism (justifies patently immoral acts). Workable theories: **Kantianism** (Immanuel Kant — deontological; Categorical Imperative 1st formulation universality test ["can I will my maxim to be a universal law?" — borrowing-without-repaying self-defeats, plagiarism self-defeats] + 2nd formulation humanity ["never treat persons merely as means to an end"]); **Act Utilitarianism** (Bentham/Mill — consequentialist; sum all happiness changes for all affected parties, maximise; highway-routing worked example); **Rule Utilitarianism** (adopt rules that maximise happiness if universally followed); **Social Contract Theory** (Hobbes/Locke/Rousseau/Rawls — rational mutual agreement; Rawls' two principles of justice: equal basic liberties + difference principle [inequalities must benefit least advantaged]; veil of ignorance — choose rules without knowing your social position); **Virtue Ethics** (Aristotle — character-focused; identify relevant virtues, ask what a virtuous person would do). Full 9-row framework summary table. SCS Code (4 pillars: Integrity/Responsibility/Competence/Professionalism with sub-duties). ACM Code (4 sections: 7 general ethical principles, 9 professional responsibilities, 7 leadership principles, 2 compliance obligations).
+- [[behavioural-ethics-and-workplace]] (c-000062) — Behavioural ethics vs normative ethics (descriptive vs prescriptive). Situational factors: **Obedience to authority** (Milgram 1961–1962 — ordinary people administered maximum shocks when instructed by authority; implication: IT professionals must speak up when orders conflict with professional judgement); **Roles** (Stanford Prison Experiment, Zimbardo 1971 — randomly assigned guards became abusive; role determines behaviour more than personality); **Moral Licensing** (prior good acts give "moral credit" that permits a later lapse); **Anonymity** (online anonymity reduces perceived detection risk, lowers ethical inhibitions; CCTV effective deterrent by increasing perceived detection). Cognitive biases: **Cognitive Dissonance** (contradictory beliefs → discomfort → defence mechanisms: behaviour change / belief change / avoidance / rationalisation); **Confirmation Bias** (seek and remember information confirming existing views; filters out contradictory ethical considerations); **Conformity Bias** (align with group norms — can be prosocial or can lead to group wrongdoing); **Fundamental Attribution Error** (overestimate character, underestimate situation in others) + **Self-Serving Bias** (attribute own successes to character, failures to external factors). Workplace ethics: **Conflict of Interest** (financial/personal-relationship/dual-role examples; manage via disclosure, recusal, institutional policy); **Bribery vs gifts** (culturally dependent; key criterion is intent to influence); **Whistleblowing** (good motive only; 5 conditions: serious harm + internal reporting + exhausted internal channels + documented evidence + good-faith belief; dominant view: duty to public overrides employer loyalty); **CSR** (corporate ethical responsibility to environment/community/employees; 5 elements including leadership commitment).
+- [[privacy-data-protection-and-ip]] (c-000063) — Privacy definition (right to control information about oneself; balanced against transparency/accountability/safety). Threats: data aggregation, surveillance, data breaches, social media. PII examples (NRIC, full name, passport, photo, email, phone). **PDPA** (Singapore's Personal Data Protection Act) — 8 key obligations: Consent (informed/specific/voluntary), Notification, Purpose Limitation (new purpose needs fresh consent), Access and Correction, Accuracy, Protection (reasonable security arrangements), Retention Limitation, Transfer Limitation. Government surveillance: types of government data; privacy vs security tension (utilitarian for vs Kantian/social-contract against; chilling effect on free expression); culture and privacy (individualistic vs collectivist comparison table). Four ethical frameworks applied to privacy. **Malware taxonomy** (Virus/Worm/Trojan/Ransomware/Spyware/Adware comparison table). **Hacker Ethics** (information-is-free/sharing/decentralisation tenets vs ACM 2.8 authorised access and ACM 1.5 respect creative works; Kantian: unauthorised access treats owner as means; Rule Utilitarian: universal unauthorised access produces net harm). **IP law** — 6 types table (Copyright: automatic, life+70 yrs; Patent: registered, ~20 yrs; Trademark: registered, renewable; Trade Secret: NDA-protected, no time limit; Registered Design; GI). Trade secrets in computing: algorithms, source code, customer lists. Copyright in digital age: perfect copies at zero cost, P2P distribution. Software piracy vs Open Source (still copyright, permissively licensed). Fair use 4-factor test. Ethical frameworks applied to IP (Kantian: creators as ends; Utilitarian: incentivise innovation; Social Contract: society agrees IP benefits all).
+- [[ai-ethics-and-digital-society]] (c-000064) — **Digital society**: IT and automation (historical continuity with industrial revolution; jobs eliminated/created/changed); **Digital Divide** (4 dimensions: device/connectivity/literacy/global; geographic/economic/age/global affected groups; Rawls difference principle applies); Globalisation and outsourcing (for: cheaper goods, focus, developing-country jobs; against: displacement, exploitation, community harm). **AI taxonomy**: Weak/Narrow (exists; Siri, recommendation systems), Strong/AGI (hypothetical), Superintelligence (hypothetical). **AI ethical concerns**: Bias and fairness (facial recognition errors, hiring discrimination, recidivism bias; Kantian/Utilitarian/Social Contract analysis); Misuse (deepfakes for scams, disinformation, state surveillance, autonomous weapons); Accountability and transparency (who is responsible? developer/deployer/user; opacity of black-box models; explainability as ethical requirement in healthcare/justice/lending); Privacy (undisclosed data collection, inference attacks, computer vision surveillance); Job displacement (structural unemployment; counter-argument: technology historically creates new jobs). **6 AI ethics principles**: Fairness, Transparency, Accountability, Privacy, Safety and Security, Human Oversight. Four ethical frameworks applied to AI (Kantian: respect autonomy and dignity; Utilitarian: weigh benefits against harms concentrated on vulnerable; Social Contract: would agree only with oversight and fairness; Virtue Ethics: responsible, honest, caring developers). Technology-society dynamic: bidirectional relationship, IT professionals' special responsibility. Area page: [[it-ethics]] (c-000065) with 5-theory quick-reference table, cross-domain connection diagram, key vocabulary.
 
-2026-05-23. **Session: ingest — INF2004 Embedded Systems Programming.** New domain `embedded-systems` (15th domain) added. Created 1 source index [[INF2004-embedded-systems-programming]]], c-000053), 5 concept pages, and 1 area page. Address counter updated to 60. Coverage spans 11 lecture segments (W0–W10):
--[[embedded-systems-fundamentals]]] (c-000054) — ES definition (dedicated/sensor-actuator/real-time/limited-resources/µC-based), hard/soft/non real-time taxonomy, hardware taxonomy (µC/SoC/ASIC/µP/DSP/FPGA/GPU/NPU), edge-fog-cloud architecture (billions/millions/thousands scale), ES vs general-purpose SW comparison, build pipeline (C→compiler→.o→linker+.ld+.a→ELF→binary/.uf2), startup code (`crt0.s`: disable IRQ → copy data → zero BSS → init stack/heap → enable IRQ → call `main()`), cross-compilation vs native compilation, V-model SDLC for embedded (each left-side artefact paired with right-side test), three canonical failure case studies: Therac-25 (race condition / missing hardware interlocks / Heisenbug), Ariane 5 (64-bit float → 16-bit int overflow, `(float)H_O/65536.0`, reused code not re-validated), Toyota (spaghetti code, 11 000+ globals, stack overflow, no MISRA-C).
--[[embedded-io-and-interrupts]]] (c-000055) — Requirements writing ("shall" mandatory / "should" advisory), traceability (req→design→code→test), problematic requirement patterns (untraceable/untestable/imprecise/no-tolerance/too-complex/implementation-describing), NFRs as emergent properties (performance/safety/dependability/resources/constraints); IVT structure on ARM Cortex-M (address 0x00000000 = SP, 0x00000004 = Reset, 0x0000000C = HardFault, 0x0000004C = IRQ0), interrupt handling sequence (context push to stack → IVT lookup → ISR branch → clear flag → RETI → context pop), ISR rules (short/fast, clear flag, global variables only, no infinite loops, consider re-entrancy, mask unneeded interrupts), interrupt configuration 5-step process, edge vs level triggering, polling vs interrupts comparison (CPU utilisation/latency/power/complexity), timing constraints (polling: `2c ≤ c+p ≤ D ≤ T`; interrupt: `h+c ≤ D ≤ T`), UART/SPI/I2C comparison table, ADC resolution and SNR improvement via oversampling.
--[[embedded-timers-and-rtos]]] (c-000056) — Clock fundamentals (synchronous circuits, master clock, internal dividers, power vs frequency trade-off), RTC (32.768 kHz = 2¹⁵ Hz, 15 divide-by-two stages → 1 Hz, battery-backed), timer modes (count-down/up, one-shot/free-running/periodic, interrupt on endpoint), WDT (CPU reset when target reached, software must "kick" it periodically, essential for unattended systems), PWM (duty cycle = `(period − duty_count)/period × 100`, hardware counter runs independently of CPU); RTOS rationale (predictable timing, task scheduling, inter-task comms, fault tolerance), microkernel vs monolithic kernel, task lifecycle (Ready/Running/Blocked/Terminated), TCB (PC/SP/priority/state/scheduling info), context switch (save registers+PC+SP to stack → load next task), scheduling algorithms (Round Robin time-slicing, Pre-emptive Priority, RMS shorter-period→higher-priority, EDF nearest-deadline, LST least-slack); FSM (states/transitions/inputs, state diagram, state table, deterministic embedded control pattern).
--[[embedded-testing-and-optimisation]]] (c-000057) — Traceability chain (Req→HLD→LLD→Code→Test with example `R1: log temp every 5 min → D1.2.1: log_temp_data() → T1.3: run 15 min, expect 3 entries`), anti-patterns (gold plating, untested requirements), best practices (auto-generated IDs, V-model link, change impact tracing), cost-of-late-bug escalation (1× unit → 10× integration → 100× system → 1000× field), V-model test levels (unit/integration/system/acceptance), unit testing (one module at a time, white+black box, best for boundary bugs), white-box vs black-box comparison table, coverage strategies (boundary/exceptional/justify), integration testing (interface-focused, trace to HLD, all boundary values at each interface), system testing (real hardware, requirements-driven, performance/safety/off-nominal), 10-risk escalation list (unit fail → peer review → integration fail → acceptance fail → field report → escalation → emergency patch → public exposure → legal → catastrophic); power optimisation (P=V×I, P_total=P_dynamic+P_static, clock/voltage scaling, interrupt over polling, low-power coding practices: unsigned types/pointers/static-const/no-float/countdown-for/short-ISRs), compiler flags -O0 to -O3/-Os, C techniques (right types/register-calling/hardware-loops/asm-inline/CSE elimination/loop-unrolling/vendor-libs), memory techniques (Thumb ISA, short-int over int, cache-friendly data structures).
--[[embedded-sensor-fusion-and-edge]]] (c-000058) — Sensor definition (stimulus→transducer→electrical), physical sensing principles (capacitance/resistance/inductance/piezo/Seebeck/light), sensor system pipeline (sensor→signal conditioning→ADC→µC→actuator), signal conditioning 5-step process (filter/zero/scale/linearise/convert), preprocessing table (past→smoothing EMA/MA, present→filtering FIR/IIR, future→prediction Kalman), Kalman filter (Predict→Measure→Correct→Repeat, optimal for linear+Gaussian), why filtering is insufficient (cannot fix bias/drift/missing info), complementary filter formula (`output = α×fast + (1−α)×slow`), sensor fusion taxonomy by abstraction (data/feature/decision level), by centralisation (centralised/distributed/decentralised-hybrid), by competition (competitive-redundancy/complementary/coordinated), advantages (robustness/coverage/confidence/resolution); actuators (hardware that converts command → physical change, types: electrical/hydraulic/pneumatic, servo = negative feedback for position control); edge-fog-cloud architecture table, edge computing definition (NIST: computation at network edge for cloud downstream + IoT upstream), characteristics→benefits mapping, TinyML (on-device ML inference, low power, small model, quantisation/pruning/knowledge-distillation/efficient-architectures, frameworks: TFLite for MCUs/CMSIS-NN/Edge-Impulse/uTensor, applications: gesture recognition/keyword spotting/predictive maintenance).
-Area page:[[embedded-systems]]] (c-000059) with Pico platform spec table, cross-domain connections diagram (C Programming/Computer Architecture/OS/ML/Networks all feed into embedded), and key vocabulary.
+2026-05-23. **Session: ingest — INF2004 Embedded Systems Programming.** New domain `embedded-systems` (15th domain) added. Created 1 source index [[INF2004-embedded-systems-programming]], c-000053), 5 concept pages, and 1 area page. Address counter updated to 60. Coverage spans 11 lecture segments (W0–W10):
+- [[embedded-systems-fundamentals]] (c-000054) — ES definition (dedicated/sensor-actuator/real-time/limited-resources/µC-based), hard/soft/non real-time taxonomy, hardware taxonomy (µC/SoC/ASIC/µP/DSP/FPGA/GPU/NPU), edge-fog-cloud architecture (billions/millions/thousands scale), ES vs general-purpose SW comparison, build pipeline (C→compiler→.o→linker+.ld+.a→ELF→binary/.uf2), startup code (`crt0.s`: disable IRQ → copy data → zero BSS → init stack/heap → enable IRQ → call `main()`), cross-compilation vs native compilation, V-model SDLC for embedded (each left-side artefact paired with right-side test), three canonical failure case studies: Therac-25 (race condition / missing hardware interlocks / Heisenbug), Ariane 5 (64-bit float → 16-bit int overflow, `(float)H_O/65536.0`, reused code not re-validated), Toyota (spaghetti code, 11 000+ globals, stack overflow, no MISRA-C).
+- [[embedded-io-and-interrupts]] (c-000055) — Requirements writing ("shall" mandatory / "should" advisory), traceability (req→design→code→test), problematic requirement patterns (untraceable/untestable/imprecise/no-tolerance/too-complex/implementation-describing), NFRs as emergent properties (performance/safety/dependability/resources/constraints); IVT structure on ARM Cortex-M (address 0x00000000 = SP, 0x00000004 = Reset, 0x0000000C = HardFault, 0x0000004C = IRQ0), interrupt handling sequence (context push to stack → IVT lookup → ISR branch → clear flag → RETI → context pop), ISR rules (short/fast, clear flag, global variables only, no infinite loops, consider re-entrancy, mask unneeded interrupts), interrupt configuration 5-step process, edge vs level triggering, polling vs interrupts comparison (CPU utilisation/latency/power/complexity), timing constraints (polling: `2c ≤ c+p ≤ D ≤ T`; interrupt: `h+c ≤ D ≤ T`), UART/SPI/I2C comparison table, ADC resolution and SNR improvement via oversampling.
+- [[embedded-timers-and-rtos]] (c-000056) — Clock fundamentals (synchronous circuits, master clock, internal dividers, power vs frequency trade-off), RTC (32.768 kHz = 2¹⁵ Hz, 15 divide-by-two stages → 1 Hz, battery-backed), timer modes (count-down/up, one-shot/free-running/periodic, interrupt on endpoint), WDT (CPU reset when target reached, software must "kick" it periodically, essential for unattended systems), PWM (duty cycle = `(period − duty_count)/period × 100`, hardware counter runs independently of CPU); RTOS rationale (predictable timing, task scheduling, inter-task comms, fault tolerance), microkernel vs monolithic kernel, task lifecycle (Ready/Running/Blocked/Terminated), TCB (PC/SP/priority/state/scheduling info), context switch (save registers+PC+SP to stack → load next task), scheduling algorithms (Round Robin time-slicing, Pre-emptive Priority, RMS shorter-period→higher-priority, EDF nearest-deadline, LST least-slack); FSM (states/transitions/inputs, state diagram, state table, deterministic embedded control pattern).
+- [[embedded-testing-and-optimisation]] (c-000057) — Traceability chain (Req→HLD→LLD→Code→Test with example `R1: log temp every 5 min → D1.2.1: log_temp_data() → T1.3: run 15 min, expect 3 entries`), anti-patterns (gold plating, untested requirements), best practices (auto-generated IDs, V-model link, change impact tracing), cost-of-late-bug escalation (1× unit → 10× integration → 100× system → 1000× field), V-model test levels (unit/integration/system/acceptance), unit testing (one module at a time, white+black box, best for boundary bugs), white-box vs black-box comparison table, coverage strategies (boundary/exceptional/justify), integration testing (interface-focused, trace to HLD, all boundary values at each interface), system testing (real hardware, requirements-driven, performance/safety/off-nominal), 10-risk escalation list (unit fail → peer review → integration fail → acceptance fail → field report → escalation → emergency patch → public exposure → legal → catastrophic); power optimisation (P=V×I, P_total=P_dynamic+P_static, clock/voltage scaling, interrupt over polling, low-power coding practices: unsigned types/pointers/static-const/no-float/countdown-for/short-ISRs), compiler flags -O0 to -O3/-Os, C techniques (right types/register-calling/hardware-loops/asm-inline/CSE elimination/loop-unrolling/vendor-libs), memory techniques (Thumb ISA, short-int over int, cache-friendly data structures).
+- [[embedded-sensor-fusion-and-edge]] (c-000058) — Sensor definition (stimulus→transducer→electrical), physical sensing principles (capacitance/resistance/inductance/piezo/Seebeck/light), sensor system pipeline (sensor→signal conditioning→ADC→µC→actuator), signal conditioning 5-step process (filter/zero/scale/linearise/convert), preprocessing table (past→smoothing EMA/MA, present→filtering FIR/IIR, future→prediction Kalman), Kalman filter (Predict→Measure→Correct→Repeat, optimal for linear+Gaussian), why filtering is insufficient (cannot fix bias/drift/missing info), complementary filter formula (`output = α×fast + (1−α)×slow`), sensor fusion taxonomy by abstraction (data/feature/decision level), by centralisation (centralised/distributed/decentralised-hybrid), by competition (competitive-redundancy/complementary/coordinated), advantages (robustness/coverage/confidence/resolution); actuators (hardware that converts command → physical change, types: electrical/hydraulic/pneumatic, servo = negative feedback for position control); edge-fog-cloud architecture table, edge computing definition (NIST: computation at network edge for cloud downstream + IoT upstream), characteristics→benefits mapping, TinyML (on-device ML inference, low power, small model, quantisation/pruning/knowledge-distillation/efficient-architectures, frameworks: TFLite for MCUs/CMSIS-NN/Edge-Impulse/uTensor, applications: gesture recognition/keyword spotting/predictive maintenance).
+Area page: [[embedded-systems]] (c-000059) with Pico platform spec table, cross-domain connections diagram (C Programming/Computer Architecture/OS/ML/Networks all feed into embedded), and key vocabulary.
 
-2026-05-23. **Session: ingest — INF2001 Introduction to Software Engineering.** Domain `software-engineering` extended (+4 pages → 13 total). Created 1 source index [[INF2001-intro-software-engineering]]], c-000048) and 4 concept pages. Most INF2001 content (Requirements Engineering, Software Design, Architectural Patterns, GoF Design Patterns, Testing) was already covered by ICT2113, ICT2112, and autoresearch ingests; new pages focus on genuinely novel topics:
--[[sdlc-models]]] (c-000049) — full SDLC lifecycle models comparison: Waterfall (1970, Royce, sequential/BDUF, good for stable requirements), Rapid Prototyping (throwaway prototype before spec, same single-delivery flaw), Spiral (Boehm, 4-phase iterations, radius = accumulated cost, risk analysis every cycle, good for high-risk large systems), RUP (2003, UML/component-based, 4 business phases Inception/Elaboration/Construction/Transition, adaptable framework, good for medium/large), Agile (Manifesto 2001, timeboxed sprints, descoping not deferred features, fixed time not fixed features); full comparison table across 5 dimensions.
--[[uml-modelling]]] (c-000050) — all 5 UML diagrams in a single page with diagram progression (Use Case → Activity → Class → Sequence → Component → Architecture): Use Case (actors/goals/system boundary, <<include>> mandatory reuse, <<extend>> optional conditional, full description template); Activity (start/end nodes, rounded rectangles, diamonds, fork/join bars, branch/merge rules); Class (visibility -, #, + symbols, noun extraction method, class confirmation criteria: remembrance/services/multiple attributes, OOP principles in diagram form); Sequence (participants/lifelines, solid call arrow/dashed return, activation boxes, opt/alt/loop/ref frames, creation new/destruction ×); Component (components as higher-level than classes, lollipop = provided interface, socket = required interface, <<delegate>>, ports).
--[[software-project-management]]] (c-000051) — WBS (100% coverage rule, mutually exclusive, outcomes-based, max 6 sub-tasks, decompose until 2–20 day leaf tasks, forgotten task checklist), Gantt charts, Cone of Uncertainty (4× range at requirements → 1.5× at end of analysis), software size estimation (LOC: language-dependent, small fraction of total effort; FP: language-independent, from requirements; UCP: use case diagram weights actors and use cases).
--[[software-configuration-management]]] (c-000052) — 4 SCM pillars (Change Control, Version Management, System Building, Release Management); Change Control process (CR → CCB evaluation → ECO → check-out → implement → check-in → baseline); Version terminology (version/revision/variant/repository/workspace/check-out/in/branching/merging); Git workflow diagram (workspace → index → local repo → remote repo, key commands); CI/CD — Continuous Integration (Booch 1994, Fowler: commit daily, automated build+test per commit, fix broken build immediately) vs Continuous Delivery (automates release process, software releasable at any time); CI/CD pipeline stages.
+2026-05-23. **Session: ingest — INF2001 Introduction to Software Engineering.** Domain `software-engineering` extended (+4 pages → 13 total). Created 1 source index [[INF2001-intro-software-engineering]], c-000048) and 4 concept pages. Most INF2001 content (Requirements Engineering, Software Design, Architectural Patterns, GoF Design Patterns, Testing) was already covered by ICT2113, ICT2112, and autoresearch ingests; new pages focus on genuinely novel topics:
+- [[sdlc-models]] (c-000049) — full SDLC lifecycle models comparison: Waterfall (1970, Royce, sequential/BDUF, good for stable requirements), Rapid Prototyping (throwaway prototype before spec, same single-delivery flaw), Spiral (Boehm, 4-phase iterations, radius = accumulated cost, risk analysis every cycle, good for high-risk large systems), RUP (2003, UML/component-based, 4 business phases Inception/Elaboration/Construction/Transition, adaptable framework, good for medium/large), Agile (Manifesto 2001, timeboxed sprints, descoping not deferred features, fixed time not fixed features); full comparison table across 5 dimensions.
+- [[uml-modelling]] (c-000050) — all 5 UML diagrams in a single page with diagram progression (Use Case → Activity → Class → Sequence → Component → Architecture): Use Case (actors/goals/system boundary, <<include>> mandatory reuse, <<extend>> optional conditional, full description template); Activity (start/end nodes, rounded rectangles, diamonds, fork/join bars, branch/merge rules); Class (visibility -, #, + symbols, noun extraction method, class confirmation criteria: remembrance/services/multiple attributes, OOP principles in diagram form); Sequence (participants/lifelines, solid call arrow/dashed return, activation boxes, opt/alt/loop/ref frames, creation new/destruction ×); Component (components as higher-level than classes, lollipop = provided interface, socket = required interface, <<delegate>>, ports).
+- [[software-project-management]] (c-000051) — WBS (100% coverage rule, mutually exclusive, outcomes-based, max 6 sub-tasks, decompose until 2–20 day leaf tasks, forgotten task checklist), Gantt charts, Cone of Uncertainty (4× range at requirements → 1.5× at end of analysis), software size estimation (LOC: language-dependent, small fraction of total effort; FP: language-independent, from requirements; UCP: use case diagram weights actors and use cases).
+- [[software-configuration-management]] (c-000052) — 4 SCM pillars (Change Control, Version Management, System Building, Release Management); Change Control process (CR → CCB evaluation → ECO → check-out → implement → check-in → baseline); Version terminology (version/revision/variant/repository/workspace/check-out/in/branching/merging); Git workflow diagram (workspace → index → local repo → remote repo, key commands); CI/CD — Continuous Integration (Booch 1994, Fowler: commit daily, automated build+test per commit, fix broken build immediately) vs Continuous Delivery (automates release process, software releasable at any time); CI/CD pipeline stages.
 
-2026-05-23. **Session: ingest — INF1002 Programming Fundamentals.** New domain `programming-fundamentals` (14th domain) added. Created 1 source index [[INF1002-programming-fundamentals]]], c-000041), 5 concept pages, and 1 area page. Concept pages:
--[[python-fundamentals]]] (c-000042) — Variables, dynamic typing, scalar types (int/float/bool/str/None), type casting, arithmetic operators, console I/O (`input()`/`print()`), f-string format specifiers (align, width, precision), control flow (if/elif/else, match-case Python 3.10+, while, for, range), break/continue/pass, PEP 8 conventions.
--[[python-data-structures-and-io]]] (c-000043) — Strings (immutable, slicing `s[start:end:step]`, 10 common methods), Lists (mutable, append/insert/remove/del/pop, deep vs shallow copy via `copy.deepcopy`), Tuples (immutable, parentheses, trailing comma for single-element), Dictionaries (key-value, immutable keys, .keys()/.values()/.items()), list comprehensions `[expr for x in iterable if cond]`, file I/O (open modes r/w/a/r+/w+/b, read/readline/readlines, write/writelines, `with` context manager — auto-close + exception safety).
--[[python-functions-and-modules]]] (c-000044) — Functions (def, docstrings, positional/keyword/default args, `*args` tuple, `**kwargs` dict), LEGB scope resolution (Local/Enclosing/Global/Built-in), `global` and `nonlocal` keywords, modules and packages (`import`, `from import`, stdlib highlights), HOFs — `sorted(key=)`, `map()`, `filter()`, `reduce()` from functools — all return lazy iterators, lambda expressions (`lambda arg: expr`, auto-return, single statement only), recursion (base case + decomposition + composition pattern, factorial, Fibonacci, recursion vs iteration tradeoffs, Python default limit 1000).
--[[c-programming-fundamentals]]] (c-000045) — C history (BCPL→B→C, Ritchie 1972, Unix rewrite), C vs Python comparison table (compiled/static/manual vs interpreted/dynamic/GC), compilation pipeline (preprocessor→compiler→assembler→linker→loader), `#include` / `#define`, data types + format specifiers (int `%d`, float `%f`, char `%c`, double `%lf`), printf format flags (- left-align, + sign, 0 zero-pad, width, .precision), scanf with `&` address-of, control flow (if-else, switch-case with break, for, while, do-while), function prototypes, call-by-value, scope (file/block), arrays (0-indexed, no bounds check, 2D, passing to functions), strings as null-terminated `char[]`, string library (`strlen/strcpy/strcmp/strcat/sprintf`) and `<stdlib.h>` conversions (`atoi/atol/atof`).
--[[c-pointers-memory-and-data-structures]]] (c-000046) — Pointer declaration (`int *ptr`), `&` address-of and `*` dereference, NULL pointer, pointer arithmetic (increments by sizeof type), arrays-pointers equivalence (`arr[i]` ≡ `*(arr+i)`), constant vs variable pointers, pointers-to-pointers (`int **`), call-by-reference pattern (pass `&var`, receive `int *ptr`, modify via `*ptr`), dynamic memory (`malloc` uninitialised / `calloc` zeroed / `realloc` / `free`, always check NULL, memory leaks), structs (dot `.` for value, arrow `->` for pointer), `typedef struct { … } TypeName`, linked lists (self-referential `struct node_struct`, head pointer, search/insert-at-head/delete/traversal/free-all), file I/O in C (`FILE *`, `fopen`/`fclose`, `fprintf`/`fscanf`/`fgets`/`fputs`, `fread`/`fwrite` for binary, `fseek`/`ftell`/`rewind` for random access), C memory layout diagram (text/data/BSS/heap↑/↓stack).
-Area page:[[programming-fundamentals]]] (c-000047). Key cross-domain connections: linked lists and recursion extend to[[data-structures-fundamentals]]]; C pointers and memory layout underpin[[memory-and-virtual-memory]]]; the compilation pipeline connects to[[assembly-programming-msp430]]]; Python HOFs and functional style feed into data science and ML scripts.
+2026-05-23. **Session: ingest — INF1002 Programming Fundamentals.** New domain `programming-fundamentals` (14th domain) added. Created 1 source index [[INF1002-programming-fundamentals]], c-000041), 5 concept pages, and 1 area page. Concept pages:
+- [[python-fundamentals]] (c-000042) — Variables, dynamic typing, scalar types (int/float/bool/str/None), type casting, arithmetic operators, console I/O (`input()`/`print()`), f-string format specifiers (align, width, precision), control flow (if/elif/else, match-case Python 3.10+, while, for, range), break/continue/pass, PEP 8 conventions.
+- [[python-data-structures-and-io]] (c-000043) — Strings (immutable, slicing `s[start:end:step]`, 10 common methods), Lists (mutable, append/insert/remove/del/pop, deep vs shallow copy via `copy.deepcopy`), Tuples (immutable, parentheses, trailing comma for single-element), Dictionaries (key-value, immutable keys, .keys()/.values()/.items()), list comprehensions `[expr for x in iterable if cond]`, file I/O (open modes r/w/a/r+/w+/b, read/readline/readlines, write/writelines, `with` context manager — auto-close + exception safety).
+- [[python-functions-and-modules]] (c-000044) — Functions (def, docstrings, positional/keyword/default args, `*args` tuple, `**kwargs` dict), LEGB scope resolution (Local/Enclosing/Global/Built-in), `global` and `nonlocal` keywords, modules and packages (`import`, `from import`, stdlib highlights), HOFs — `sorted(key=)`, `map()`, `filter()`, `reduce()` from functools — all return lazy iterators, lambda expressions (`lambda arg: expr`, auto-return, single statement only), recursion (base case + decomposition + composition pattern, factorial, Fibonacci, recursion vs iteration tradeoffs, Python default limit 1000).
+- [[c-programming-fundamentals]] (c-000045) — C history (BCPL→B→C, Ritchie 1972, Unix rewrite), C vs Python comparison table (compiled/static/manual vs interpreted/dynamic/GC), compilation pipeline (preprocessor→compiler→assembler→linker→loader), `#include` / `#define`, data types + format specifiers (int `%d`, float `%f`, char `%c`, double `%lf`), printf format flags (- left-align, + sign, 0 zero-pad, width, .precision), scanf with `&` address-of, control flow (if-else, switch-case with break, for, while, do-while), function prototypes, call-by-value, scope (file/block), arrays (0-indexed, no bounds check, 2D, passing to functions), strings as null-terminated `char[]`, string library (`strlen/strcpy/strcmp/strcat/sprintf`) and `<stdlib.h>` conversions (`atoi/atol/atof`).
+- [[c-pointers-memory-and-data-structures]] (c-000046) — Pointer declaration (`int *ptr`), `&` address-of and `*` dereference, NULL pointer, pointer arithmetic (increments by sizeof type), arrays-pointers equivalence (`arr[i]` ≡ `*(arr+i)`), constant vs variable pointers, pointers-to-pointers (`int **`), call-by-reference pattern (pass `&var`, receive `int *ptr`, modify via `*ptr`), dynamic memory (`malloc` uninitialised / `calloc` zeroed / `realloc` / `free`, always check NULL, memory leaks), structs (dot `.` for value, arrow `->` for pointer), `typedef struct { … } TypeName`, linked lists (self-referential `struct node_struct`, head pointer, search/insert-at-head/delete/traversal/free-all), file I/O in C (`FILE *`, `fopen`/`fclose`, `fprintf`/`fscanf`/`fgets`/`fputs`, `fread`/`fwrite` for binary, `fseek`/`ftell`/`rewind` for random access), C memory layout diagram (text/data/BSS/heap↑/↓stack).
+Area page: [[programming-fundamentals]] (c-000047). Key cross-domain connections: linked lists and recursion extend to [[data-structures-fundamentals]]; C pointers and memory layout underpin [[memory-and-virtual-memory]]; the compilation pipeline connects to [[assembly-programming-msp430]]; Python HOFs and functional style feed into data science and ML scripts.
 
-2026-05-22. **Session: Learnix (ICT2114 ITP) — CTk teardown bug fix + file refactor.** Fixed `invalid command name` Tcl errors in CustomTkinter 5.2.2 (`check_dpi_scaling`, `update`, `<lambda>`). Root cause: CTk registers internal `after` timers that fire against destroyed widgets. Three-layer fix: (1) use `quit()` not `destroy()` inside mainloop callbacks so the loop exits cleanly; (2) cancel all pending `after` IDs via `tk.call("after", "info")` before calling `destroy()`; (3) override Tcl `bgerror` to silently drop "invalid command name" / "application has been destroyed" noise from background-thread race conditions. Also refactored `src/auth_ui.py` → `src/ui/auth_ui.py`, `src/chat_ui.py` → `src/ui/chat_ui.py`, `src/auth_db.py` → `src/db/auth_db.py`; key lessons: `Path(__file__).resolve().parent` must become `.parent.parent` after moving into a subdirectory, and `load_dotenv(...)` paths need the same update. Created[[customtkinter-window-lifecycle]]] and[[customtkinter-after-teardown]]].
+2026-05-22. **Session: Learnix (ICT2114 ITP) — CTk teardown bug fix + file refactor.** Fixed `invalid command name` Tcl errors in CustomTkinter 5.2.2 (`check_dpi_scaling`, `update`, `<lambda>`). Root cause: CTk registers internal `after` timers that fire against destroyed widgets. Three-layer fix: (1) use `quit()` not `destroy()` inside mainloop callbacks so the loop exits cleanly; (2) cancel all pending `after` IDs via `tk.call("after", "info")` before calling `destroy()`; (3) override Tcl `bgerror` to silently drop "invalid command name" / "application has been destroyed" noise from background-thread race conditions. Also refactored `src/auth_ui.py` → `src/ui/auth_ui.py`, `src/chat_ui.py` → `src/ui/chat_ui.py`, `src/auth_db.py` → `src/db/auth_db.py`; key lessons: `Path(__file__).resolve().parent` must become `.parent.parent` after moving into a subdirectory, and `load_dotenv(...)` paths need the same update. Created [[customtkinter-window-lifecycle]] and [[customtkinter-after-teardown]].
 
-2026-05-22. **Session: ingest — INF1006 Computer Networks.** New domain `computer-networks` (13th domain) added to the vault. Created 1 source index [[INF1006-computer-networks]]], c-000032), 7 concept pages, and 1 area page. Concept pages:
--[[tcp-ip-network-model]]] (c-000033) — 5-layer TCP/IP vs OSI 7-layer, PDU terms (segment/packet/frame), address hierarchy (port/IP/MAC), packet switching, LAN vs WAN.
--[[data-link-layer-ethernet]]] (c-000034) — CSMA/CD with BEB (minimum frame 64 B, t_frame ≥ 2×t_prop), MAC addresses (48-bit, OUI), Ethernet frame structure (Preamble→SFD→DA→SA→Type→Data→FCS), switch self-learning + frame forwarding, STP (Root Bridge, Root Port, Designated Port, Blocking).
--[[ip-addressing]]] (c-000035) — IPv4 header fields, classful A–E, CIDR prefix notation, subnetting + VLSM (hosts = 2^n − 2), longest prefix match, fragmentation (Identification/DF/MF/Offset), IPv6 128-bit + :: abbreviation, migration (dual stack, 6to4 tunnelling, NAT64).
--[[network-layer-protocols]]] (c-000036) — IGP vs EGP taxonomy, OSPF (link-state, 3 phases: Neighbour Discovery/Topology Exchange/Route Calculation, LSA freshness rules, Dijkstra), BGP (path-vector, AS paths), ICMP (echo/traceroute TTL trick), ARP (broadcast request → unicast reply → ARP table).
--[[transport-layer-tcp-udp]]] (c-000037) — TCP vs UDP comparison, TCP segment fields, 3-way handshake (SYN/SYNACK/ACK), flow control (rwnd), reliable transfer (seq numbers, cumulative ACK, fast retransmit on 3 dup ACKs), RTT estimation (EWMA α=0.875), congestion control (slow start exponential → CA linear, timeout resets cwnd to 1, 3 dup ACKs sets cwnd=ssthresh+3), GBN/SR efficiency formulae.
--[[wireless-and-iot]]] (c-000038) — CSMA/CA vs CSMA/CD, hidden terminal problem, RTS/CTS, 802.11 standards table (b/a/g/n/ac/ah), LPWAN comparison (NB-IoT/LTE-M/LoRaWAN/Wi-Fi HaLow — range/data rate/spectrum), MQTT (pub-sub, broker, QoS 0/1/2, ports 1883/8883).
--[[application-layer-dhcp-dns]]] (c-000039) — DHCP DORA (Discover/Offer/Request/ACK), key fields (CIAddr/YIAddr/SIAddr/CHAddr/broadcast flag), DNS hierarchy (root → TLD → authoritative), recursive resolution 6-step process, record types (A/AAAA/CNAME/MX/NS/PTR).
-Area page:[[computer-networks]]] (c-000040). Address counter updated to 41. Key cross-domain connections: OSPF uses Dijkstra ([[graph-algorithms]]]); sockets bridge OS processes to TCP ports ([[os-processes-and-threads]]]); DNS/HTTP underpin the web stack ([[web-fundamentals]]]).
+2026-05-22. **Session: ingest — INF1006 Computer Networks.** New domain `computer-networks` (13th domain) added to the vault. Created 1 source index [[INF1006-computer-networks]], c-000032), 7 concept pages, and 1 area page. Concept pages:
+- [[tcp-ip-network-model]] (c-000033) — 5-layer TCP/IP vs OSI 7-layer, PDU terms (segment/packet/frame), address hierarchy (port/IP/MAC), packet switching, LAN vs WAN.
+- [[data-link-layer-ethernet]] (c-000034) — CSMA/CD with BEB (minimum frame 64 B, t_frame ≥ 2×t_prop), MAC addresses (48-bit, OUI), Ethernet frame structure (Preamble→SFD→DA→SA→Type→Data→FCS), switch self-learning + frame forwarding, STP (Root Bridge, Root Port, Designated Port, Blocking).
+- [[ip-addressing]] (c-000035) — IPv4 header fields, classful A–E, CIDR prefix notation, subnetting + VLSM (hosts = 2^n − 2), longest prefix match, fragmentation (Identification/DF/MF/Offset), IPv6 128-bit + :: abbreviation, migration (dual stack, 6to4 tunnelling, NAT64).
+- [[network-layer-protocols]] (c-000036) — IGP vs EGP taxonomy, OSPF (link-state, 3 phases: Neighbour Discovery/Topology Exchange/Route Calculation, LSA freshness rules, Dijkstra), BGP (path-vector, AS paths), ICMP (echo/traceroute TTL trick), ARP (broadcast request → unicast reply → ARP table).
+- [[transport-layer-tcp-udp]] (c-000037) — TCP vs UDP comparison, TCP segment fields, 3-way handshake (SYN/SYNACK/ACK), flow control (rwnd), reliable transfer (seq numbers, cumulative ACK, fast retransmit on 3 dup ACKs), RTT estimation (EWMA α=0.875), congestion control (slow start exponential → CA linear, timeout resets cwnd to 1, 3 dup ACKs sets cwnd=ssthresh+3), GBN/SR efficiency formulae.
+- [[wireless-and-iot]] (c-000038) — CSMA/CA vs CSMA/CD, hidden terminal problem, RTS/CTS, 802.11 standards table (b/a/g/n/ac/ah), LPWAN comparison (NB-IoT/LTE-M/LoRaWAN/Wi-Fi HaLow — range/data rate/spectrum), MQTT (pub-sub, broker, QoS 0/1/2, ports 1883/8883).
+- [[application-layer-dhcp-dns]] (c-000039) — DHCP DORA (Discover/Offer/Request/ACK), key fields (CIAddr/YIAddr/SIAddr/CHAddr/broadcast flag), DNS hierarchy (root → TLD → authoritative), recursive resolution 6-step process, record types (A/AAAA/CNAME/MX/NS/PTR).
+Area page: [[computer-networks]] (c-000040). Address counter updated to 41. Key cross-domain connections: OSPF uses Dijkstra ([[graph-algorithms]]); sockets bridge OS processes to TCP ports ([[os-processes-and-threads]]); DNS/HTTP underpin the web stack ([[web-fundamentals]]).
 
-2026-05-21. **Session: (1) autoresearch — Software Testing.** New domain added to vault. Created 3 concept pages:[[software-testing-fundamentals]]] (ISTQB 7 principles, 4 testing levels, Testing Pyramid, static/dynamic, black/white box, regression);[[test-driven-development]]] (Red-Green-Refactor cycle, Arrange-Act-Assert, BDD/Gherkin/Given-When-Then, Three Amigos, TDD vs BDD comparison);[[test-design-techniques]]] (Equivalence Partitioning, Boundary Value Analysis, Statement/Branch/Path coverage, mutation testing, coverage targets). 2 source pages:[[istqb-ctfl-v4]]] (CTFL v4.0, 2024),[[fowler-practical-test-pyramid]]] (Practical Test Pyramid, martinfowler.com). Synthesis: [[research-software-testing]]. Key connections to existing wiki: TDD enforces DIP → maps to[[solid-and-design-patterns]]]; BDD specs are executable requirements → maps to[[requirements-engineering]]]; DAST = dynamic security testing → maps to[[web-security-ssdlc-bridge]]]; shift-left aligns with Sprint cadence → maps to[[scrum-framework]]]. **(2) wiki-lint.** 117 pages scanned, 28 issues found. 5 auto-fixed: examples/_index.md (missing lab3 entry), concepts/_index.md (count 58→56, SSD 7→6), sources/_index.md (security-by-design-principles cross-ref), created[[agile-project-management]]], updated[[wiki-education/areas/_index]]]. Key outstanding issues: DragonScale counter drift (counter=3, max observed=c-000031 → run `--rebuild` in WSL); dead manifest entry (DragonScale Memory.md); 18 address-map frontmatter mismatches; mass `status:`/`created:` backfill needed. Report:[[lint-report-2026-05-21]]].
+2026-05-21. **Session: (1) autoresearch — Software Testing.** New domain added to vault. Created 3 concept pages: [[software-testing-fundamentals]] (ISTQB 7 principles, 4 testing levels, Testing Pyramid, static/dynamic, black/white box, regression); [[test-driven-development]] (Red-Green-Refactor cycle, Arrange-Act-Assert, BDD/Gherkin/Given-When-Then, Three Amigos, TDD vs BDD comparison); [[test-design-techniques]] (Equivalence Partitioning, Boundary Value Analysis, Statement/Branch/Path coverage, mutation testing, coverage targets). 2 source pages: [[istqb-ctfl-v4]] (CTFL v4.0, 2024), [[fowler-practical-test-pyramid]] (Practical Test Pyramid, martinfowler.com). Synthesis: [[research-software-testing]]. Key connections to existing wiki: TDD enforces DIP → maps to [[solid-and-design-patterns]]; BDD specs are executable requirements → maps to [[requirements-engineering]]; DAST = dynamic security testing → maps to [[web-security-ssdlc-bridge]]; shift-left aligns with Sprint cadence → maps to [[scrum-framework]]. **(2) wiki-lint.** 117 pages scanned, 28 issues found. 5 auto-fixed: examples/_index.md (missing lab3 entry), concepts/_index.md (count 58→56, SSD 7→6), sources/_index.md (security-by-design-principles cross-ref), created [[agile-project-management]], updated [[wiki-education/areas/_index]]. Key outstanding issues: DragonScale counter drift (counter=3, max observed=c-000031 → run `--rebuild` in WSL); dead manifest entry (DragonScale Memory.md); 18 address-map frontmatter mismatches; mass `status:`/`created:` backfill needed. Report: [[lint-report-2026-05-21]].
 
-2026-05-19. Session: (1) PSM I Cheatsheet (ambaena GitHub) ingested — Agile Manifesto 4 categories, invalid Sprint types, Scaled Scrum rules, Daily Scrum role clarity, exam strategy (two-computer open-book), full 20-term glossary; updated scrum-framework concept page with invalid Sprint types + Scaled Scrum section. (2) Scrum Master Exam 80-question YouTube transcript ingested — created study notes with waterfall vs Scrum comparison, empiricism precision, formal inspection events, servant leadership distinction, self-managing team rules, PB/Sprint Backlog ownership, DoD rules, velocity myth, burn-down interpretation, retro vs review distinction, 40-row quick-reference table. Fixed three stale _index.md files (learning, concepts, sources). (2) Scrum Open Assessment quiz bank ingested (29/30, 96.7%). (3) 2020 Scrum Guide ingested — new domain agile-project-management added to vault. Created source index and full concept page covering Scrum theory (empiricism + lean, three pillars), five values (CFORC), three accountabilities (Developers/PO/SM), five events with timeboxes, three artifacts with commitments (Product Goal/Sprint Goal/Definition of Done). (2) ICT2216 Lecture 4 — Secure Software Design ingested. Created[[security-by-design-principles]]]: Gary McGraw's 50% finding (half of all security problems are design *flaws*, not bugs), the Banana Token smart contract hack as a real-world design-level failure, all 10 OWASP Security by Design Principles with code snippets and worked examples, and Security Architecture (physical vs. logical views).
+2026-05-19. Session: (1) PSM I Cheatsheet (ambaena GitHub) ingested — Agile Manifesto 4 categories, invalid Sprint types, Scaled Scrum rules, Daily Scrum role clarity, exam strategy (two-computer open-book), full 20-term glossary; updated scrum-framework concept page with invalid Sprint types + Scaled Scrum section. (2) Scrum Master Exam 80-question YouTube transcript ingested — created study notes with waterfall vs Scrum comparison, empiricism precision, formal inspection events, servant leadership distinction, self-managing team rules, PB/Sprint Backlog ownership, DoD rules, velocity myth, burn-down interpretation, retro vs review distinction, 40-row quick-reference table. Fixed three stale _index.md files (learning, concepts, sources). (2) Scrum Open Assessment quiz bank ingested (29/30, 96.7%). (3) 2020 Scrum Guide ingested — new domain agile-project-management added to vault. Created source index and full concept page covering Scrum theory (empiricism + lean, three pillars), five values (CFORC), three accountabilities (Developers/PO/SM), five events with timeboxes, three artifacts with commitments (Product Goal/Sprint Goal/Definition of Done). (2) ICT2216 Lecture 4 — Secure Software Design ingested. Created [[security-by-design-principles]]: Gary McGraw's 50% finding (half of all security problems are design *flaws*, not bugs), the Banana Token smart contract hack as a real-world design-level failure, all 10 OWASP Security by Design Principles with code snippets and worked examples, and Security Architecture (physical vs. logical views).
 
 2026-05-16. Session: ICT2216 Lab 3 — Microsoft Threat Modeling Tool ingested. Created resource page for the tool (4-step workflow, DFD stencils, threat status system) and lab example page (5 sequential steps, sample DFD, STRIDE project checklist).
 
@@ -1834,22 +1834,22 @@ Area page:[[computer-networks]]] (c-000040). Address counter updated to 41. Key 
 ## Active Threads
 
 - ICT2216 Lab 2 Steps 5–7 (browser UI / artifact exploration) — user to complete independently
-- ✓ Resolved:[[ict1012-operating-systems-study-notes]]] — exam-prep summary for ICT1012
-- ✓ Resolved:[[inf2003-database-systems-study-notes]]] — exam-prep summary for INF2003
-- ✓ Resolved:[[inf1008-data-structures-algorithms-study-notes]]] — exam-prep summary for INF1008
-- ✓ Resolved:[[inf1005-web-systems-study-notes]]] — exam-prep summary for INF1005
-- ✓ Resolved:[[maths-to-ml-bridge]]] — matrix multiplication as forward pass; OLS vs gradient descent; SVD→PCA; Gaussian NB; Z-score scaling
-- ✓ Resolved:[[web-security-ssdlc-bridge]]] — SQLi/XSS/CSRF → OWASP 2025 → ASVS chapter → STRIDE threat mapping
-- ✓ Resolved:[[ict1011-ict1012-architecture-bridge]]] — hardware handover: paging (ICT1011) → TLB/demand paging/replacement/thrashing (ICT1012)
-- ✓ Resolved:[[rest-api-cross-stack]]] — Retrofit → OkHttp → Express → res.json() full HTTP lifecycle with coroutine integration
-- ✓ Resolved:[[dip-hilt-dependency-injection]]] — DIP → Hilt mapping written
-- ✓ Resolved:[[data-mapper-repository-room-retrofit]]] — Data Mapper → Repository/Room/Retrofit mapping written
-- ✓ Resolved:[[re-elicitation-cia-aaa-security-requirements]]] — McCall Integrity ↔ CIA+AAA; RE lifecycle ↔ SSDLC requirements phases; BCIC applied to security requirements
-- ✓ Resolved:[[re-elicitation-hci-needfinding]]] — Needfinding methods ↔ RE elicitation; HTA/TDH → use cases → SRS; personas → stakeholder profiles; pain points → BCIC Interpret → hidden requirements
+- ✓ Resolved: [[ict1012-operating-systems-study-notes]] — exam-prep summary for ICT1012
+- ✓ Resolved: [[inf2003-database-systems-study-notes]] — exam-prep summary for INF2003
+- ✓ Resolved: [[inf1008-data-structures-algorithms-study-notes]] — exam-prep summary for INF1008
+- ✓ Resolved: [[inf1005-web-systems-study-notes]] — exam-prep summary for INF1005
+- ✓ Resolved: [[maths-to-ml-bridge]] — matrix multiplication as forward pass; OLS vs gradient descent; SVD→PCA; Gaussian NB; Z-score scaling
+- ✓ Resolved: [[web-security-ssdlc-bridge]] — SQLi/XSS/CSRF → OWASP 2025 → ASVS chapter → STRIDE threat mapping
+- ✓ Resolved: [[ict1011-ict1012-architecture-bridge]] — hardware handover: paging (ICT1011) → TLB/demand paging/replacement/thrashing (ICT1012)
+- ✓ Resolved: [[rest-api-cross-stack]] — Retrofit → OkHttp → Express → res.json() full HTTP lifecycle with coroutine integration
+- ✓ Resolved: [[dip-hilt-dependency-injection]] — DIP → Hilt mapping written
+- ✓ Resolved: [[data-mapper-repository-room-retrofit]] — Data Mapper → Repository/Room/Retrofit mapping written
+- ✓ Resolved: [[re-elicitation-cia-aaa-security-requirements]] — McCall Integrity ↔ CIA+AAA; RE lifecycle ↔ SSDLC requirements phases; BCIC applied to security requirements
+- ✓ Resolved: [[re-elicitation-hci-needfinding]] — Needfinding methods ↔ RE elicitation; HTA/TDH → use cases → SRS; personas → stakeholder profiles; pain points → BCIC Interpret → hidden requirements
 
 
 ## Session 2026-11-17 (ICT3112 Assignment 2 benchmarks)
-Ran all 18 benchmarks in `benchmarks/level1-3` and rewrote `docs/report.md` (old six-benchmark version kept as `report_old_6benchmarks.md`). Result: level 1 8/8 proved but 4 contracts encode the seeded bug (b3, b5, b7, b8); level 2 5/6 (m2 incomplete); level 3 0/4 (L1, L2, L3 budget exhausted; L4 Annotator hit the 600 s timeout). Fixed `config.yaml` (`--max-turns 3` plus `--disallowed-tools`) and `frama_c.py` (non-zero exit is always a parse error). m2, L3 and m3 are first-pass results from before the fix. Timeout now configurable (1800 s) and L2/L4 re-run: no level 3 program proved within 10 iterations (L1 8, L2 109, L3 18, L4 5 goals open). `docs/report.md` and the .docx were rebuilt from the final runs only (6 pages). See[[claude-cli-tool-use-and-frama-c-zero-goals]]].
+Ran all 18 benchmarks in `benchmarks/level1-3` and rewrote `docs/report.md` (old six-benchmark version kept as `report_old_6benchmarks.md`). Result: level 1 8/8 proved but 4 contracts encode the seeded bug (b3, b5, b7, b8); level 2 5/6 (m2 incomplete); level 3 0/4 (L1, L2, L3 budget exhausted; L4 Annotator hit the 600 s timeout). Fixed `config.yaml` (`--max-turns 3` plus `--disallowed-tools`) and `frama_c.py` (non-zero exit is always a parse error). m2, L3 and m3 are first-pass results from before the fix. Timeout now configurable (1800 s) and L2/L4 re-run: no level 3 program proved within 10 iterations (L1 8, L2 109, L3 18, L4 5 goals open). `docs/report.md` and the .docx were rebuilt from the final runs only (6 pages). See [[claude-cli-tool-use-and-frama-c-zero-goals]].
 
 ## Latest: ICT3112 A2 report (2026-11-23)
-Report reworked against the rubric: Table 3 (18 code defects fixed by the Repair agent), Table 4 (fix_contract changes; m4 and L2 weakened), Table 5 (unproved causes). 146 of 177 unproved goals come from WP not defining sum/numof lambdas, see[[frama-c-wp-sum-numof-lambda-unsupported]]].
+Report reworked against the rubric: Table 3 (18 code defects fixed by the Repair agent), Table 4 (fix_contract changes; m4 and L2 weakened), Table 5 (unproved causes). 146 of 177 unproved goals come from WP not defining sum/numof lambdas, see [[frama-c-wp-sum-numof-lambda-unsupported]].

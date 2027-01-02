@@ -25,11 +25,11 @@ Students who take the SIT maths modules (INF1003/INF1004) before machine learnin
 
 ### Weight matrices and the forward pass
 
-A neural network layer is, at its most fundamental, a matrix-vector multiplication followed by a non-linear activation function. From[[neural-networks-linear-models|Neural Networks & Linear Models]]]:
+A neural network layer is, at its most fundamental, a matrix-vector multiplication followed by a non-linear activation function. From [[neural-networks-linear-models|Neural Networks & Linear Models]]:
 
 $$z = W^T x + b \qquad a = \sigma(z)$$
 
-Here W is the weight matrix, x is the input vector, and b is the bias vector — all concepts defined in full in[[linear-algebra-matrices|Linear Algebra & Matrices]]]. The dot product $W^T x$ is exactly the matrix multiplication rule:
+Here W is the weight matrix, x is the input vector, and b is the bias vector — all concepts defined in full in [[linear-algebra-matrices|Linear Algebra & Matrices]]. The dot product $W^T x$ is exactly the matrix multiplication rule:
 
 $$(AB)_{ij} = \sum_k a_{ik} b_{kj}$$
 
@@ -54,11 +54,11 @@ is the exact, closed-form alternative to gradient descent for linear regression.
 This is the most direct and underappreciated connection in the curriculum.
 
 ### PCA via eigendecomposition
-[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]] presents PCA as finding the eigenvectors of the covariance matrix:
+[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]] presents PCA as finding the eigenvectors of the covariance matrix:
 
 $$C = \frac{1}{m} X_{scaled}^T X_{scaled} \qquad CW = \lambda W$$
 
-The eigenvectors W are the principal component directions; the eigenvalues λ quantify the variance each component captures. This is literally the eigendecomposition covered in[[eigenvalues-and-svd|Eigenvalues, Diagonalisation & SVD]]]:
+The eigenvectors W are the principal component directions; the eigenvalues λ quantify the variance each component captures. This is literally the eigendecomposition covered in [[eigenvalues-and-svd|Eigenvalues, Diagonalisation & SVD]]:
 
 $$A = PDP^{-1}$$
 
@@ -92,7 +92,7 @@ Naive Bayes classifies by computing the posterior $P(class \mid features)$ via B
 
 $$P(class \mid x) \propto P(class) \cdot P(x \mid class)$$
 
-The Gaussian variant assumes features follow a Normal distribution within each class — a direct application of $X \sim N(\mu, \sigma^2)$ from[[probability-distributions|Probability Distributions]]]. The likelihood $P(x_j \mid class)$ is evaluated using the Gaussian PDF:
+The Gaussian variant assumes features follow a Normal distribution within each class — a direct application of $X \sim N(\mu, \sigma^2)$ from [[probability-distributions|Probability Distributions]]. The likelihood $P(x_j \mid class)$ is evaluated using the Gaussian PDF:
 
 $$f(x) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
 
@@ -120,7 +120,7 @@ is exactly the Z-score transformation from INF1004:
 
 $$Z = \frac{X - \mu}{\sigma}$$
 
-The reason it is required is stated in[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]]: "features with larger numeric ranges dominate distance calculations." Variance, as defined in INF1004, is what PCA maximises — so an unscaled feature with large numeric values would trivially dominate the first principal component.
+The reason it is required is stated in [[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]: "features with larger numeric ranges dominate distance calculations." Variance, as defined in INF1004, is what PCA maximises — so an unscaled feature with large numeric values would trivially dominate the first principal component.
 
 ---
 
@@ -163,9 +163,9 @@ INF1004 / INF1003: Probability & Statistics
 
 ## See Also
 
--[[linear-algebra-matrices|Linear Algebra & Matrices]]] — matrix multiplication, dot products, OLS solution
--[[eigenvalues-and-svd|Eigenvalues, Diagonalisation & SVD]]] — eigendecomposition, SVD computation, rank-k approximation
--[[probability-distributions|Probability Distributions]]] — Normal distribution, mean, variance, CLT
--[[ml-foundations|Machine Learning Foundations]]] — CRISP-DM, supervised vs unsupervised framing
--[[neural-networks-linear-models|Neural Networks & Linear Models]]] — forward pass, gradient descent, backpropagation
--[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]] — PCA step-by-step, t-SNE, feature scaling requirement
+- [[linear-algebra-matrices|Linear Algebra & Matrices]] — matrix multiplication, dot products, OLS solution
+- [[eigenvalues-and-svd|Eigenvalues, Diagonalisation & SVD]] — eigendecomposition, SVD computation, rank-k approximation
+- [[probability-distributions|Probability Distributions]] — Normal distribution, mean, variance, CLT
+- [[ml-foundations|Machine Learning Foundations]] — CRISP-DM, supervised vs unsupervised framing
+- [[neural-networks-linear-models|Neural Networks & Linear Models]] — forward pass, gradient descent, backpropagation
+- [[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]] — PCA step-by-step, t-SNE, feature scaling requirement

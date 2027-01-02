@@ -90,10 +90,10 @@ See [[securityrat]] for setup, the CRLF gotcha, and usage notes.
 
 | Example | Description |
 |---------|-------------|
-|[[ict2216-lab1-docker-compose]]] | Full Lab 1 compose files, step-by-step build, port map |
-|[[ict2216-lab2-securityrat]]] | Full Lab 2 SecurityRAT setup, CRLF fix, artifact generation walkthrough |
-|[[ict2216-lab4-owasp-threat-dragon]]] | Full Lab 4 Threat Dragon walkthrough — DFD creation, threat triage, report, vs MS TMT comparison |
-|[[ict2216-lab5-github-actions]]] | Full Lab 5 Nginx + TLS + GitHub Actions walkthrough, all config files, gotchas |
+| [[ict2216-lab1-docker-compose]] | Full Lab 1 compose files, step-by-step build, port map |
+| [[ict2216-lab2-securityrat]] | Full Lab 2 SecurityRAT setup, CRLF fix, artifact generation walkthrough |
+| [[ict2216-lab4-owasp-threat-dragon]] | Full Lab 4 Threat Dragon walkthrough — DFD creation, threat triage, report, vs MS TMT comparison |
+| [[ict2216-lab5-github-actions]] | Full Lab 5 Nginx + TLS + GitHub Actions walkthrough, all config files, gotchas |
 
 ## Resources
 

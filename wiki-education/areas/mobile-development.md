@@ -24,9 +24,9 @@ Android application development using Kotlin and the Jetpack library stack. INF1
 
 | Page | Source | What It Covers |
 |------|--------|---------------|
-|[[oop-four-pillars\|OOP: Four Pillars]]] | INF1009 | Encapsulation, inheritance, polymorphism, abstraction; Java/Kotlin class syntax; interfaces; access modifiers |
-|[[android-architecture\|Android Architecture & Jetpack]]] | INF2007 | MVVM (Model-View-ViewModel), LiveData, ViewModel lifecycle, Jetpack Compose composables and state, Room (Entity/DAO/Database), Retrofit + OkHttp REST client, Hilt dependency injection, Navigation component |
-|[[kotlin-coroutines\|Kotlin Coroutines & Async]]] | INF2007 | Coroutines vs threads, suspend functions, CoroutineScope and lifecycle-aware scopes (viewModelScope/lifecycleScope), Dispatchers (Main/IO/Default), Flow (cold stream), StateFlow/SharedFlow (hot), structured concurrency |
+| [[oop-four-pillars\|OOP: Four Pillars]] | INF1009 | Encapsulation, inheritance, polymorphism, abstraction; Java/Kotlin class syntax; interfaces; access modifiers |
+| [[android-architecture\|Android Architecture & Jetpack]] | INF2007 | MVVM (Model-View-ViewModel), LiveData, ViewModel lifecycle, Jetpack Compose composables and state, Room (Entity/DAO/Database), Retrofit + OkHttp REST client, Hilt dependency injection, Navigation component |
+| [[kotlin-coroutines\|Kotlin Coroutines & Async]] | INF2007 | Coroutines vs threads, suspend functions, CoroutineScope and lifecycle-aware scopes (viewModelScope/lifecycleScope), Dispatchers (Main/IO/Default), Flow (cold stream), StateFlow/SharedFlow (hot), structured concurrency |
 
 ---
 
@@ -43,8 +43,8 @@ Android application development using Kotlin and the Jetpack library stack. INF1
 
 ## Cross-Domain Connections
 
--[[dip-hilt-dependency-injection|DI in Practice]]] — how Hilt implements the Dependency Inversion Principle from ICT2112 Software Design
--[[data-mapper-repository-room-retrofit|Repository Pattern]]] — bridges ICT2112's Data Mapper pattern to Room + Retrofit
--[[rest-api-cross-stack|REST Cross-Stack]]] — the full HTTP lifecycle from Retrofit on Android through Express on the backend
--[[software-architecture-patterns|Software Architecture Patterns]]] — MVVM is one of the architectural patterns covered in ICT2112
--[[server-side-web-development|Server-Side Web Dev]]] — Retrofit consumes the same REST APIs built with Express/Node.js in INF1005
+- [[dip-hilt-dependency-injection|DI in Practice]] — how Hilt implements the Dependency Inversion Principle from ICT2112 Software Design
+- [[data-mapper-repository-room-retrofit|Repository Pattern]] — bridges ICT2112's Data Mapper pattern to Room + Retrofit
+- [[rest-api-cross-stack|REST Cross-Stack]] — the full HTTP lifecycle from Retrofit on Android through Express on the backend
+- [[software-architecture-patterns|Software Architecture Patterns]] — MVVM is one of the architectural patterns covered in ICT2112
+- [[server-side-web-development|Server-Side Web Dev]] — Retrofit consumes the same REST APIs built with Express/Node.js in INF1005

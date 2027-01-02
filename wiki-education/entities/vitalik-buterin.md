@@ -39,6 +39,6 @@ Ethereum has no formal CEO or controller. Buterin operates as a highly influenti
 
 ## Related
 
--[[blockchain-technology]]]
--[[satoshi-nakamoto]]] — Bitcoin creator; Ethereum was explicitly a generalisation of Bitcoin's concept
--[[nick-szabo]]] — smart contract concept originator (1994)
+- [[blockchain-technology]]
+- [[satoshi-nakamoto]] — Bitcoin creator; Ethereum was explicitly a generalisation of Bitcoin's concept
+- [[nick-szabo]] — smart contract concept originator (1994)

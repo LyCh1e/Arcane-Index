@@ -385,9 +385,9 @@ Low address
 
 ## Related Pages
 
--[[c-programming-fundamentals|C Programming Fundamentals]]] — data types, control flow, arrays, strings
--[[data-structures-fundamentals|Data Structures Fundamentals]]] — linked lists from an algorithmic perspective
--[[memory-and-virtual-memory|Memory Management and Virtual Memory]]] — OS view of heap/stack
--[[python-data-structures-and-io|Python Data Structures & File I/O]]] — Python counterpart
+- [[c-programming-fundamentals|C Programming Fundamentals]] — data types, control flow, arrays, strings
+- [[data-structures-fundamentals|Data Structures Fundamentals]] — linked lists from an algorithmic perspective
+- [[memory-and-virtual-memory|Memory Management and Virtual Memory]] — OS view of heap/stack
+- [[python-data-structures-and-io|Python Data Structures & File I/O]] — Python counterpart
 - [[rust-ownership-and-borrowing|Rust Ownership, Borrowing and Lifetimes]] — compile-time rules that replace manual `free`
--[[INF1002-programming-fundamentals|INF1002 Source Index]]]
+- [[INF1002-programming-fundamentals|INF1002 Source Index]]

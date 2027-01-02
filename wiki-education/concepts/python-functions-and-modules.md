@@ -317,7 +317,7 @@ Python's default recursion limit is 1 000; change with `sys.setrecursionlimit(n)
 
 ## Related Pages
 
--[[python-fundamentals|Python Fundamentals]]] — variables, types, control flow
--[[python-data-structures-and-io|Python Data Structures & File I/O]]] — collections and file I/O
--[[c-programming-fundamentals|C Programming Fundamentals]]] — functions in C (call-by-value, prototypes)
--[[INF1002-programming-fundamentals|INF1002 Source Index]]]
+- [[python-fundamentals|Python Fundamentals]] — variables, types, control flow
+- [[python-data-structures-and-io|Python Data Structures & File I/O]] — collections and file I/O
+- [[c-programming-fundamentals|C Programming Fundamentals]] — functions in C (call-by-value, prototypes)
+- [[INF1002-programming-fundamentals|INF1002 Source Index]]

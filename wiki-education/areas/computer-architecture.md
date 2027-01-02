@@ -24,9 +24,9 @@ How physical hardware is organised and how it executes instructions. ICT1011 cov
 
 | Page | What It Covers |
 |------|---------------|
-|[[computer-architecture-fundamentals\|Computer Architecture Fundamentals]]] | Von Neumann model, fetch-decode-execute cycle, CPU registers, ALU, clock cycles, CPI, MIPS; MSP430 register set (R0–R15), addressing modes, instruction formats |
-|[[assembly-programming-msp430\|Assembly Programming (MSP430)]]] | MSP430 instruction set (MOV/ADD/SUB/CMP/JMP family), byte vs word operations, stack (PUSH/POP/CALL/RET), subroutine conventions, interrupt vectors, low-power modes |
-|[[io-and-memory-systems\|I/O & Memory Systems]]] | Memory hierarchy (registers→cache→RAM→disk), locality of reference, cache mapping (direct/associative/set-associative), cache eviction policies, memory-mapped I/O vs port-mapped I/O, DMA, interrupts vs polling |
+| [[computer-architecture-fundamentals\|Computer Architecture Fundamentals]] | Von Neumann model, fetch-decode-execute cycle, CPU registers, ALU, clock cycles, CPI, MIPS; MSP430 register set (R0–R15), addressing modes, instruction formats |
+| [[assembly-programming-msp430\|Assembly Programming (MSP430)]] | MSP430 instruction set (MOV/ADD/SUB/CMP/JMP family), byte vs word operations, stack (PUSH/POP/CALL/RET), subroutine conventions, interrupt vectors, low-power modes |
+| [[io-and-memory-systems\|I/O & Memory Systems]] | Memory hierarchy (registers→cache→RAM→disk), locality of reference, cache mapping (direct/associative/set-associative), cache eviction policies, memory-mapped I/O vs port-mapped I/O, DMA, interrupts vs polling |
 
 ---
 
@@ -42,7 +42,7 @@ How physical hardware is organised and how it executes instructions. ICT1011 cov
 
 ## Cross-Domain Connections
 
--[[ict1011-ict1012-architecture-bridge|Computer Architecture → OS]]] — the hardware primitives ICT1011 establishes (registers, page tables, interrupts) are exactly the mechanisms ICT1012 exploits for scheduling, virtual memory, and process isolation
--[[os-processes-and-threads|Processes & Threads]]] — context switching saves and restores the CPU register set defined in ICT1011
--[[memory-and-virtual-memory|Virtual Memory]]] — the physical memory model and address bus from ICT1011 is what virtual memory maps onto
--[[algorithm-complexity|Algorithm Complexity]]] — hardware performance (cache, pipeline) determines the constant factors hidden inside Big-Oh notation
+- [[ict1011-ict1012-architecture-bridge|Computer Architecture → OS]] — the hardware primitives ICT1011 establishes (registers, page tables, interrupts) are exactly the mechanisms ICT1012 exploits for scheduling, virtual memory, and process isolation
+- [[os-processes-and-threads|Processes & Threads]] — context switching saves and restores the CPU register set defined in ICT1011
+- [[memory-and-virtual-memory|Virtual Memory]] — the physical memory model and address bus from ICT1011 is what virtual memory maps onto
+- [[algorithm-complexity|Algorithm Complexity]] — hardware performance (cache, pipeline) determines the constant factors hidden inside Big-Oh notation

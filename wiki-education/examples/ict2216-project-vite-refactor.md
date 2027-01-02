@@ -11,7 +11,7 @@ updated: 2026-05-25
 # ICT2216 Project — UMD Prototype to Vite + React SPA Refactor
 
 **Project:** TrialGuard — Secure Clinical Trial Participant Portal  
-**Relates to:**[[security-by-design-principles]]],[[server-side-web-development]]],[[vite]]]
+**Relates to:** [[security-by-design-principles]], [[server-side-web-development]], [[vite]]
 
 ## Starting State
 
@@ -128,7 +128,7 @@ import { useState, useEffect } from 'react'
 
 ## Bugs Found During Migration
 
-See[[vite-react-spa-migration]]] for full details. Summary:
+See [[vite-react-spa-migration]] for full details. Summary:
 1. `React.Fragment` with `key` requires named `Fragment` import — not namespace access
 2. `useState` mistakenly used instead of `useEffect` for side-effect-on-open pattern
 3. `position: absolute` on modal overlay breaks in SPA — must use `position: fixed`

@@ -26,11 +26,11 @@ The full web stack from network fundamentals to modern frameworks. The Internet 
 
 | Page | What It Covers |
 |------|---------------|
-|[[web-fundamentals\|Web Fundamentals]]] | TCP/IP model, DNS resolution, URLs, HTTP methods/status codes, browser rendering |
-|[[html-and-css\|HTML and CSS]]] | Semantic HTML5, tables, forms, CSS selectors/cascade/box model, Flexbox, Grid, responsive design, WCAG |
-|[[javascript-fundamentals\|JavaScript Fundamentals]]] | Types, closures, DOM, events, async/await, Fetch API, ES6 modules, browser APIs |
-|[[server-side-web-development\|Server-Side Development]]] | PHP, LAMP stack, MySQL/PDO, Node.js, Express, REST API, WebSockets, NoSQL |
-|[[web-security-and-devops\|Web Security & DevOps]]] | CIA/STRIDE, XSS/SQLi/CSRF defences, TLS, bcrypt, CI/CD, hosting, DNS records |
+| [[web-fundamentals\|Web Fundamentals]] | TCP/IP model, DNS resolution, URLs, HTTP methods/status codes, browser rendering |
+| [[html-and-css\|HTML and CSS]] | Semantic HTML5, tables, forms, CSS selectors/cascade/box model, Flexbox, Grid, responsive design, WCAG |
+| [[javascript-fundamentals\|JavaScript Fundamentals]] | Types, closures, DOM, events, async/await, Fetch API, ES6 modules, browser APIs |
+| [[server-side-web-development\|Server-Side Development]] | PHP, LAMP stack, MySQL/PDO, Node.js, Express, REST API, WebSockets, NoSQL |
+| [[web-security-and-devops\|Web Security & DevOps]] | CIA/STRIDE, XSS/SQLi/CSRF defences, TLS, bcrypt, CI/CD, hosting, DNS records |
 | [[component-library-distribution-models\|Component Library Distribution Models]] | Headless, packaged and open-code libraries; [[shadcn-ui]] compared with [[radix-themes]] |
 | [[ui-animation-principles\|UI Animation Principles]] | When to animate, easing, duration, performance and reduced motion; tools include [[base-ui]], [[magic-ui]] and [[number-flow]] |
 | [[nodejs-runtime-and-event-loop\|Node.js Runtime and Event Loop]] | Two kinds of thread, phases, blocking, versions, built-in tools |
@@ -53,12 +53,12 @@ The full web stack from network fundamentals to modern frameworks. The Internet 
 
 ## Cross-Domain Connections
 
--[[web-security-ssdlc-bridge|Attack Patterns ↔ SSDLC Process]]] — web developer's XSS/SQLi knowledge maps to OWASP ASVS requirements
--[[rest-api-cross-stack|REST API Cross-Stack]]] — Express server ↔ Android Retrofit client
--[[relational-database-fundamentals|Relational DB Fundamentals]]] — INF2003 provides the theory behind INF1005's basic PDO/SQL
--[[owasp-top-10|OWASP Top 10]]] — formal security vulnerability catalogue complementing INF1005's code-level defences
+- [[web-security-ssdlc-bridge|Attack Patterns ↔ SSDLC Process]] — web developer's XSS/SQLi knowledge maps to OWASP ASVS requirements
+- [[rest-api-cross-stack|REST API Cross-Stack]] — Express server ↔ Android Retrofit client
+- [[relational-database-fundamentals|Relational DB Fundamentals]] — INF2003 provides the theory behind INF1005's basic PDO/SQL
+- [[owasp-top-10|OWASP Top 10]] — formal security vulnerability catalogue complementing INF1005's code-level defences
 
 ---
 
 ## Study Notes
-[[inf1005-web-systems-study-notes|INF1005 Study Notes]]] — exam-prep summaries
+[[inf1005-web-systems-study-notes|INF1005 Study Notes]] — exam-prep summaries

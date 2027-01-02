@@ -226,7 +226,7 @@ for i in range(2, 10, 2):  # start=2, stop=10, step=2 → 2,4,6,8
 
 ## Related Pages
 
--[[python-data-structures-and-io|Python Data Structures & File I/O]]] — strings, lists, tuples, dicts, comprehensions, file I/O
--[[python-functions-and-modules|Python Functions, Modules & Functional Programming]]] — functions, scope, HOFs, lambda, recursion
--[[c-programming-fundamentals|C Programming Fundamentals]]] — compiled counterpart
--[[INF1002-programming-fundamentals|INF1002 Source Index]]]
+- [[python-data-structures-and-io|Python Data Structures & File I/O]] — strings, lists, tuples, dicts, comprehensions, file I/O
+- [[python-functions-and-modules|Python Functions, Modules & Functional Programming]] — functions, scope, HOFs, lambda, recursion
+- [[c-programming-fundamentals|C Programming Fundamentals]] — compiled counterpart
+- [[INF1002-programming-fundamentals|INF1002 Source Index]]

@@ -240,7 +240,7 @@ double_it(n);
 // n is still 5
 ```
 
-To modify the original, pass a pointer (see[[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]]]).
+To modify the original, pass a pointer (see [[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]]).
 
 ### Return Types
 
@@ -344,7 +344,7 @@ double d = atof("3.14"); // string → double
 
 ## Related Pages
 
--[[python-fundamentals|Python Fundamentals]]] — interpreted counterpart
--[[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]]] — pointers, dynamic memory, structs, linked lists, file I/O
--[[os-processes-and-threads|OS Fundamentals, Processes, and Threads]]] — C is the language of OS internals
--[[INF1002-programming-fundamentals|INF1002 Source Index]]]
+- [[python-fundamentals|Python Fundamentals]] — interpreted counterpart
+- [[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]] — pointers, dynamic memory, structs, linked lists, file I/O
+- [[os-processes-and-threads|OS Fundamentals, Processes, and Threads]] — C is the language of OS internals
+- [[INF1002-programming-fundamentals|INF1002 Source Index]]

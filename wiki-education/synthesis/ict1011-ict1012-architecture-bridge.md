@@ -18,7 +18,7 @@ ICT1011 (Computer Organisation and Architecture) ends with a data structure: the
 ---
 
 ## 1. Where ICT1011 Ends
-[[io-and-memory-systems|I/O Interfacing and Memory Systems]]] (ICT1011) progresses through memory management in the following order:
+[[io-and-memory-systems|I/O Interfacing and Memory Systems]] (ICT1011) progresses through memory management in the following order:
 
 ### Fixed Partitioning
 Memory is divided into fixed-size regions at system start. Each process occupies the smallest partition that fits. The problem: **internal fragmentation** — a process smaller than its partition wastes the leftover space.
@@ -53,7 +53,7 @@ Example from ICT1011: 16-bit logical address, 10-bit offset → 1024 bytes/page.
 ---
 
 ## 2. The Exact Handover Point
-[[memory-and-virtual-memory|Memory Management and Virtual Memory]]] (ICT1012) opens with the same data structure and immediately extends it:
+[[memory-and-virtual-memory|Memory Management and Virtual Memory]] (ICT1012) opens with the same data structure and immediately extends it:
 
 > The page table is stored in main memory, pointed to by the **Page Table Base Register (PTBR)**. Every memory access therefore requires two memory reads: one to fetch the page table entry, one to access the actual data.
 
@@ -194,5 +194,5 @@ Every step in this chain depends on the previous one. Thrashing cannot be unders
 
 ## See Also
 
--[[io-and-memory-systems|I/O Interfacing and Memory Systems]]] (ICT1011) — paging data structure, address translation, SRAM/DRAM, partitioning
--[[memory-and-virtual-memory|Memory Management and Virtual Memory]]] (ICT1012) — TLB, EAT, page table structures, demand paging, page replacement, thrashing
+- [[io-and-memory-systems|I/O Interfacing and Memory Systems]] (ICT1011) — paging data structure, address translation, SRAM/DRAM, partitioning
+- [[memory-and-virtual-memory|Memory Management and Virtual Memory]] (ICT1012) — TLB, EAT, page table structures, demand paging, page replacement, thrashing

@@ -39,9 +39,9 @@ tags: [source, computer-architecture, msp430, assembly, memory-management]
 
 | Page | Chapters Covered |
 |------|-----------------|
-|[[computer-architecture-fundamentals\|Computer Architecture Fundamentals]]] | 0, 1, 3 |
-|[[assembly-programming-msp430\|Assembly Programming (MSP430)]]] | 4, 5, 6 |
-|[[io-and-memory-systems\|I/O Interfacing and Memory Systems]]] | 7, 8, 9, 10 |
+| [[computer-architecture-fundamentals\|Computer Architecture Fundamentals]] | 0, 1, 3 |
+| [[assembly-programming-msp430\|Assembly Programming (MSP430)]] | 4, 5, 6 |
+| [[io-and-memory-systems\|I/O Interfacing and Memory Systems]] | 7, 8, 9, 10 |
 
 ## Key Themes
 

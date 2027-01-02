@@ -98,5 +98,5 @@ Key metrics:
 1. **For API use with no model changes**: use LLMLingua-2 (open-source, task-agnostic, well-validated at ACL 2024)
 2. **For training pipelines where you control the model**: consider Gist Tokens or AutoCompressor for higher compression ratios
 3. **For long retrieval-augmented generation**: use LongLLMLingua's question-aware strategy
-4. **Compression ratio ≠ quality**: a 99% compression ratio can score *worse* on quality metrics than 98.6% (Source:[[factory-ai-compression-evaluation-2025]]])
+4. **Compression ratio ≠ quality**: a 99% compression ratio can score *worse* on quality metrics than 98.6% (Source: [[factory-ai-compression-evaluation-2025]])
 5. **Test on your task**: benchmark-dependent variance is high; always evaluate on your specific domain before selecting a method

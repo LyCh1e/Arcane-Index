@@ -33,8 +33,8 @@ Discrete mathematics course covering the mathematical foundations of computer sc
 
 ## Concept Pages Generated
 
--[[discrete-mathematics-foundations|Discrete Mathematics Foundations]]] — sequences, number theory
--[[combinatorics|Combinatorics]]] — counting techniques, pigeonhole principle
--[[propositional-logic|Propositional Logic]]] — connectives, equivalences, De Morgan's laws
--[[predicate-logic-and-proofs|Predicate Logic & Proof Methods]]] — quantifiers, rules of inference, proof strategies
--[[sets-functions-relations|Sets, Functions & Relations]]] — set theory, function types, relation properties
+- [[discrete-mathematics-foundations|Discrete Mathematics Foundations]] — sequences, number theory
+- [[combinatorics|Combinatorics]] — counting techniques, pigeonhole principle
+- [[propositional-logic|Propositional Logic]] — connectives, equivalences, De Morgan's laws
+- [[predicate-logic-and-proofs|Predicate Logic & Proof Methods]] — quantifiers, rules of inference, proof strategies
+- [[sets-functions-relations|Sets, Functions & Relations]] — set theory, function types, relation properties

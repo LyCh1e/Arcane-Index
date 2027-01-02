@@ -37,9 +37,9 @@ tags: [source, machine-learning, supervised, unsupervised, neural-networks, clus
 
 | Concept | Domain | Complexity |
 |---------|--------|------------|
-|[[ml-foundations\|ML Foundations]]] | machine-learning | medium |
-|[[ml-data-understanding\|ML Data Understanding]]] | machine-learning | medium |
-|[[ml-model-training-evaluation\|ML Model Training & Evaluation]]] | machine-learning | high |
-|[[decision-trees-and-ensembles\|Decision Trees & Ensemble Methods]]] | machine-learning | high |
-|[[neural-networks-linear-models\|Neural Networks & Linear Models]]] | machine-learning | high |
-|[[clustering-and-dimensionality-reduction\|Clustering & Dimensionality Reduction]]] | machine-learning | high |
+| [[ml-foundations\|ML Foundations]] | machine-learning | medium |
+| [[ml-data-understanding\|ML Data Understanding]] | machine-learning | medium |
+| [[ml-model-training-evaluation\|ML Model Training & Evaluation]] | machine-learning | high |
+| [[decision-trees-and-ensembles\|Decision Trees & Ensemble Methods]] | machine-learning | high |
+| [[neural-networks-linear-models\|Neural Networks & Linear Models]] | machine-learning | high |
+| [[clustering-and-dimensionality-reduction\|Clustering & Dimensionality Reduction]] | machine-learning | high |

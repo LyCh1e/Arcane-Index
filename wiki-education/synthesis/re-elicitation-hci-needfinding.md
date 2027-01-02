@@ -235,9 +235,9 @@ HCI needfinding and RE elicitation are the same investigation run by two differe
 
 ## See Also
 
--[[requirements-engineering]]] — BCIC, Mag7, McCall's model, iRTM, 5 RE activities
--[[needfinding-and-task-analysis]]] — observation, interviews, surveys, HTA, TDH
--[[hci-fundamentals]]] — UCD process, personas, usability testing, Nielsen's heuristics
--[[lightweight-rcm]]] — User Stories and UseCase 2.0 bridge HCI task models and RE requirements
--[[ICT2113-software-modelling]]] — source for RE concepts
--[[INF2002-human-computer-interaction]]] — source for HCI needfinding
+- [[requirements-engineering]] — BCIC, Mag7, McCall's model, iRTM, 5 RE activities
+- [[needfinding-and-task-analysis]] — observation, interviews, surveys, HTA, TDH
+- [[hci-fundamentals]] — UCD process, personas, usability testing, Nielsen's heuristics
+- [[lightweight-rcm]] — User Stories and UseCase 2.0 bridge HCI task models and RE requirements
+- [[ICT2113-software-modelling]] — source for RE concepts
+- [[INF2002-human-computer-interaction]] — source for HCI needfinding

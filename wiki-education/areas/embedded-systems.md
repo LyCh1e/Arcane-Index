@@ -27,11 +27,11 @@ Unlike general-purpose software, embedded systems:
 
 | Concept | Complexity | Key Topics |
 |---------|-----------|------------|
-|[[embedded-systems-fundamentals\|Embedded Systems Fundamentals]]] | high | ES definition, real-time taxonomy, hardware taxonomy, build pipeline, startup code, V-Model, case studies |
-|[[embedded-io-and-interrupts\|Embedded I/O and Interrupts]]] | high | Requirements writing, IVT, ISR, stack, polling vs interrupts, timing constraints, ADC, digital comms |
-|[[embedded-timers-and-rtos\|Timers, PWM, RTOS, and FSM]]] | high | RTC, WDT, PWM duty cycle, RTOS task lifecycle, context switch, scheduling algorithms, FSM |
-|[[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]]] | high | Traceability, V-model testing, unit/integration/system tests, white/black box, power/performance/memory optimisation |
-|[[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]]] | high | Sensor fundamentals, signal conditioning, preprocessing, complementary filter, sensor fusion taxonomy, TinyML |
+| [[embedded-systems-fundamentals\|Embedded Systems Fundamentals]] | high | ES definition, real-time taxonomy, hardware taxonomy, build pipeline, startup code, V-Model, case studies |
+| [[embedded-io-and-interrupts\|Embedded I/O and Interrupts]] | high | Requirements writing, IVT, ISR, stack, polling vs interrupts, timing constraints, ADC, digital comms |
+| [[embedded-timers-and-rtos\|Timers, PWM, RTOS, and FSM]] | high | RTC, WDT, PWM duty cycle, RTOS task lifecycle, context switch, scheduling algorithms, FSM |
+| [[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]] | high | Traceability, V-model testing, unit/integration/system tests, white/black box, power/performance/memory optimisation |
+| [[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]] | high | Sensor fundamentals, signal conditioning, preprocessing, complementary filter, sensor fusion taxonomy, TinyML |
 
 > [!info] Edge computing has its own area
 > The INF2009 pages on edge analytics, model compression, caching, offloading and monitoring are in [[edge-computing]].
@@ -42,7 +42,7 @@ Unlike general-purpose software, embedded systems:
 
 | Source | Type | Date |
 |--------|------|------|
-|[[INF2004-embedded-systems-programming\|INF2004 Embedded Systems Programming]]] | course | 2026-05-23 |
+| [[INF2004-embedded-systems-programming\|INF2004 Embedded Systems Programming]] | course | 2026-05-23 |
 
 ---
 

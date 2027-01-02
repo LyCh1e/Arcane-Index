@@ -173,9 +173,9 @@ Security requirements engineering is Requirements Engineering with a threat mode
 
 ## See Also
 
--[[requirements-engineering]]] — RE lifecycle, BCIC, Mag7, McCall's model, iRTM
--[[secure-software-requirements]]] — CIA+AAA pillars, OSA taxonomy, SSDLC process
--[[owasp-top-10]]] — concrete vulnerabilities that arise when security requirements are missing
--[[vulnerability-tracking-frameworks]]] — BSIMM/OpenSAMM measure how well security requirements are adopted across the SDLC
--[[ICT2113-software-modelling]]] — source for RE concepts
--[[ICT2216-secure-software-development]]] — source for security requirements
+- [[requirements-engineering]] — RE lifecycle, BCIC, Mag7, McCall's model, iRTM
+- [[secure-software-requirements]] — CIA+AAA pillars, OSA taxonomy, SSDLC process
+- [[owasp-top-10]] — concrete vulnerabilities that arise when security requirements are missing
+- [[vulnerability-tracking-frameworks]] — BSIMM/OpenSAMM measure how well security requirements are adopted across the SDLC
+- [[ICT2113-software-modelling]] — source for RE concepts
+- [[ICT2216-secure-software-development]] — source for security requirements

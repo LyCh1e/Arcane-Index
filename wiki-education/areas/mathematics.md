@@ -24,16 +24,16 @@ Two modules cover the mathematical foundations of computing. INF1003 focuses on 
 
 | Page | Source | What It Covers |
 |------|--------|---------------|
-|[[discrete-mathematics-foundations\|Discrete Mathematics Foundations]]] | INF1003 | Number systems, sequences, recurrences, graph theory basics |
-|[[combinatorics\|Combinatorics]]] | INF1003 | Permutations, combinations, binomial theorem, pigeonhole principle |
-|[[propositional-logic\|Propositional Logic]]] | INF1003 | Connectives, truth tables, logical equivalences, CNF/DNF |
-|[[predicate-logic-and-proofs\|Predicate Logic & Proof Methods]]] | INF1003 | Quantifiers, proof by contradiction/induction/contrapositive |
-|[[sets-functions-relations\|Sets, Functions & Relations]]] | INF1003 | Set operations, function types, equivalence/partial-order relations |
-|[[descriptive-statistics\|Descriptive Statistics]]] | INF1004 | Mean/median/mode, variance/std dev, quartiles, outlier detection |
-|[[probability-theory\|Probability Theory]]] | INF1004 | Sample space, conditional probability, Bayes' theorem, independence |
-|[[probability-distributions\|Probability Distributions]]] | INF1004 | Binomial, Poisson, Normal (CLT, Z-score), exponential |
-|[[linear-algebra-matrices\|Linear Algebra & Matrices]]] | INF1004 | Matrix operations, inverse, determinant, linear systems, rank |
-|[[eigenvalues-and-svd\|Eigenvalues, Diagonalisation & SVD]]] | INF1004 | Eigenvalues/vectors, characteristic polynomial, diagonalisation, SVD decomposition |
+| [[discrete-mathematics-foundations\|Discrete Mathematics Foundations]] | INF1003 | Number systems, sequences, recurrences, graph theory basics |
+| [[combinatorics\|Combinatorics]] | INF1003 | Permutations, combinations, binomial theorem, pigeonhole principle |
+| [[propositional-logic\|Propositional Logic]] | INF1003 | Connectives, truth tables, logical equivalences, CNF/DNF |
+| [[predicate-logic-and-proofs\|Predicate Logic & Proof Methods]] | INF1003 | Quantifiers, proof by contradiction/induction/contrapositive |
+| [[sets-functions-relations\|Sets, Functions & Relations]] | INF1003 | Set operations, function types, equivalence/partial-order relations |
+| [[descriptive-statistics\|Descriptive Statistics]] | INF1004 | Mean/median/mode, variance/std dev, quartiles, outlier detection |
+| [[probability-theory\|Probability Theory]] | INF1004 | Sample space, conditional probability, Bayes' theorem, independence |
+| [[probability-distributions\|Probability Distributions]] | INF1004 | Binomial, Poisson, Normal (CLT, Z-score), exponential |
+| [[linear-algebra-matrices\|Linear Algebra & Matrices]] | INF1004 | Matrix operations, inverse, determinant, linear systems, rank |
+| [[eigenvalues-and-svd\|Eigenvalues, Diagonalisation & SVD]] | INF1004 | Eigenvalues/vectors, characteristic polynomial, diagonalisation, SVD decomposition |
 
 ---
 
@@ -51,9 +51,9 @@ Two modules cover the mathematical foundations of computing. INF1003 focuses on 
 
 ## Cross-Domain Connections
 
--[[maths-to-ml-bridge|Mathematics → Machine Learning]]] — explicit mapping of every maths topic to its ML application
--[[algorithm-complexity|Algorithm Complexity]]] — recurrence relations (INF1003) feed directly into Master Theorem analysis
--[[data-structures-fundamentals|Data Structures]]] — combinatorics and graph theory underpin tree/graph data structures
+- [[maths-to-ml-bridge|Mathematics → Machine Learning]] — explicit mapping of every maths topic to its ML application
+- [[algorithm-complexity|Algorithm Complexity]] — recurrence relations (INF1003) feed directly into Master Theorem analysis
+- [[data-structures-fundamentals|Data Structures]] — combinatorics and graph theory underpin tree/graph data structures
 
 ---
 

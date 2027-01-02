@@ -89,4 +89,4 @@ The review identifies three main gaps:
 
 ## Relevance to Wiki
 
-Primary reference for[[kv-cache-compression]]] and the KV cache section of[[context-compression-llm]]].
+Primary reference for [[kv-cache-compression]] and the KV cache section of [[context-compression-llm]].

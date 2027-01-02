@@ -23,10 +23,10 @@ This domain sits at the intersection of philosophy, law, social science, and tec
 
 | Concept | Complexity | Key Topics |
 |---------|-----------|------------|
-|[[ethical-frameworks\|Ethical Frameworks]]] | high | Subjective/Cultural Relativism, Divine Command, Ethical Egoism, Kantianism, Utilitarianism, Social Contract, Virtue Ethics, SCS/ACM professional codes |
-|[[behavioural-ethics-and-workplace\|Behavioural Ethics and Workplace Ethics]]] | medium | Milgram obedience, Stanford Prison roles, moral licensing, anonymity, cognitive biases (dissonance/confirmation/conformity/attribution), conflict of interest, whistleblowing, CSR |
-|[[privacy-data-protection-and-ip\|Privacy, Data Protection, and Intellectual Property]]] | high | Privacy definition and threats, PDPA obligations, government surveillance, hacker ethics, malware, copyright, patent, trademark, trade secret, fair use |
-|[[ai-ethics-and-digital-society\|AI Ethics and the Digital Society]]] | high | Weak/strong/superintelligent AI, AI bias, deepfakes, accountability/explainability, AI ethics principles, automation, digital divide, outsourcing |
+| [[ethical-frameworks\|Ethical Frameworks]] | high | Subjective/Cultural Relativism, Divine Command, Ethical Egoism, Kantianism, Utilitarianism, Social Contract, Virtue Ethics, SCS/ACM professional codes |
+| [[behavioural-ethics-and-workplace\|Behavioural Ethics and Workplace Ethics]] | medium | Milgram obedience, Stanford Prison roles, moral licensing, anonymity, cognitive biases (dissonance/confirmation/conformity/attribution), conflict of interest, whistleblowing, CSR |
+| [[privacy-data-protection-and-ip\|Privacy, Data Protection, and Intellectual Property]] | high | Privacy definition and threats, PDPA obligations, government surveillance, hacker ethics, malware, copyright, patent, trademark, trade secret, fair use |
+| [[ai-ethics-and-digital-society\|AI Ethics and the Digital Society]] | high | Weak/strong/superintelligent AI, AI bias, deepfakes, accountability/explainability, AI ethics principles, automation, digital divide, outsourcing |
 
 ---
 
@@ -34,7 +34,7 @@ This domain sits at the intersection of philosophy, law, social science, and tec
 
 | Source | Type | Date |
 |--------|------|------|
-|[[INF1007-ethics-professional-conduct\|INF1007 Ethics & Professional Conduct]]] | course | 2026-05-24 |
+| [[INF1007-ethics-professional-conduct\|INF1007 Ethics & Professional Conduct]] | course | 2026-05-24 |
 
 ---
 

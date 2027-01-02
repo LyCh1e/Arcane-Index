@@ -24,15 +24,15 @@ Foundational computer science: how to measure algorithmic efficiency and choose 
 
 | Page | What It Covers |
 |------|---------------|
-|[[algorithm-complexity\|Algorithm Complexity]]] | Big-Oh, Big-Omega, Big-Theta, Master Theorem (3 cases), recurrence relations, space complexity |
-|[[data-structures-fundamentals\|Data Structures Fundamentals]]] | Arrays, linked lists, stacks, queues, trees (BST/AVL/Heap), hash tables, B-Trees — with complexity tables |
-|[[sorting-and-searching\|Sorting and Searching]]] | Bubble/Selection/Insertion/Merge/Quick sort; brute-force, KMP, Boyer-Moore string search |
-|[[graph-algorithms\|Graph Algorithms]]] | DFS/BFS, topological sort, MST (Prim's/Kruskal's), shortest paths (Dijkstra/Bellman-Ford) |
-|[[array-manipulation-patterns\|Array Manipulation Patterns]]] | Concatenation, split-midpoint interleaving, linear scan with running counter; Python idioms |
-|[[simulation-patterns\|Simulation Patterns]]] | Greedy stream simulation with early exit; state-machine and grid simulation (placeholders) |
-|[[greedy-patterns\|Greedy Patterns]]] | Sort + greedy constraint propagation; interval greedy and two-pass greedy (placeholders) |
-|[[linked-list-patterns\|Linked List Patterns]]] | Dummy head node, simultaneous traversal with carry; fast/slow pointer and in-place reversal (placeholders) |
-|[[sliding-window-patterns\|Sliding Window Patterns]]] | Variable-size window (shrink-left / jump-left); fixed-size and at-most-k windows (placeholders) |
+| [[algorithm-complexity\|Algorithm Complexity]] | Big-Oh, Big-Omega, Big-Theta, Master Theorem (3 cases), recurrence relations, space complexity |
+| [[data-structures-fundamentals\|Data Structures Fundamentals]] | Arrays, linked lists, stacks, queues, trees (BST/AVL/Heap), hash tables, B-Trees — with complexity tables |
+| [[sorting-and-searching\|Sorting and Searching]] | Bubble/Selection/Insertion/Merge/Quick sort; brute-force, KMP, Boyer-Moore string search |
+| [[graph-algorithms\|Graph Algorithms]] | DFS/BFS, topological sort, MST (Prim's/Kruskal's), shortest paths (Dijkstra/Bellman-Ford) |
+| [[array-manipulation-patterns\|Array Manipulation Patterns]] | Concatenation, split-midpoint interleaving, linear scan with running counter; Python idioms |
+| [[simulation-patterns\|Simulation Patterns]] | Greedy stream simulation with early exit; state-machine and grid simulation (placeholders) |
+| [[greedy-patterns\|Greedy Patterns]] | Sort + greedy constraint propagation; interval greedy and two-pass greedy (placeholders) |
+| [[linked-list-patterns\|Linked List Patterns]] | Dummy head node, simultaneous traversal with carry; fast/slow pointer and in-place reversal (placeholders) |
+| [[sliding-window-patterns\|Sliding Window Patterns]] | Variable-size window (shrink-left / jump-left); fixed-size and at-most-k windows (placeholders) |
 
 ---
 
@@ -48,11 +48,11 @@ Foundational computer science: how to measure algorithmic efficiency and choose 
 
 ## Cross-Domain Connections
 
--[[database-indexing-transactions|Database Indexing]]] — B+ trees are the algorithmic engine behind database indexes; B-Tree theory from INF1008 applies directly
--[[nosql-and-data-warehousing|NoSQL]]] — hash tables underpin key-value stores; graph traversal algorithms underpin graph databases
--[[maths-to-ml-bridge|Mathematics → ML]]] — algorithm complexity determines training feasibility for ML models
+- [[database-indexing-transactions|Database Indexing]] — B+ trees are the algorithmic engine behind database indexes; B-Tree theory from INF1008 applies directly
+- [[nosql-and-data-warehousing|NoSQL]] — hash tables underpin key-value stores; graph traversal algorithms underpin graph databases
+- [[maths-to-ml-bridge|Mathematics → ML]] — algorithm complexity determines training feasibility for ML models
 
 ---
 
 ## Study Notes
-[[inf1008-data-structures-algorithms-study-notes|INF1008 Study Notes]]] — exam-prep summaries
+[[inf1008-data-structures-algorithms-study-notes|INF1008 Study Notes]] — exam-prep summaries

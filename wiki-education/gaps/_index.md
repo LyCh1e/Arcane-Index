@@ -70,25 +70,25 @@ The following cross-domain connections are noted in concept pages but no synthes
 ### 4a. Mathematics → Machine Learning bridge ✓ RESOLVED
 
 **Domains**: mathematics × machine-learning
-**Page created**:[[maths-to-ml-bridge|Mathematics Foundations → Machine Learning: The Hidden Curriculum]]]
+**Page created**: [[maths-to-ml-bridge|Mathematics Foundations → Machine Learning: The Hidden Curriculum]]
 **Resolved**: 2026-05-14
 
 ### 4b. Web Security × Secure Software Development ✓ RESOLVED
 
 **Domains**: web-development × secure-software-development
-**Page created**:[[web-security-ssdlc-bridge|Attack Patterns at Code Level ↔ SSDLC Process]]]
+**Page created**: [[web-security-ssdlc-bridge|Attack Patterns at Code Level ↔ SSDLC Process]]
 **Resolved**: 2026-05-14
 
 ### 4c. ICT1011 → ICT1012 Architecture Bridge ✓ RESOLVED
 
 **Domains**: computer-architecture × operating-systems
-**Page created**:[[ict1011-ict1012-architecture-bridge|Hardware Paging → OS Virtual Memory: The ICT1011 → ICT1012 Handover]]]
+**Page created**: [[ict1011-ict1012-architecture-bridge|Hardware Paging → OS Virtual Memory: The ICT1011 → ICT1012 Handover]]
 **Resolved**: 2026-05-14
 
 ### 4d. REST API cross-stack synthesis ✓ RESOLVED
 
 **Domains**: web-development × mobile-development
-**Page created**:[[rest-api-cross-stack|REST API: Server Design (INF1005) ↔ Android Client (INF2007)]]]
+**Page created**: [[rest-api-cross-stack|REST API: Server Design (INF1005) ↔ Android Client (INF2007)]]
 **Resolved**: 2026-05-14
 
 ---
@@ -140,8 +140,8 @@ Area pages would provide a single-page "what do I know about this domain?" entry
 
 | Question | Domain | Status |
 |----------|--------|--------|
-| Does the OWASP Top 10 concept page cover XSS/SQLi from the web developer's code-level perspective, or only from the ICT2216 process perspective? | web-security | Resolved — both perspectives documented in[[web-security-ssdlc-bridge\|web-security-ssdlc-bridge]]] |
-| Are there cross-module exam questions that span ICT1011 + ICT1012 (hardware paging → OS virtual memory)? | computer-architecture / OS | Resolved —[[ict1011-ict1012-architecture-bridge\|ict1011-ict1012-architecture-bridge]]] documents the full handover |
+| Does the OWASP Top 10 concept page cover XSS/SQLi from the web developer's code-level perspective, or only from the ICT2216 process perspective? | web-security | Resolved — both perspectives documented in [[web-security-ssdlc-bridge\|web-security-ssdlc-bridge]] |
+| Are there cross-module exam questions that span ICT1011 + ICT1012 (hardware paging → OS virtual memory)? | computer-architecture / OS | Resolved — [[ict1011-ict1012-architecture-bridge\|ict1011-ict1012-architecture-bridge]] documents the full handover |
 | Which ML algorithms have O(n²) or worse training complexity? | ML / algorithms | `[!gap]` — not documented in either `algorithm-complexity.md` or ML pages |
 
 ---

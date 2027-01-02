@@ -163,7 +163,7 @@ GraphRAG replaces the flat vector store with a **knowledge graph** built from th
 
 **Best for**: Large corpora where users ask holistic questions ("What are the main themes?", "How does X relate to Y?") rather than specific fact lookups.
 
-See[[graphrag-microsoft]]] for full entity page.
+See [[graphrag-microsoft]] for full entity page.
 
 ---
 

@@ -37,7 +37,7 @@ The elements of the contract:
 ---
 
 ## 2. The Server Side (INF1005 — Express)
-[[server-side-web-development|Server-Side Web Development]]] covers REST API construction in Node.js with Express. The five CRUD routes follow a consistent pattern:
+[[server-side-web-development|Server-Side Web Development]] covers REST API construction in Node.js with Express. The five CRUD routes follow a consistent pattern:
 
 ```javascript
 const express = require('express');
@@ -88,7 +88,7 @@ Key points:
 ---
 
 ## 3. The Client Side (INF2007 — Retrofit)
-[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]] covers Retrofit as Android's REST client. The Retrofit interface mirrors the Express routes exactly, using annotations instead of method names:
+[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]] covers Retrofit as Android's REST client. The Retrofit interface mirrors the Express routes exactly, using annotations instead of method names:
 
 ```kotlin
 interface ItemApiService {
@@ -115,7 +115,7 @@ interface ItemApiService {
 }
 ```
 
-The Retrofit instance is built once (typically in a Hilt module, as shown in[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]]) and injected wherever needed:
+The Retrofit instance is built once (typically in a Hilt module, as shown in [[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]) and injected wherever needed:
 
 ```kotlin
 val retrofit = Retrofit.Builder()
@@ -194,7 +194,7 @@ Android App
 
 ## 6. Coroutine Integration — The INF2007 Async Bridge
 
-The `suspend` keyword on Retrofit interface functions is what makes the Android side work without callbacks or blocking threads. From[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]]:
+The `suspend` keyword on Retrofit interface functions is what makes the Android side work without callbacks or blocking threads. From [[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]:
 
 ```kotlin
 // In the Repository (runs on IO dispatcher)
@@ -213,7 +213,7 @@ fun fetchItem(id: Int) {
 }
 ```
 
-The `viewModelScope` is tied to the ViewModel's lifecycle (from[[android-architecture|Android Architecture]]]). If the user navigates away, the scope is cancelled and any in-flight Retrofit request is automatically cancelled. The Express server will process the request and return a response, but the Android app will ignore it — there is no listener any more.
+The `viewModelScope` is tied to the ViewModel's lifecycle (from [[android-architecture|Android Architecture]]). If the user navigates away, the scope is cancelled and any in-flight Retrofit request is automatically cancelled. The Express server will process the request and return a response, but the Android app will ignore it — there is no listener any more.
 
 The Repository pattern wraps Retrofit and is the architectural boundary between the MVVM ViewModel layer and the network layer. The ViewModel never calls Retrofit directly.
 
@@ -249,7 +249,7 @@ suspend fun loadItem(id: Int): Result<ItemDto> {
 }
 ```
 
-A sealed `Result` class (from[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]]) is the idiomatic way to propagate both outcomes to the ViewModel without throwing.
+A sealed `Result` class (from [[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]) is the idiomatic way to propagate both outcomes to the ViewModel without throwing.
 
 ---
 
@@ -266,7 +266,7 @@ If a developer sets `Content-Type: text/plain` on the server, Retrofit's Gson co
 
 ## 9. MVVM Layer Summary
 
-The full call chain, mapped to MVVM layers from[[android-architecture|Android Architecture]]]:
+The full call chain, mapped to MVVM layers from [[android-architecture|Android Architecture]]:
 
 | MVVM Layer | Android Component | Responsibility |
 |---|---|---|
@@ -281,7 +281,7 @@ The full call chain, mapped to MVVM layers from[[android-architecture|Android Ar
 
 ## See Also
 
--[[server-side-web-development|Server-Side Web Development]]] — Express routes, CRUD pattern, `res.json()`, PDO prepared statements for the database layer
--[[web-fundamentals|Web Fundamentals]]] — HTTP verbs, status codes, request/response structure, `Content-Type` header
--[[android-architecture|Android Architecture]]] — MVVM pattern, Repository, ViewModel, Room for local persistence
--[[kotlin-coroutines|Kotlin, Coroutines, and Android Async]]] — Retrofit interface annotations, `suspend` functions, `viewModelScope`, structured concurrency
+- [[server-side-web-development|Server-Side Web Development]] — Express routes, CRUD pattern, `res.json()`, PDO prepared statements for the database layer
+- [[web-fundamentals|Web Fundamentals]] — HTTP verbs, status codes, request/response structure, `Content-Type` header
+- [[android-architecture|Android Architecture]] — MVVM pattern, Repository, ViewModel, Room for local persistence
+- [[kotlin-coroutines|Kotlin, Coroutines, and Android Async]] — Retrofit interface annotations, `suspend` functions, `viewModelScope`, structured concurrency

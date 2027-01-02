@@ -24,8 +24,8 @@ The study of how people interact with computer systems and how to design interfa
 
 | Page | What It Covers |
 |------|---------------|
-|[[hci-fundamentals\|HCI Fundamentals]]] | Norman's Seven Stages of Action, Gulf of Execution/Evaluation, affordances, signifiers, feedback, conceptual models; Gestalt principles (proximity, similarity, closure, figure/ground); Fitts' Law (movement time); colour theory; typography; WCAG accessibility guidelines |
-|[[needfinding-and-task-analysis\|Needfinding & Task Analysis]]] | Needfinding methods (interviews, surveys, observation, contextual enquiry, diary studies), affinity diagramming, personas, scenarios, task analysis (HTA — Hierarchical Task Analysis), storyboarding; low-fi vs high-fi prototyping; usability evaluation (heuristic evaluation, cognitive walkthrough, A/B testing, think-aloud protocols) |
+| [[hci-fundamentals\|HCI Fundamentals]] | Norman's Seven Stages of Action, Gulf of Execution/Evaluation, affordances, signifiers, feedback, conceptual models; Gestalt principles (proximity, similarity, closure, figure/ground); Fitts' Law (movement time); colour theory; typography; WCAG accessibility guidelines |
+| [[needfinding-and-task-analysis\|Needfinding & Task Analysis]] | Needfinding methods (interviews, surveys, observation, contextual enquiry, diary studies), affinity diagramming, personas, scenarios, task analysis (HTA — Hierarchical Task Analysis), storyboarding; low-fi vs high-fi prototyping; usability evaluation (heuristic evaluation, cognitive walkthrough, A/B testing, think-aloud protocols) |
 | [[ui-animation-principles\|UI Animation Principles]] | Motion as feedback: when to animate, how fast, and how to respect reduced-motion settings |
 
 ---
@@ -43,7 +43,7 @@ The study of how people interact with computer systems and how to design interfa
 
 ## Cross-Domain Connections
 
--[[re-elicitation-hci-needfinding|RE × HCI Needfinding]]] — requirements elicitation (ICT2113) and HCI needfinding use overlapping methods for the same upstream purpose: understanding what users need
--[[requirements-engineering|Requirements Engineering]]] — stakeholder analysis and interview techniques are shared between RE and HCI needfinding
--[[html-and-css|HTML & CSS]]] — WCAG accessibility guidelines from HCI directly constrain front-end implementation choices
--[[web-security-and-devops|Web Security & DevOps]]] — STRIDE's threat model and HCI's threat surface analysis share an approach: enumerate threats by category before designing mitigations
+- [[re-elicitation-hci-needfinding|RE × HCI Needfinding]] — requirements elicitation (ICT2113) and HCI needfinding use overlapping methods for the same upstream purpose: understanding what users need
+- [[requirements-engineering|Requirements Engineering]] — stakeholder analysis and interview techniques are shared between RE and HCI needfinding
+- [[html-and-css|HTML & CSS]] — WCAG accessibility guidelines from HCI directly constrain front-end implementation choices
+- [[web-security-and-devops|Web Security & DevOps]] — STRIDE's threat model and HCI's threat surface analysis share an approach: enumerate threats by category before designing mitigations

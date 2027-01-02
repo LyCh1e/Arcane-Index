@@ -252,7 +252,7 @@ with open("out.txt", "w") as f:
 
 ## Related Pages
 
--[[python-fundamentals|Python Fundamentals]]] — variables, types, control flow
--[[python-functions-and-modules|Python Functions, Modules & Functional Programming]]] — functions, scope, HOFs
--[[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]]] — C file I/O counterpart
--[[INF1002-programming-fundamentals|INF1002 Source Index]]]
+- [[python-fundamentals|Python Fundamentals]] — variables, types, control flow
+- [[python-functions-and-modules|Python Functions, Modules & Functional Programming]] — functions, scope, HOFs
+- [[c-pointers-memory-and-data-structures|C Pointers, Memory & Data Structures]] — C file I/O counterpart
+- [[INF1002-programming-fundamentals|INF1002 Source Index]]

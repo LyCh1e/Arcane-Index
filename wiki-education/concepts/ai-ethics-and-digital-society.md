@@ -188,9 +188,9 @@ Technology has a dynamic, bidirectional relationship with society:
 
 ## Connections
 
--[[ethical-frameworks|Ethical Frameworks]]] — provides the normative grounding for AI ethics analysis
--[[embedded-sensor-fusion-and-edge|Sensor Fusion and Edge Computing]]] — TinyML is the embedded implementation of AI at the edge
--[[ml-foundations|Machine Learning Foundations]]] — technical underpinning of AI systems
--[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]] — unsupervised learning that can produce opaque, unaccountable outputs
--[[privacy-data-protection-and-ip|Privacy, Data Protection, and IP]]] — AI privacy concerns share the same PDPA obligations
--[[wireless-and-iot|Wireless Networking & IoT]]] — IoT data feeds AI surveillance systems
+- [[ethical-frameworks|Ethical Frameworks]] — provides the normative grounding for AI ethics analysis
+- [[embedded-sensor-fusion-and-edge|Sensor Fusion and Edge Computing]] — TinyML is the embedded implementation of AI at the edge
+- [[ml-foundations|Machine Learning Foundations]] — technical underpinning of AI systems
+- [[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]] — unsupervised learning that can produce opaque, unaccountable outputs
+- [[privacy-data-protection-and-ip|Privacy, Data Protection, and IP]] — AI privacy concerns share the same PDPA obligations
+- [[wireless-and-iot|Wireless Networking & IoT]] — IoT data feeds AI surveillance systems

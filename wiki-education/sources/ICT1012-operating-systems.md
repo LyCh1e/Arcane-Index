@@ -40,11 +40,11 @@ tags: [source, operating-systems, processes, scheduling, synchronisation, memory
 
 | Page | Chapters Covered |
 |------|-----------------|
-|[[os-processes-and-threads\|OS Fundamentals, Processes, and Threads]]] | 1, 2, 3, 4 |
-|[[cpu-scheduling-and-synchronisation\|CPU Scheduling and Synchronisation]]] | 5, 6 |
-|[[file-systems\|File Systems (Interface and Implementation)]]] | 7, 7b |
-|[[memory-and-virtual-memory\|Memory Management and Virtual Memory]]] | 8, 9 |
-|[[deadlocks\|Deadlocks]]] | 10 |
+| [[os-processes-and-threads\|OS Fundamentals, Processes, and Threads]] | 1, 2, 3, 4 |
+| [[cpu-scheduling-and-synchronisation\|CPU Scheduling and Synchronisation]] | 5, 6 |
+| [[file-systems\|File Systems (Interface and Implementation)]] | 7, 7b |
+| [[memory-and-virtual-memory\|Memory Management and Virtual Memory]] | 8, 9 |
+| [[deadlocks\|Deadlocks]] | 10 |
 
 ## Relationship to ICT1011
 

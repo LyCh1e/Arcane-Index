@@ -157,8 +157,8 @@ All estimation is uncertain; the goal is a **credible range** that allows for ri
 
 ## Related Pages
 
--[[sdlc-models|SDLC Models]]] — project management activities vary by model
--[[uml-modelling|UML Modelling]]] — use case diagrams feed UCP estimation
--[[software-configuration-management|Software Configuration Management]]] — version control and CI/CD support the execution phase
--[[scrum-framework|Scrum Framework]]] — Agile alternative to plan-driven PM (velocity, burn-down, Sprint Planning)
--[[INF2001-intro-software-engineering|INF2001 Source Index]]]
+- [[sdlc-models|SDLC Models]] — project management activities vary by model
+- [[uml-modelling|UML Modelling]] — use case diagrams feed UCP estimation
+- [[software-configuration-management|Software Configuration Management]] — version control and CI/CD support the execution phase
+- [[scrum-framework|Scrum Framework]] — Agile alternative to plan-driven PM (velocity, burn-down, Sprint Planning)
+- [[INF2001-intro-software-engineering|INF2001 Source Index]]

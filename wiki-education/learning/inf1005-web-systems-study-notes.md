@@ -272,7 +272,7 @@ Dense Q&A and definition cards for exam preparation. Covers networking, HTML/CSS
 
 ## See Also
 
--[[web-fundamentals|Web Fundamentals]]]
--[[html-and-css|HTML and CSS]]]
--[[javascript-fundamentals|JavaScript Fundamentals]]]
--[[web-security-and-devops|Web Security and DevOps]]]
+- [[web-fundamentals|Web Fundamentals]]
+- [[html-and-css|HTML and CSS]]
+- [[javascript-fundamentals|JavaScript Fundamentals]]
+- [[web-security-and-devops|Web Security and DevOps]]

@@ -76,7 +76,7 @@ Sample minimal diagram from the lab:
 
 ## Related
 
--[[microsoft-threat-modeling-tool]]] — tool reference (install, full workflow, status system)
--[[threat-modeling]]] — theory: trust boundaries, DFDs, STRIDE, attack trees, mis-actor model
--[[secure-software-requirements]]] — upstream step: CIA+AAA requirements feed into threat modeling
--[[ICT2216-secure-software-development]]] — source course
+- [[microsoft-threat-modeling-tool]] — tool reference (install, full workflow, status system)
+- [[threat-modeling]] — theory: trust boundaries, DFDs, STRIDE, attack trees, mis-actor model
+- [[secure-software-requirements]] — upstream step: CIA+AAA requirements feed into threat modeling
+- [[ICT2216-secure-software-development]] — source course

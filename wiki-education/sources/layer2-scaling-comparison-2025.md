@@ -88,4 +88,4 @@ Cross-rollup interoperability protocols are maturing in 2025–2026, enabling as
 
 ## Contribution to Wiki
 
-Extends the scalability section of[[blockchain-technology]]] with live market data and precise performance figures. Connects to[[tcp-ip-network-model]]] (network-layer analogy) and[[secure-design-implementation]]] (bridge security as a design concern).
+Extends the scalability section of [[blockchain-technology]] with live market data and precise performance figures. Connects to [[tcp-ip-network-model]] (network-layer analogy) and [[secure-design-implementation]] (bridge security as a design concern).

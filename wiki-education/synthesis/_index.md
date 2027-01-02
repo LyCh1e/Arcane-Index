@@ -12,23 +12,23 @@ Evolving "state of my understanding" pages — where disparate concepts, sources
 
 | Page | Domain | Last Updated | Maturity |
 |------|--------|-------------|---------|
-|[[dip-hilt-dependency-injection\|DIP in Practice: How Hilt Implements the Dependency Inversion Principle]]] | software-engineering / mobile-development | 2026-05-12 | established |
-|[[data-mapper-repository-room-retrofit\|Data Mapper & Repository: Bridging ICT2112 Patterns and Android's Room + Retrofit]]] | software-engineering / mobile-development | 2026-05-12 | established |
-|[[re-elicitation-cia-aaa-security-requirements\|Security Requirements Are RE: McCall's Integrity ↔ CIA-AAA]]] | software-engineering / secure-software-development | 2026-05-12 | established |
-|[[re-elicitation-hci-needfinding\|Same Questions, Different Lenses: RE Elicitation ↔ HCI Needfinding]]] | software-engineering / hci | 2026-05-12 | established |
-|[[maths-to-ml-bridge\|Mathematics → Machine Learning: The Full Bridge]]] | mathematics / machine-learning | 2026-05-15 | established |
-|[[web-security-ssdlc-bridge\|Web Security ↔ SSDLC: Code-Level Attacks Map to Process-Level Defences]]] | web-development / secure-software-development | 2026-05-15 | established |
-|[[ict1011-ict1012-architecture-bridge\|Computer Architecture → Operating Systems: The Hardware–OS Handover]]] | computer-architecture / operating-systems | 2026-05-15 | established |
-|[[rest-api-cross-stack\|REST APIs Across the Full Stack: Android ↔ Express ↔ HTTP]]] | mobile-development / web-development | 2026-05-15 | established |
-|[[research-blockchain-technology\|Research: Blockchain Technology]]] | blockchain | 2026-06-12 | developing |
-|[[research-context-compression-llm\|Research: Context Compression of Chats with LLMs]]] | ai-engineering | 2026-06-21 | developing |
-|[[research-rag\|Research: Retrieval-Augmented Generation (RAG)]]] | ai-engineering | 2026-06-23 | developing |
-|[[research-ai-workflows\|Research: AI Workflows]]] | ai-engineering | 2026-06-23 | developing |
-|[[research-data-mapping\|Research: Data Mapping]]] | data-engineering | 2026-06-25 | developing |
-|[[research-kubernetes\|Research: Kubernetes]]] | devops | 2026-06-26 | developing |
-|[[research-simple-saas-ideas\|Research: Simple SaaS Ideas Built From the Vault]]] | business / software-engineering | 2026-10-12 | developing |
-|[[research-game-saas-ideas\|Research: Niche SaaS Ideas for Game Communities]]] | business / software-engineering | 2026-10-12 | developing |
-|[[research-non-game-niche-saas\|Research: Niche SaaS Ideas Beyond Games]]] | business / software-engineering | 2026-10-12 | developing |
+| [[dip-hilt-dependency-injection\|DIP in Practice: How Hilt Implements the Dependency Inversion Principle]] | software-engineering / mobile-development | 2026-05-12 | established |
+| [[data-mapper-repository-room-retrofit\|Data Mapper & Repository: Bridging ICT2112 Patterns and Android's Room + Retrofit]] | software-engineering / mobile-development | 2026-05-12 | established |
+| [[re-elicitation-cia-aaa-security-requirements\|Security Requirements Are RE: McCall's Integrity ↔ CIA-AAA]] | software-engineering / secure-software-development | 2026-05-12 | established |
+| [[re-elicitation-hci-needfinding\|Same Questions, Different Lenses: RE Elicitation ↔ HCI Needfinding]] | software-engineering / hci | 2026-05-12 | established |
+| [[maths-to-ml-bridge\|Mathematics → Machine Learning: The Full Bridge]] | mathematics / machine-learning | 2026-05-15 | established |
+| [[web-security-ssdlc-bridge\|Web Security ↔ SSDLC: Code-Level Attacks Map to Process-Level Defences]] | web-development / secure-software-development | 2026-05-15 | established |
+| [[ict1011-ict1012-architecture-bridge\|Computer Architecture → Operating Systems: The Hardware–OS Handover]] | computer-architecture / operating-systems | 2026-05-15 | established |
+| [[rest-api-cross-stack\|REST APIs Across the Full Stack: Android ↔ Express ↔ HTTP]] | mobile-development / web-development | 2026-05-15 | established |
+| [[research-blockchain-technology\|Research: Blockchain Technology]] | blockchain | 2026-06-12 | developing |
+| [[research-context-compression-llm\|Research: Context Compression of Chats with LLMs]] | ai-engineering | 2026-06-21 | developing |
+| [[research-rag\|Research: Retrieval-Augmented Generation (RAG)]] | ai-engineering | 2026-06-23 | developing |
+| [[research-ai-workflows\|Research: AI Workflows]] | ai-engineering | 2026-06-23 | developing |
+| [[research-data-mapping\|Research: Data Mapping]] | data-engineering | 2026-06-25 | developing |
+| [[research-kubernetes\|Research: Kubernetes]] | devops | 2026-06-26 | developing |
+| [[research-simple-saas-ideas\|Research: Simple SaaS Ideas Built From the Vault]] | business / software-engineering | 2026-10-12 | developing |
+| [[research-game-saas-ideas\|Research: Niche SaaS Ideas for Game Communities]] | business / software-engineering | 2026-10-12 | developing |
+| [[research-non-game-niche-saas\|Research: Niche SaaS Ideas Beyond Games]] | business / software-engineering | 2026-10-12 | developing |
 | [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | 2026-12-17 | developing |
 | [[research-nodejs-react-java-spring-boot\|Research: Node.js, React Libraries, Java and Spring Boot]] | web-development | 2026-12-27 | developing |
 | [[research-react-spring-microservices-mysql\|Research: React, Spring Boot Microservices and MySQL or MariaDB]] | software-engineering | 2026-12-30 | developing |

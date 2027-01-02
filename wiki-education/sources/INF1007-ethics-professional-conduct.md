@@ -34,15 +34,15 @@ Singapore Institute of Technology — module covering ethical theory, profession
 
 | Concept | Address |
 |---------|---------|
-|[[ethical-frameworks\|Ethical Frameworks]]] | c-000061 |
-|[[behavioural-ethics-and-workplace\|Behavioural Ethics and Workplace Ethics]]] | c-000062 |
-|[[privacy-data-protection-and-ip\|Privacy, Data Protection, and Intellectual Property]]] | c-000063 |
-|[[ai-ethics-and-digital-society\|AI Ethics and the Digital Society]]] | c-000064 |
+| [[ethical-frameworks\|Ethical Frameworks]] | c-000061 |
+| [[behavioural-ethics-and-workplace\|Behavioural Ethics and Workplace Ethics]] | c-000062 |
+| [[privacy-data-protection-and-ip\|Privacy, Data Protection, and Intellectual Property]] | c-000063 |
+| [[ai-ethics-and-digital-society\|AI Ethics and the Digital Society]] | c-000064 |
 
 ## Cross-References to Existing Concepts
 
 | Concept | Relevance |
 |---------|-----------|
-|[[secure-software-requirements\|Secure Software Requirements (CIA + AAA)]]] | CIA triad appears in L8 (Information Security); ICT2216 covers it in depth |
-|[[owasp-top-10\|OWASP Top 10]]] | Security-by-design principles reinforce professional duty to build secure systems |
-|[[threat-modeling\|Threat Modeling]]] | Privacy threats and data protection obligations are relevant to threat modelling |
+| [[secure-software-requirements\|Secure Software Requirements (CIA + AAA)]] | CIA triad appears in L8 (Information Security); ICT2216 covers it in depth |
+| [[owasp-top-10\|OWASP Top 10]] | Security-by-design principles reinforce professional duty to build secure systems |
+| [[threat-modeling\|Threat Modeling]] | Privacy threats and data protection obligations are relevant to threat modelling |

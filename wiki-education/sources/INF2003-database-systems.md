@@ -50,12 +50,12 @@ Full lecture notes from a two-part module: the first half covers classical relat
 
 ## Key Concepts Generated
 
--[[relational-database-fundamentals]]] — DB/DBMS basics, data abstraction, ACID, 6 design stages, relational model, keys, integrity constraints
--[[relational-algebra-and-sql]]] — Full RA operator set, SQL DDL/DML, aggregates, set operations, subqueries, optimisation
--[[database-normalisation]]] — FDs, Armstrong's axioms, closure, 1NF/BCNF, lossless and dependency-preserving decomposition
--[[er-diagrams]]] — ER model, entity/attribute/relationship types, ER→schema conversion
--[[database-indexing-transactions]]] — Hash index, B+ tree, ACID transactions, schedules, concurrency control, recovery
--[[nosql-and-data-warehousing]]] — NoSQL types, MongoDB, when to use NoSQL, ETL, star/snowflake schema, OLAP
+- [[relational-database-fundamentals]] — DB/DBMS basics, data abstraction, ACID, 6 design stages, relational model, keys, integrity constraints
+- [[relational-algebra-and-sql]] — Full RA operator set, SQL DDL/DML, aggregates, set operations, subqueries, optimisation
+- [[database-normalisation]] — FDs, Armstrong's axioms, closure, 1NF/BCNF, lossless and dependency-preserving decomposition
+- [[er-diagrams]] — ER model, entity/attribute/relationship types, ER→schema conversion
+- [[database-indexing-transactions]] — Hash index, B+ tree, ACID transactions, schedules, concurrency control, recovery
+- [[nosql-and-data-warehousing]] — NoSQL types, MongoDB, when to use NoSQL, ETL, star/snowflake schema, OLAP
 
 ---
 

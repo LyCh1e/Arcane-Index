@@ -26,7 +26,7 @@ The PSM I certification track is currently active, using the 2020 Scrum Guide as
 
 | Page | What It Covers |
 |------|---------------|
-|[[scrum-framework\|Scrum Framework]]] | Scrum theory (empiricism, lean thinking), the three pillars, five values, three accountabilities (Scrum Master, Product Owner, Developers), five events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), three artefacts (Product Backlog, Sprint Backlog, Increment) with commitments, Definition of Done, scaled Scrum |
+| [[scrum-framework\|Scrum Framework]] | Scrum theory (empiricism, lean thinking), the three pillars, five values, three accountabilities (Scrum Master, Product Owner, Developers), five events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), three artefacts (Product Backlog, Sprint Backlog, Increment) with commitments, Definition of Done, scaled Scrum |
 
 ---
 
@@ -34,9 +34,9 @@ The PSM I certification track is currently active, using the 2020 Scrum Guide as
 
 | Page | Purpose |
 |------|---------|
-|[[scrum-open-assessment-study-notes\|Scrum Open Assessment Study Notes]]] | 30-question quiz review; score 96.7% (29/30) |
-|[[scrum-master-exam-study-notes\|Scrum Master Exam Study Notes (80 Questions)]]] | Full PSM I mock exam drill |
-|[[psm1-cheatsheet-study-notes\|PSM I Cheatsheet Study Notes]]] | Condensed reference from ambaena/scrum-psm1-cheatsheet |
+| [[scrum-open-assessment-study-notes\|Scrum Open Assessment Study Notes]] | 30-question quiz review; score 96.7% (29/30) |
+| [[scrum-master-exam-study-notes\|Scrum Master Exam Study Notes (80 Questions)]] | Full PSM I mock exam drill |
+| [[psm1-cheatsheet-study-notes\|PSM I Cheatsheet Study Notes]] | Condensed reference from ambaena/scrum-psm1-cheatsheet |
 
 ---
 
@@ -54,6 +54,6 @@ The PSM I certification track is currently active, using the 2020 Scrum Guide as
 
 ## Cross-Domain Connections
 
--[[requirements-engineering\|Requirements Engineering]]] — Product Backlog refinement is a form of requirements elicitation; user stories (lightweight RCM) map directly to Backlog Items
--[[re-elicitation-hci-needfinding\|RE × HCI Needfinding]]] — Sprint Reviews serve the same feedback function as HCI usability testing: inspect the real artefact against real user needs
--[[software-design-process\|Software Design Process]]] — Sprints are the execution unit; the design process (ICT2112) describes what happens inside each Sprint at the technical level
+- [[requirements-engineering\|Requirements Engineering]] — Product Backlog refinement is a form of requirements elicitation; user stories (lightweight RCM) map directly to Backlog Items
+- [[re-elicitation-hci-needfinding\|RE × HCI Needfinding]] — Sprint Reviews serve the same feedback function as HCI usability testing: inspect the real artefact against real user needs
+- [[software-design-process\|Software Design Process]] — Sprints are the execution unit; the design process (ICT2112) describes what happens inside each Sprint at the technical level

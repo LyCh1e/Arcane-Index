@@ -80,4 +80,4 @@ ACON occupies category 2, extended to the agentic setting.
 
 ## Relevance to Wiki
 
-Primary empirical grounding for the agentic context compression section of[[context-compression-llm]]].
+Primary empirical grounding for the agentic context compression section of [[context-compression-llm]].

@@ -92,4 +92,4 @@ Graded across six dimensions (0–5 scale) using GPT-5.2 as an LLM judge:
 
 ## Relevance to Wiki
 
-Empirical grounding for the "Production Strategy Comparison" table in[[context-compression-llm]]] and the open questions on artifact tracking in[[research-context-compression-llm]]].
+Empirical grounding for the "Production Strategy Comparison" table in [[context-compression-llm]] and the open questions on artifact tracking in [[research-context-compression-llm]].

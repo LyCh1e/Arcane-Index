@@ -105,4 +105,4 @@ Rather than pre-loading all data into the system prompt:
 
 ## Relevance to Wiki
 
-Primary reference for the "Practical Recommendations" section in[[context-compression-llm]]] and the Anthropic compaction approach in[[research-context-compression-llm]]].
+Primary reference for the "Practical Recommendations" section in [[context-compression-llm]] and the Anthropic compaction approach in [[research-context-compression-llm]].

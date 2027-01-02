@@ -51,6 +51,6 @@ Szabo has consistently denied being Satoshi.
 
 ## Related
 
--[[blockchain-technology]]]
--[[satoshi-nakamoto]]]
--[[vitalik-buterin]]]
+- [[blockchain-technology]]
+- [[satoshi-nakamoto]]
+- [[vitalik-buterin]]

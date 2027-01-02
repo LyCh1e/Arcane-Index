@@ -42,7 +42,7 @@ Anthropic's canonical definition (2024) draws a precise line:
 | **Reliability** | Higher — deterministic paths | Lower — LLM decides, can make unexpected choices |
 | **Cost** | Lower — fewer LLM calls | Higher — more reasoning loops |
 
-**Rule of thumb**: start with a workflow. Only move to a fully autonomous agent when the task is genuinely open-ended and you cannot predict the steps needed. (Source:[[anthropic-building-effective-agents]]])
+**Rule of thumb**: start with a workflow. Only move to a fully autonomous agent when the task is genuinely open-ended and you cannot predict the steps needed. (Source: [[anthropic-building-effective-agents]])
 
 ---
 
@@ -50,7 +50,7 @@ Anthropic's canonical definition (2024) draws a precise line:
 
 The primitive building block of any AI workflow is an **augmented LLM** — a model enhanced with:
 
-- **Retrieval**: the ability to search external knowledge (RAG — see[[retrieval-augmented-generation]]])
+- **Retrieval**: the ability to search external knowledge (RAG — see [[retrieval-augmented-generation]])
 - **Tools**: callable functions — APIs, databases, code executors, web search
 - **Memory**: short-term (context window), long-term (external stores), episodic (past interactions)
 
@@ -76,7 +76,7 @@ Sequences and coordinates steps, manages state across tool calls, handles retrie
 
 ## The Five Anthropic Workflow Patterns
 
-Published in *Building Effective Agents* (Anthropic, December 2024). These are the fundamental reusable patterns for composing AI workflows. (Source:[[anthropic-building-effective-agents]]])
+Published in *Building Effective Agents* (Anthropic, December 2024). These are the fundamental reusable patterns for composing AI workflows. (Source: [[anthropic-building-effective-agents]])
 
 ---
 
@@ -216,15 +216,15 @@ From Anthropic's *Building Effective Agents* (2024):
 
 ## Observability
 
-Production AI workflows require dedicated observability tooling beyond traditional APM. See[[ai-workflow-orchestration]]] for the tool landscape. Key metrics: trace per LLM call, token cost per workflow run, tool call latency, faithfulness of retrieved context, task success rate.
+Production AI workflows require dedicated observability tooling beyond traditional APM. See [[ai-workflow-orchestration]] for the tool landscape. Key metrics: trace per LLM call, token cost per workflow run, tool call latency, faithfulness of retrieved context, task success rate.
 
 ---
 
 ## Cross-Domain Connections
 
-- **RAG**:[[retrieval-augmented-generation]]] is the retrieval component of an augmented LLM and is used in nearly every AI workflow that needs external knowledge.
-- **MCP**:[[mcp-model-context-protocol]]] is the standardised protocol layer through which AI workflows access tools and resources — MCP servers are the tool backends that workflow agents call.
-- **Context compression**:[[context-compression-llm]]] applies when workflow history or retrieved context exceeds the context window.
+- **RAG**: [[retrieval-augmented-generation]] is the retrieval component of an augmented LLM and is used in nearly every AI workflow that needs external knowledge.
+- **MCP**: [[mcp-model-context-protocol]] is the standardised protocol layer through which AI workflows access tools and resources — MCP servers are the tool backends that workflow agents call.
+- **Context compression**: [[context-compression-llm]] applies when workflow history or retrieved context exceeds the context window.
 
 ---
 

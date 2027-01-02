@@ -18,8 +18,26 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "b6b8ab2a45f8e749",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "INF2009 - Edge Computing and Analytics Exam Notes"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -194,8 +212,9 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "aa21592bb12da3f9",
+  "active": "b6b8ab2a45f8e749",
   "lastOpenFiles": [
+    "study-notes/ICT2215 - Mobile Security Exam Notes.md",
     "wiki-education/meta/lint-report-2027-01-02.md",
     "study-notes/index.md",
     "study-notes/INTERN - Intern Prep Notes.md",
@@ -223,7 +242,6 @@
     "wiki-finance/sources/bui-nguyen-2026-adaptivetrend-crypto-perps.md",
     "wiki-finance/sources/moskowitz-ooi-pedersen-2012-time-series-momentum.md",
     "wiki-finance/sources/schmeling-schrimpf-todorov-2025-crypto-carry.md",
-    "wiki-finance/sources/he-manela-ross-von-wachter-2024-fundamentals-of-perpetual-futures.md",
     "skills/magic-ui/references",
     "skills/magic-ui",
     "skills/write-swift/LICENSE",

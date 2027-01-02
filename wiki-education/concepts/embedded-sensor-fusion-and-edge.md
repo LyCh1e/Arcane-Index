@@ -274,11 +274,11 @@ An **actuator** converts a controller command signal into a change in a physical
 
 ## Connections
 
--[[embedded-systems-fundamentals|Embedded Systems Fundamentals]]] — hardware platform, real-time constraints
--[[embedded-io-and-interrupts|Embedded I/O and Interrupts]]] — ADC used to digitise sensor signals
--[[ml-foundations|Machine Learning Foundations]]] — ML algorithms deployed via TinyML
--[[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]]] — unsupervised learning applicable at edge
--[[wireless-and-iot|Wireless Networking & IoT]]] — edge nodes communicate via IoT protocols
+- [[embedded-systems-fundamentals|Embedded Systems Fundamentals]] — hardware platform, real-time constraints
+- [[embedded-io-and-interrupts|Embedded I/O and Interrupts]] — ADC used to digitise sensor signals
+- [[ml-foundations|Machine Learning Foundations]] — ML algorithms deployed via TinyML
+- [[clustering-and-dimensionality-reduction|Clustering & Dimensionality Reduction]] — unsupervised learning applicable at edge
+- [[wireless-and-iot|Wireless Networking & IoT]] — edge nodes communicate via IoT protocols
 - [[edge-computing-fundamentals]] — edge architecture and use cases in depth (INF2009)
 - [[model-quantisation]] and [[model-pruning-and-distillation]] — the optimisation techniques above in detail
 - [[collaborative-inference]] — decision-level fusion across devices

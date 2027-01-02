@@ -9,7 +9,7 @@ updated: 2026-05-25
 
 # Bugs and Lessons — Vite + React SPA Migration from UMD Prototype
 
-Lessons from migrating the TrialGuard prototype (UMD/CDN React) to a proper Vite + React 18 + React Router v6 SPA. See[[ict2216-project-vite-refactor]]] for the full worked example.
+Lessons from migrating the TrialGuard prototype (UMD/CDN React) to a proper Vite + React 18 + React Router v6 SPA. See [[ict2216-project-vite-refactor]] for the full worked example.
 
 ---
 

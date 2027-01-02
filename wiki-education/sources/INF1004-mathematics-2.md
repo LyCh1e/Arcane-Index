@@ -33,11 +33,11 @@ Two-part module covering applied mathematics for computing:
 
 | Concept | Domain | Complexity |
 |---------|--------|------------|
-|[[descriptive-statistics\|Descriptive Statistics]]] | mathematics | medium |
-|[[probability-theory\|Probability Theory]]] | mathematics | medium |
-|[[probability-distributions\|Probability Distributions]]] | mathematics | high |
-|[[linear-algebra-matrices\|Linear Algebra & Matrices]]] | mathematics | high |
-|[[eigenvalues-and-svd\|Eigenvalues, Diagonalisation & SVD]]] | mathematics | high |
+| [[descriptive-statistics\|Descriptive Statistics]] | mathematics | medium |
+| [[probability-theory\|Probability Theory]] | mathematics | medium |
+| [[probability-distributions\|Probability Distributions]] | mathematics | high |
+| [[linear-algebra-matrices\|Linear Algebra & Matrices]] | mathematics | high |
+| [[eigenvalues-and-svd\|Eigenvalues, Diagonalisation & SVD]] | mathematics | high |
 
 ## Key References
 

@@ -33,22 +33,22 @@ Singapore Institute of Technology — module covering embedded software design a
 
 | Concept | Address |
 |---------|---------|
-|[[embedded-systems-fundamentals\|Embedded Systems Fundamentals]]] | c-000054 |
-|[[embedded-io-and-interrupts\|Embedded I/O and Interrupts]]] | c-000055 |
-|[[embedded-timers-and-rtos\|Timers, PWM, RTOS, and FSM]]] | c-000056 |
-|[[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]]] | c-000057 |
-|[[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]]] | c-000058 |
+| [[embedded-systems-fundamentals\|Embedded Systems Fundamentals]] | c-000054 |
+| [[embedded-io-and-interrupts\|Embedded I/O and Interrupts]] | c-000055 |
+| [[embedded-timers-and-rtos\|Timers, PWM, RTOS, and FSM]] | c-000056 |
+| [[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]] | c-000057 |
+| [[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]] | c-000058 |
 
 ## Cross-References to Existing Concepts
 
 | Concept | Relevance |
 |---------|-----------|
-|[[c-programming-fundamentals\|C Programming Fundamentals]]] | Embedded systems are predominantly programmed in C |
-|[[c-pointers-memory-and-data-structures\|C Pointers, Memory & Data Structures]]] | Pointer-heavy embedded code; manual memory management |
-|[[os-processes-and-threads\|OS Fundamentals, Processes, and Threads]]] | RTOS parallels general OS process model |
-|[[cpu-scheduling-and-synchronisation\|CPU Scheduling and Synchronisation]]] | Embedded scheduling algorithms (RMS, EDF, LST) |
-|[[sdlc-models\|SDLC Models]]] | V-Model is the dominant SDLC for embedded |
-|[[software-testing-fundamentals\|Software Testing Fundamentals]]] | Unit/integration/system testing with hardware-specific constraints |
+| [[c-programming-fundamentals\|C Programming Fundamentals]] | Embedded systems are predominantly programmed in C |
+| [[c-pointers-memory-and-data-structures\|C Pointers, Memory & Data Structures]] | Pointer-heavy embedded code; manual memory management |
+| [[os-processes-and-threads\|OS Fundamentals, Processes, and Threads]] | RTOS parallels general OS process model |
+| [[cpu-scheduling-and-synchronisation\|CPU Scheduling and Synchronisation]] | Embedded scheduling algorithms (RMS, EDF, LST) |
+| [[sdlc-models\|SDLC Models]] | V-Model is the dominant SDLC for embedded |
+| [[software-testing-fundamentals\|Software Testing Fundamentals]] | Unit/integration/system testing with hardware-specific constraints |
 
 ## Key Hardware Platform
 

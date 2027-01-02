@@ -30,11 +30,11 @@ Together they teach: what a variable actually is in memory, how functions work a
 
 | Page | Language | Topics |
 |---|---|---|
-|[[python-fundamentals\|Python Fundamentals]]] | Python | Variables, types, operators, control flow, I/O, f-strings |
-|[[python-data-structures-and-io\|Python Data Structures & File I/O]]] | Python | Strings, lists, tuples, dicts, comprehensions, file I/O |
-|[[python-functions-and-modules\|Python Functions, Modules & Functional Programming]]] | Python | Functions, scope, modules, HOFs, lambda, recursion |
-|[[c-programming-fundamentals\|C Programming Fundamentals]]] | C | Compilation, data types, printf/scanf, control flow, arrays, strings |
-|[[c-pointers-memory-and-data-structures\|C Pointers, Memory & Data Structures]]] | C | Pointers, dynamic memory, structs, linked lists, file I/O |
+| [[python-fundamentals\|Python Fundamentals]] | Python | Variables, types, operators, control flow, I/O, f-strings |
+| [[python-data-structures-and-io\|Python Data Structures & File I/O]] | Python | Strings, lists, tuples, dicts, comprehensions, file I/O |
+| [[python-functions-and-modules\|Python Functions, Modules & Functional Programming]] | Python | Functions, scope, modules, HOFs, lambda, recursion |
+| [[c-programming-fundamentals\|C Programming Fundamentals]] | C | Compilation, data types, printf/scanf, control flow, arrays, strings |
+| [[c-pointers-memory-and-data-structures\|C Pointers, Memory & Data Structures]] | C | Pointers, dynamic memory, structs, linked lists, file I/O |
 | [[rust-fundamentals\|Rust Fundamentals]] | Rust | Types, enums, `match`, `Option`, strings, iterators |
 | [[rust-ownership-and-borrowing\|Rust Ownership, Borrowing and Lifetimes]] | Rust | Moves, references, lifetimes, smart pointers |
 | [[rust-traits-generics-and-error-handling\|Rust Traits, Generics and Error Handling]] | Rust | Traits, dispatch, `Result`, `?` |
@@ -54,7 +54,7 @@ Together they teach: what a variable actually is in memory, how functions work a
 
 | Source | Type |
 |---|---|
-|[[INF1002-programming-fundamentals\|INF1002 Programming Fundamentals]]] | Course notes (SIT) |
+| [[INF1002-programming-fundamentals\|INF1002 Programming Fundamentals]] | Course notes (SIT) |
 | [[rust-official-documentation\|Rust Official Documentation]] | Documentation (self-study) |
 | [[research-programming-languages\|Research: Programming Languages]] | Autoresearch synthesis with seven sources |
 
@@ -79,7 +79,7 @@ Together they teach: what a variable actually is in memory, how functions work a
 
 | Domain | Connection |
 |---|---|
-|[[computer-science\|Computer Science]]] | Linked lists, recursion, and algorithmic thinking taught here extend to[[data-structures-fundamentals\|Data Structures]]] and[[algorithm-complexity\|Algorithm Complexity]]] |
-|[[operating-systems\|Operating Systems]]] | C is the language of OS internals; pointers and memory layout connect to[[memory-and-virtual-memory\|Virtual Memory]]] and[[os-processes-and-threads\|Processes & Threads]]] |
-|[[computer-architecture\|Computer Architecture]]] | The compilation pipeline (C → assembly → machine code) connects to[[assembly-programming-msp430\|Assembly Programming]]] |
-|[[software-engineering\|Software Engineering]]] | Python functions, modules, and HOFs are prerequisites for[[python-functions-and-modules\|functional patterns]]] used in data science and scripting |
+| [[computer-science\|Computer Science]] | Linked lists, recursion, and algorithmic thinking taught here extend to [[data-structures-fundamentals\|Data Structures]] and [[algorithm-complexity\|Algorithm Complexity]] |
+| [[operating-systems\|Operating Systems]] | C is the language of OS internals; pointers and memory layout connect to [[memory-and-virtual-memory\|Virtual Memory]] and [[os-processes-and-threads\|Processes & Threads]] |
+| [[computer-architecture\|Computer Architecture]] | The compilation pipeline (C → assembly → machine code) connects to [[assembly-programming-msp430\|Assembly Programming]] |
+| [[software-engineering\|Software Engineering]] | Python functions, modules, and HOFs are prerequisites for [[python-functions-and-modules\|functional patterns]] used in data science and scripting |

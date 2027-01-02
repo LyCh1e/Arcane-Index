@@ -73,4 +73,4 @@ Nigeria's eNaira recorded approximately ₦22 billion in transactions through 20
 
 ## Contribution to Wiki
 
-This source informs the enterprise/government adoption dimension of[[blockchain-technology]]], specifically the intersection of centralised digital currency and distributed ledger principles. CBDCs represent a hybrid model — state-controlled money supply on a permissioned ledger, distinct from Bitcoin/Ethereum's trustless design.
+This source informs the enterprise/government adoption dimension of [[blockchain-technology]], specifically the intersection of centralised digital currency and distributed ledger principles. CBDCs represent a hybrid model — state-controlled money supply on a permissioned ledger, distinct from Bitcoin/Ethereum's trustless design.

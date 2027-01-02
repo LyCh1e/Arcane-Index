@@ -37,7 +37,7 @@ The full 2020 Scrum Guide, covering:
 
 | Page | Description |
 |------|-------------|
-|[[scrum-open-assessment-study-notes]]] | 30-question Scrum Open Assessment study notes (29/30, 96.7%) — common traps, role/event/artifact Q&A, key facts reference table |
+| [[scrum-open-assessment-study-notes]] | 30-question Scrum Open Assessment study notes (29/30, 96.7%) — common traps, role/event/artifact Q&A, key facts reference table |
 
 ## Key Facts
 
@@ -52,5 +52,5 @@ The full 2020 Scrum Guide, covering:
 
 ## Related
 
--[[requirements-engineering]]] — Product Backlog management is a specialised form of requirements elicitation and ordering
--[[software-design-process]]] — Sprint Planning and the Sprint Backlog feed into the design and construction phases
+- [[requirements-engineering]] — Product Backlog management is a specialised form of requirements elicitation and ordering
+- [[software-design-process]] — Sprint Planning and the Sprint Backlog feed into the design and construction phases

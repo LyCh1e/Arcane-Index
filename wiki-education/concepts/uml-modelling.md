@@ -294,9 +294,9 @@ Class diagrams live at the class level; component diagrams live at the component
 
 ## Related Pages
 
--[[sdlc-models|SDLC Models]]] — where each diagram fits in the lifecycle
--[[requirements-engineering|Requirements Engineering]]] — elicitation feeds into use cases
--[[software-design-process|Software Design Process]]] — design activities use class/component/sequence diagrams
--[[software-architecture-patterns|Software Architecture Patterns]]] — architectural diagrams (C4, 4+1)
--[[oop-four-pillars|OOP Four Pillars]]] — principles behind class diagram design
--[[INF2001-intro-software-engineering|INF2001 Source Index]]]
+- [[sdlc-models|SDLC Models]] — where each diagram fits in the lifecycle
+- [[requirements-engineering|Requirements Engineering]] — elicitation feeds into use cases
+- [[software-design-process|Software Design Process]] — design activities use class/component/sequence diagrams
+- [[software-architecture-patterns|Software Architecture Patterns]] — architectural diagrams (C4, 4+1)
+- [[oop-four-pillars|OOP Four Pillars]] — principles behind class diagram design
+- [[INF2001-intro-software-engineering|INF2001 Source Index]]

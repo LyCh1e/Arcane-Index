@@ -79,4 +79,4 @@ Price feed spoofing distorts on-chain value calculations:
 
 ## Contribution to Wiki
 
-This source grounds the security section of[[blockchain-technology]]] with concrete loss figures and attack mechanics. It complements[[threat-modeling]]] (STRIDE) and[[owasp-top-10]]] by providing blockchain-specific attack taxonomy.
+This source grounds the security section of [[blockchain-technology]] with concrete loss figures and attack mechanics. It complements [[threat-modeling]] (STRIDE) and [[owasp-top-10]] by providing blockchain-specific attack taxonomy.

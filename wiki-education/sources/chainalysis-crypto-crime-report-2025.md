@@ -67,4 +67,4 @@ DPRK-affiliated groups (Lazarus Group, TraderTraitor) remain the single largest 
 
 ## Contribution to Wiki
 
-Grounds the threat model section of[[blockchain-technology]]] with authoritative loss statistics. Connects to[[security-by-design-principles]]] (private key management as design concern) and[[owasp-top-10]]].
+Grounds the threat model section of [[blockchain-technology]] with authoritative loss statistics. Connects to [[security-by-design-principles]] (private key management as design concern) and [[owasp-top-10]].
