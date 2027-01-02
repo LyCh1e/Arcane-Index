@@ -21,7 +21,8 @@ Each link is a persistent URL: republishing to the same URL updates the page's c
 | ICT3112 | https://claude.ai/artifact/8CuL27NdrZqYRu1qBG9rJV | 2026-11-29 |
 | ICT3113 | https://claude.ai/artifact/VC19BXRWz158dszEdJ79G1 | 2026-11-29 |
 | INF2005 | https://claude.ai/artifact/Ar7Qj3yH2fua71nW2rXuUv | 2026-11-23 |
-| INTERN | https://claude.ai/artifact/24VJT5tcYfcpoBhMQ3xehR | 2027-01-01 |
+| INTERN | https://claude.ai/artifact/24VJT5tcYfcpoBhMQ3xehR | 2027-01-02 |
+| INF2009 | https://claude.ai/artifact/9BRCgqei9YFvbJmVkNyjAe | 2027-01-02 |
 
 If a publish ever returns a different URL than the one listed here (for example, if an artefact was deleted), replace the affected row above with the new URL so future runs update the correct page. If a module is removed from `study-notes/index.md`, leave its row here untouched — never delete an Artefact page automatically.
 
@@ -293,6 +294,9 @@ If a publish ever returns a different URL than the one listed here (for example,
 > [!note] INTERN run 4 on 2027-01-01 (scheduled)
 > Republished to the same URL (version 1798727739-6ec8 replaced; it matched run 3's publish, so the live body was not re-read). The module has no topic scope. Three lecture topics plus a `[Lab]` topic: `intern-prep-fund-order-worked-example.md` was last used in run 2 and not in run 3, so it was allowed again, taken from a new angle (identity from the token, idempotency key, React mutation, exercises 3 and 4) to avoid repeating run 2's joins, window functions and outbox. About 1,780 words including code, 3 diagrams and tables; reading-time label at the 10-minute floor. Checks: 0 option length-tell failures, answer positions 5/5/5/5, 0 entity leaks, headless run at phone width clicked all 20 questions (20/20) with no script errors or overflow. The page now has a `<!DOCTYPE>` wrapper, viewport meta and a `claude:search` meta added at publish, as the artifact server requires. ICT3112, ICT3113 and INF2005 are not in the index, so they were skipped.
 
+> [!note] INTERN run 5 and INF2009 run 1 on 2027-01-02 (scheduled)
+> INTERN was republished to the same URL (version 1798814191-83a5 replaced; it matched run 4's publish, so the live body was not re-read). It has no topic scope. Four lecture topics and no `[Lab]` topic: the only lab file was used in run 4, so the same-lab-twice rule skipped it. About 1,420 words including code, 3 diagrams and tables, below the ~2,000 target; reading-time label at the 10-minute floor. INF2009 is new in the index, so it was first-published at a new URL (accent `#6ec1ff`, title "INF2009 Edge Computing and Analytics Study & Quiz"). It has four lecture topics from Weeks 1 to 4 and no lab, because `study-notes/INF2009 ... Exam Notes.md` says no lab has been ingested (`inf2009-lecture-case-studies-worked.md` holds lecture case studies, used only for quiz ideas). About 1,170 words including 1 diagram, also below target. ICT2215 and INF2006 were skipped and have no page: their notes files say they are empty until lecture material is ingested. Checks on both pages: 0 option length-tell failures, answer positions 5/5/5/5, 0 entity leaks, headless run at phone width clicked all 20 questions with no script errors or overflow. Pages built with the project generator (`claude/daily-reading-generator.py`) plus a `<!DOCTYPE>` wrapper, viewport meta and `claude:search` meta. The publish tool warned that the INTERN page was placed inside the live base style; the page's own styles override it.
+
 ## Topic Rotation History
 
 Tracks roughly the last 5 runs' subtopics per module, so the tutor agent can avoid repeating recent content without needing to scan local daily files (there are none). Each run appends its selections to the relevant module's list and prunes older entries down to about 5. A module new to the index simply starts with an empty list here.
@@ -319,6 +323,11 @@ Tracks roughly the last 5 runs' subtopics per module, so the tutor agent can avo
 - 2026-12-30 (run 2, second run today, scheduled): React — Effects for Outside Systems, Not for Derived Data; Spring Boot — JPA Lazy Loading and the N+1 Trap; Microservices — Database per Service and Sagas; [Lab] Fund Order — LEFT JOIN, Window Functions and the Outbox (intern-prep-fund-order-worked-example.md)
 - 2026-12-31 (run 3, scheduled): React — Server State with TanStack Query; Spring Boot — Testing a Service (JUnit, @WebMvcTest, Testcontainers); Microservices — Calling Services with @HttpExchange (timeouts, fallbacks, circuit breaker); SQL — Reading EXPLAIN in MySQL and MariaDB
 - 2027-01-01 (run 4, scheduled): React — Choosing Where State Lives; Spring Boot — Beans, Constructor Injection and Auto-Configuration; SQL — Isolation Levels, Lost Updates and Deadlocks in InnoDB; [Lab] Fund Order — Identity, Idempotency and the Layers (intern-prep-fund-order-worked-example.md)
+- 2027-01-02 (run 5, scheduled, no lab — the fund-order lab was run 4's): React — Memoisation and the React Compiler; Spring Boot — REST Design and Security Basics; Microservices — Containers and Kubernetes for Services; SQL — Composite and Covering Indexes in InnoDB
+
+### INF2009
+
+- 2027-01-02 (run 1, scheduled, no lab — none ingested): Why the Edge — Limits of the Cloud and Four Benefits; Spectrograms, the Mel Scale and MFCCs; Quantisation — Scale, Zero-Point and Errors; Computation Offloading — Where to Compute
 
 ### INF2005
 > Scope since 2026-11-16: Social Engineering (low weight) · System Security and Malware · Network Security and Defences · System and Network Forensics · IoT Security or Attacks only — see "Daily Read Topic Scopes" in `study-notes/index.md`. Earlier entries below include out-of-scope topics.
