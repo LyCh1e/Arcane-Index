@@ -2,13 +2,44 @@
 type: meta
 status: established
 title: "Operation Log"
-updated: 2026-12-30
+updated: 2027-01-02
 tags: [meta, log]
 ---
 
 # Operation Log
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
+
+## [2027-01-02] lint | All Four Wikis
+
+- Report: [[lint-report-2027-01-02]]
+- Pages scanned: 748. Fixed: 0, awaiting the user's decision.
+- Main findings: scripts, hooks and the dashboard still use old folder names; 2545 links carry a stray bracket; 7 addresses are duplicated; 205 pages are missing from sub-indexes.
+
+## [2027-01-02] ingest | INF2009 Edge Computing and Analytics, Weeks 1 to 5
+
+- Sources: five files matching `raw/INF2009 Edge Computing and Analytics - Week [1-5] - *.md`
+- Summaries: [[inf2009-eca-w1-introduction-to-edge-computing]], [[inf2009-eca-w2-multimedia-inference]], [[inf2009-eca-w3-deep-learning-at-the-edge]], [[inf2009-eca-w4-caching-and-offloading]], [[inf2009-eca-w5-performance-monitoring]]
+- Pages created: [[edge-computing-fundamentals]], [[audio-feature-extraction]], [[edge-image-and-video-analytics]], [[model-pruning-and-distillation]], [[model-quantisation]], [[collaborative-inference]], [[edge-caching]], [[computation-offloading]], [[edge-performance-monitoring]], [[inf2009-lecture-case-studies-worked]], and the area page [[edge-computing]]
+- Pages updated: [[python-profiling]], [[embedded-sensor-fusion-and-edge]], [[opencv-image-processing]], [[embedded-systems]], [[machine-learning]], [[computer-vision]], the index, `hot.md`, and the sources, concepts, areas and examples sub-indexes
+- Study notes: [[INF2009 - Edge Computing and Analytics Exam Notes]] filled from the lectures only; coverage summary updated
+- Key insight: caching puts the right data at the edge and offloading puts the work in the right place; measurement decides between them.
+- Contradiction flagged: the second `cProfile` percall column, on [[python-profiling]] and the Week 5 source page.
+- Limits: notebooks, xSiTe applications and cited papers were not opened. Chart values are approximate readings.
+
+## [2027-01-02] maintenance | ICT2215, INF2006 and INF2009 Notes Emptied
+
+- The provisional topics were removed at the user's request. The three notes files stay as empty shells, and the modules stay in `study-notes/index.md`.
+- The draft notes and the three syllabus source pages listed in the entry below were moved to `_to_delete/` and then permanently deleted at the user's request. Their index rows were removed.
+
+## [2027-01-02] ingest | ICT2215, INF2006 and INF2009 Starter Syllabuses
+
+- Source: web research; the vault held no lecture material for these modules
+- Pages created: [[ict2215-mobile-security-syllabus-sources]], [[inf2006-cloud-big-data-syllabus-sources]], [[inf2009-edge-computing-syllabus-sources]]
+- Pages updated: the index, the sources sub-index, `hot.md`
+- Study notes: new modules ICT2215, INF2006 and INF2009 added to `study-notes/index.md`, with [[ICT2215 - Mobile Security Exam Notes]], [[INF2006 - Cloud Computing and Big Data Exam Notes]], [[INF2009 - Edge Computing and Analytics Exam Notes]]. Auto-Update is on.
+- Key insight: SIT publishes only titles and credits, so each syllabus is provisional until lectures are ingested.
+- Limits: several GitHub project pages could not be fetched and were read as search extracts; each source page lists which claims were checked.
 
 ## [2026-12-30] autoresearch | React, Spring Boot Microservices and MySQL or MariaDB (Intern Prep)
 

@@ -4,7 +4,7 @@ status: established
 title: "Machine Learning"
 domain: machine-learning
 source: [[sources/INF2008-machine-learning]]
-updated: 2026-08-19
+updated: 2027-01-02
 tags: [area, machine-learning]
 ---
 
@@ -37,6 +37,9 @@ ML is the practice of building systems that learn patterns from data rather than
 |[[digital-image-processing\|Digital Image Processing]]] | Grayscale/RGB/HSV image models, point operations (histogram/stretching/equalisation/LUTs), convolution, smoothing, edge detection (Sobel), CNN connection |
 |[[convolutional-neural-networks\|Convolutional Neural Networks]]] | Locality + weight sharing, kernel depth, output size formula, batch norm, receptive field, AlexNet→U-Net architecture history, residual connections |
 |[[transfer-learning-and-domain-adaptation\|Transfer Learning and Domain Adaptation]]] | Feature extraction vs partial vs full fine-tuning, layer-wise LR, silent failures, PEFT (LoRA/adapters/prompt tuning), domain shift types, 4 adaptation levels |
+| [[model-quantisation]] | FP32 to INT8 with scale and zero-point, symmetric and asymmetric, PTQ and QAT |
+| [[model-pruning-and-distillation]] | Prune and fine-tune cycle, accuracy against compression, teacher and student models |
+| [[collaborative-inference]] | Several models on several devices: voting, averaging, weighted averaging |
 
 ---
 

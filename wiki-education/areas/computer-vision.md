@@ -4,7 +4,7 @@ title: "Computer Vision"
 domain: computer-vision
 status: active
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2027-01-02
 tags: [computer-vision, opencv, image-processing, deep-learning, object-detection, feature-detection, camera-calibration, dnn]
 ---
 
@@ -20,6 +20,7 @@ Computer vision is the field of enabling machines to interpret and understand vi
 |------|-------------|
 | [[opencv-core]] | cv::Mat class, data type system, coordinate conventions, I/O functions, drawing, arithmetic, OpenCV 5.0 changes, and module architecture |
 | [[opencv-image-processing]] | imgproc (filtering, morphology, colour conversion, geometric transforms, histograms, thresholding, contours, edges), features2d (SIFT, ORB, FLANN, homography), calib3d (camera calibration, pose estimation, stereo), dnn (ONNX inference workflow, backends), video analysis (optical flow, background subtraction, tracking) |
+| [[edge-image-and-video-analytics]] | Low-power image and video pipeline: preprocessing, hand landmarks, Lucas–Kanade derivation, YOLO11 speed against accuracy |
 
 ---
 
@@ -84,4 +85,5 @@ Computer vision is the field of enabling machines to interpret and understand vi
 
 - [[performance-optimisation-design]] — measuring and optimising computer vision pipeline throughput
 - [[machine-learning]] — statistical learning underpinning classical CV
+- [[edge-computing]] — running vision models on constrained devices
 - [[software-engineering]] — testing and validation of CV systems

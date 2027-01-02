@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Education Wiki Index"
-updated: 2026-12-30
+updated: 2027-01-02
 tags: [meta, index]
 ---
 
@@ -176,6 +176,11 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[microservices-patterns-richardson-fowler\|Microservices Patterns (Richardson, Fowler, AWS)]] | articles | software-engineering | 2026-12-30 |
 | [[mysql-reference-manual-2026\|MySQL Reference Manual and Release Model (2026)]] | documentation | database-systems | 2026-12-30 |
 | [[mariadb-mysql-compatibility-2026\|MariaDB and MySQL Compatibility (2026)]] | documentation | database-systems | 2026-12-30 |
+| [[inf2009-eca-w1-introduction-to-edge-computing\|INF2009 ECA — W1: Introduction to Edge Computing]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w2-multimedia-inference\|INF2009 ECA — W2: Edge Analytics for Multimedia Inference]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w3-deep-learning-at-the-edge\|INF2009 ECA — W3: Deep Learning at the Edge]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w4-caching-and-offloading\|INF2009 ECA — W4: Edge Caching and Computation Offloading]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w5-performance-monitoring\|INF2009 ECA — W5: Performance Monitoring Tools for Edge Analytics]] | lecture-slides | embedded-systems | 2027-01-02 |
 
 ## Concepts
 
@@ -384,6 +389,15 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[microservices-architecture\|Microservices Architecture]] | software-engineering | high |
 | [[spring-boot-microservices\|Spring Boot Microservices]] | software-engineering | high |
 | [[mysql-and-mariadb-for-developers\|MySQL and MariaDB for Application Developers]] | database-systems | high |
+| [[edge-computing-fundamentals\|Edge Computing Fundamentals]] | embedded-systems | medium |
+| [[audio-feature-extraction\|Audio Feature Extraction]] | embedded-systems | high |
+| [[edge-image-and-video-analytics\|Edge Image and Video Analytics]] | embedded-systems | high |
+| [[model-pruning-and-distillation\|Model Pruning and Knowledge Distillation]] | embedded-systems | medium |
+| [[model-quantisation\|Model Quantisation]] | embedded-systems | high |
+| [[collaborative-inference\|Collaborative Inference]] | embedded-systems | medium |
+| [[edge-caching\|Edge Caching]] | embedded-systems | medium |
+| [[computation-offloading\|Computation Offloading]] | embedded-systems | high |
+| [[edge-performance-monitoring\|Edge Performance Monitoring]] | embedded-systems | medium |
 
 ## Examples
 
@@ -448,6 +462,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]] |
 | [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | worked example | web-development | [[react-frontend-libraries\|React Front-End Libraries]] |
 | [[intern-prep-fund-order-worked-example\|Intern Prep Worked Example: Placing a Fund Order]] | worked example | software-engineering | [[spring-boot-microservices\|Spring Boot Microservices]] |
+| [[inf2009-lecture-case-studies-worked\|INF2009 Lecture Case Studies — Worked Answers]] | case study | INF2009 / embedded-systems | [[edge-computing-fundamentals]], [[edge-performance-monitoring]] |
 
 ## Entities
 

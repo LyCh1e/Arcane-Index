@@ -18,26 +18,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "d5829ca663684b7a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "study-notes/INTERN - Intern Prep Notes.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "INTERN - Intern Prep Notes"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -212,11 +194,12 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "d5829ca663684b7a",
+  "active": "aa21592bb12da3f9",
   "lastOpenFiles": [
-    "study-notes/INF2005 - Formula Sheet.md",
-    "study-notes/INTERN - Intern Prep Notes.md",
+    "wiki-education/meta/lint-report-2027-01-02.md",
     "study-notes/index.md",
+    "study-notes/INTERN - Intern Prep Notes.md",
+    "study-notes/INF2005 - Formula Sheet.md",
     "study-notes/INF2005 - Cyber Security Fundamentals Exam Notes.md",
     "study-notes/ICT3112 - Array Exercises Simple Guide.md",
     "study-notes/ICT3112 - Loop Invariants Simple Guide.md",
@@ -241,7 +224,6 @@
     "wiki-finance/sources/moskowitz-ooi-pedersen-2012-time-series-momentum.md",
     "wiki-finance/sources/schmeling-schrimpf-todorov-2025-crypto-carry.md",
     "wiki-finance/sources/he-manela-ross-von-wachter-2024-fundamentals-of-perpetual-futures.md",
-    "wiki-finance/synthesis/research-high-win-rate-and-total-r-strategy-papers.md",
     "skills/magic-ui/references",
     "skills/magic-ui",
     "skills/write-swift/LICENSE",

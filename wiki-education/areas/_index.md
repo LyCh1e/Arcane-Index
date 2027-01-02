@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Areas Index"
-updated: 2026-12-27
+updated: 2027-01-02
 tags: [index, areas]
 ---
 
@@ -27,5 +27,6 @@ Domain overview pages — one per academic discipline or knowledge area. Each ar
 |[[computer-networks\|Computer Networks]]] | 7 | INF1006 | 2026-05-22 |
 |[[programming-fundamentals\|Programming Fundamentals]]] | 17 | INF1002, Rust documentation, language research, Java research | 2026-12-27 |
 |[[embedded-systems\|Embedded Systems]]] | 5 | INF2004 | 2026-05-23 |
+| [[edge-computing\|Edge Computing and Analytics]] | 10 | INF2009, INF2004 | 2027-01-02 |
 |[[it-ethics\|IT Ethics]]] | 4 | INF1007 | 2026-05-24 |
 |[[cryptography\|Cryptography]]] | 3 | INF2005 | 2026-09-03 |

@@ -33,6 +33,9 @@ Unlike general-purpose software, embedded systems:
 |[[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]]] | high | Traceability, V-model testing, unit/integration/system tests, white/black box, power/performance/memory optimisation |
 |[[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]]] | high | Sensor fundamentals, signal conditioning, preprocessing, complementary filter, sensor fusion taxonomy, TinyML |
 
+> [!info] Edge computing has its own area
+> The INF2009 pages on edge analytics, model compression, caching, offloading and monitoring are in [[edge-computing]].
+
 ---
 
 ## Source

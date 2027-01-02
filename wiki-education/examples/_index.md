@@ -2,7 +2,7 @@
 type: meta
 status: established
 title: "Examples Index"
-updated: 2026-12-27
+updated: 2027-01-02
 tags: [meta, index, examples]
 ---
 
@@ -48,6 +48,7 @@ This folder contains two categories of grounded, applied content that sit alongs
 | [[rust-log-summary-worked-example\|Rust Worked Example: Log Summary]] | worked example | programming-fundamentals | [[rust-fundamentals\|Rust Fundamentals]], [[rust-traits-generics-and-error-handling\|Error Handling]] |
 | [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | worked example | web-development | [[react-frontend-libraries\|React Front-End Libraries]], [[nodejs-backend-frameworks\|Node.js Frameworks]], [[spring-boot-fundamentals\|Spring Boot]] |
 | [[intern-prep-fund-order-worked-example\|Intern Prep Worked Example: Placing a Fund Order from React to MariaDB]] | worked example | software-engineering | [[spring-boot-microservices\|Spring Boot Microservices]], [[mysql-and-mariadb-for-developers\|MySQL and MariaDB]] |
+| [[inf2009-lecture-case-studies-worked\|INF2009 Lecture Case Studies — Worked Answers (Weeks 1 to 5)]] | case study | INF2009 / embedded-systems | [[edge-computing-fundamentals\|Edge Computing]], [[model-pruning-and-distillation\|Pruning]], [[edge-performance-monitoring\|Monitoring]] |
 
 ---
 

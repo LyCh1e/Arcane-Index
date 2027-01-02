@@ -2,13 +2,13 @@
 type: index
 status: established
 title: "Concepts Index"
-updated: 2026-12-27
+updated: 2027-01-02
 tags: [index, concepts]
 ---
 
 # Concepts
 
-202 concept pages. The table counts only the pages listed by domain below.
+214 concept pages. The table counts only the pages listed by domain below.
 
 | Domain | Pages |
 |--------|-------|
@@ -27,7 +27,7 @@ tags: [index, concepts]
 | Agile Project Management | 1 |
 | Computer Networks | 7 |
 | Programming Fundamentals | 18 |
-| Embedded Systems | 5 |
+| Embedded Systems | 14 |
 | IT Ethics | 4 |
 | Blockchain | 1 |
 | Data Engineering | 1 |
@@ -282,6 +282,15 @@ tags: [index, concepts]
 |[[embedded-timers-and-rtos\|Timers, PWM, RTOS, and FSM]]] | INF2004 | high |
 |[[embedded-testing-and-optimisation\|Embedded Testing and Optimisation]]] | INF2004 | high |
 |[[embedded-sensor-fusion-and-edge\|Sensor Fusion and Edge Computing]]] | INF2004 | high |
+| [[edge-computing-fundamentals\|Edge Computing Fundamentals]] | inf2009-eca-w1-introduction-to-edge-computing | medium |
+| [[audio-feature-extraction\|Audio Feature Extraction]] | inf2009-eca-w2-multimedia-inference | high |
+| [[edge-image-and-video-analytics\|Edge Image and Video Analytics]] | inf2009-eca-w2-multimedia-inference | high |
+| [[model-pruning-and-distillation\|Model Pruning and Knowledge Distillation]] | inf2009-eca-w3-deep-learning-at-the-edge | medium |
+| [[model-quantisation\|Model Quantisation]] | inf2009-eca-w3-deep-learning-at-the-edge | high |
+| [[collaborative-inference\|Collaborative Inference]] | inf2009-eca-w3-deep-learning-at-the-edge | medium |
+| [[edge-caching\|Edge Caching]] | inf2009-eca-w4-caching-and-offloading | medium |
+| [[computation-offloading\|Computation Offloading]] | inf2009-eca-w4-caching-and-offloading | high |
+| [[edge-performance-monitoring\|Edge Performance Monitoring]] | inf2009-eca-w5-performance-monitoring | medium |
 
 ---
 

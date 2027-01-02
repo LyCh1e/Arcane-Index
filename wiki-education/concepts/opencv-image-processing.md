@@ -5,7 +5,7 @@ domain: computer-vision
 complexity: high
 status: established
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2027-01-02
 tags: [opencv, image-processing, imgproc, features2d, calib3d, dnn, inference, object-detection, feature-matching, camera-calibration, optical-flow, morphology, filtering]
 ---
 
@@ -475,4 +475,5 @@ H, mask = cv2.findHomography(src_pts, dst_pts, cv2.RANSAC, 5.0)
 - [[opencv-core]] — Mat, data types, I/O, drawing, OpenCV 5 architecture
 - [[digital-image-processing]] — underlying theory (convolution, Fourier, colour spaces)
 - [[convolutional-neural-networks]] — CNNs executed through the dnn module
+- [[edge-image-and-video-analytics]] — the same operations chosen for a low-power device; derives Lucas–Kanade
 - [[opencv-docs]] — official documentation reference and full module listing

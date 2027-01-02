@@ -5,7 +5,7 @@ domain: performance-engineering
 course: ICT3113
 complexity: medium
 tags: [profiling, cprofile, py-spy, timeit, memory-profiler, tracemalloc, psutil, deterministic-profiling, statistical-profiling, flame-graph, ict3113]
-updated: 2026-09-08
+updated: 2027-01-02
 status: established
 created: 2026-09-08
 ---
@@ -86,6 +86,19 @@ Column meanings:
 | **filename:lineno(function)** | location |
 
 Sort by `tottime` to find hot spots (leaf work); sort by `cumtime` to find expensive call trees.
+
+> [!contradiction] The second percall: conflict with [[inf2009-eca-w5-performance-monitoring]]
+> This page gives cumtime / **primitive calls**. The INF2009 Week 5 slide gives cumtime / **ncalls**. The results differ only for recursive functions. Use the slide's version in an INF2009 answer unless the lecturer says otherwise.
+
+### `line_profiler` — which line is slow
+
+`cProfile` stops at the function. `line_profiler` times **each line** of a function marked with `@profile` and reports hits, time, time per hit and % time.
+
+```bash
+kernprof -l -v script.py
+```
+
+Its overhead is high, so apply it only to the hot spots that `cProfile` has found. The full coarse-to-fine workflow is in [[edge-performance-monitoring]].
 
 ### Visualising a profile
 
@@ -187,3 +200,4 @@ Cross-platform replacement for `cat /proc/cpuinfo` / `cat /proc/meminfo`.
 - [[sorting-and-searching]] — insertion / merge / quick sort are the lab's specimens (time *and* memory trade-offs)
 - [[workload-identification]] — profiling gives the **service demand** per transaction that workload models multiply by arrival rate
 - [[ict3113-lab1-profiling]] — the ICT3113 Week 2 lab that exercises every tool above
+- [[edge-performance-monitoring]] — the same tools on edge devices, with network latency and energy (INF2009)

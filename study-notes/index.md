@@ -1,7 +1,7 @@
 ---
 type: index
 title: "Study Notes — Index"
-updated: 2026-12-30
+updated: 2027-01-02
 tags: [index, study-notes]
 ---
 
@@ -21,6 +21,9 @@ All exam notes and formula sheets in this folder. Each module has a full notes f
 | Module  | Title                                | Source Pattern | Notes File                                                    | Formula Sheet               | Auto-Update |
 | ------- | ------------------------------------ | -------------- | ------------------------------------------------------------- | --------------------------- | ----------- |
 | INTERN  | Intern Prep                          | `intern-prep`  | [[INTERN - Intern Prep Notes]]                                | —                           | no          |
+| ICT2215 | Mobile Security                      | `ict2215`      | [[ICT2215 - Mobile Security Exam Notes]]                      | —                           | yes         |
+| INF2006 | Cloud Computing and Big Data         | `inf2006`      | [[INF2006 - Cloud Computing and Big Data Exam Notes]]         | —                           | yes         |
+| INF2009 | Edge Computing and Analytics         | `inf2009`      | [[INF2009 - Edge Computing and Analytics Exam Notes]]         | —                           | yes         |
 
 **Source Pattern** is matched against filenames in `wiki-education/sources/` — any source page whose filename contains the pattern belongs to that module.
 
@@ -39,8 +42,10 @@ _No modules are currently restricted to part of their syllabus._
 
 | Module | Title | Notes | Formula Sheet |
 |--------|-------|-------|---------------|
-| **INF2005** | Cyber Security Fundamentals | [[INF2005 - Cyber Security Fundamentals Exam Notes]] | [[INF2005 - Formula Sheet]] |
 | **INTERN** | Intern Prep (React, Spring Boot, microservices, SQL) | [[INTERN - Intern Prep Notes]] | — |
+| **ICT2215** | Mobile Security | [[ICT2215 - Mobile Security Exam Notes]] | — |
+| **INF2006** | Cloud Computing and Big Data | [[INF2006 - Cloud Computing and Big Data Exam Notes]] | — |
+| **INF2009** | Edge Computing and Analytics | [[INF2009 - Edge Computing and Analytics Exam Notes]] | — |
 
 ---
 
@@ -48,8 +53,10 @@ _No modules are currently restricted to part of their syllabus._
 
 | Module | Topics Covered |
 |--------|---------------|
-| **INF2005 CSF** | CIA triad · Symmetric crypto (substitution, transposition, DES/3DES/AES, OTP) · Kerckhoffs's Principle · Asymmetric crypto (RSA, Diffie–Hellman) · Hashing & digital signatures · Cryptanalysis (brute force, frequency analysis, known plaintext, birthday attack) · Steganography (LSB, BPCS, steganalysis) · Access control (passwords, biometrics, DAC/RBAC/MAC) · Ethical hacking (CMA, hat types, pen testing stages) · Social engineering (Cialdini principles, phishing/spear/whaling/BEC, vishing, pretexting, deepfakes, MFA fatigue) · Malware (virus/worm/trojan, infection vectors, polymorphic/metamorphic, signs of infection) · System security (hardware/software/OS/hypervisor attacks, privilege escalation, ransomware/WannaCry) · Network security (DoS/DDoS/DRDoS, Evil Twin, ARP poisoning, packet sniffing, port scanning, DPI) · Network defence (defence in depth, stateless/stateful firewall, NIDS/NIPS, application proxy, IPsec/OpenVPN, MAC flooding/port security, RADIUS/TACACS) · Digital forensics (evidence integrity, Pollitt model, Windows registry/event logs, Linux logs, web-log attack signatures, packet analysis, vertical/horizontal scan detection) · IoT security (Mirai, Jeep hack, five device challenges, buffer overflow/code injection/XSS, default passwords, botnet enslaving, data leakage) · Nmap scan types (SYN/Connect/UDP, -O, -sV, NSE) · Wireshark analysis (cleartext Telnet/FTP, FTP brute force, MSN, SIP/RTP) |
 | **INTERN** | React state, effects and server data · Spring Boot layers, transactions, JPA and testing · Microservices (gateway, database per service, saga, outbox, circuit breaker) · MySQL and MariaDB (joins, window functions, indexes, `EXPLAIN`, isolation, differences) |
+| **ICT2215** | _None yet: waiting for lecture material_ |
+| **INF2006** | _None yet: waiting for lecture material_ |
+| **INF2009** | Weeks 1–5 · Edge benefits, three layers and hybrid model · Audio features, mel scale and MFCC · Image preprocessing, landmarks, optical flow and YOLO · Pruning, quantisation (PTQ, QAT) and distillation · Collaborative inference · Edge caching strategies · Binary and partial offloading · Latency, profiling and energy tools |
 
 ---
 

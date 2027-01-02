@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Sources Index"
-updated: 2026-12-27
+updated: 2027-01-02
 tags: [index, sources]
 ---
 
@@ -82,8 +82,22 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | [[energy-efficiency-programming-languages\|Speed and Energy Use of Programming Languages (Pereira et al.; van Kempen et al.)]] | paper | computer-science | 2026-12-17 |
 | [[programming-languages-code-quality-studies\|Programming Languages and Code Quality: Two Studies]] | paper | software-engineering | 2026-12-17 |
 | [[programming-language-reference-digest-2026\|Programming Language Reference Digest (2026)]] | documentation | programming-fundamentals | 2026-12-17 |
+| [[inf2009-eca-w1-introduction-to-edge-computing\|INF2009 ECA — W1: Introduction to Edge Computing]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w2-multimedia-inference\|INF2009 ECA — W2: Edge Analytics for Multimedia Inference]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w3-deep-learning-at-the-edge\|INF2009 ECA — W3: Deep Learning at the Edge]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w4-caching-and-offloading\|INF2009 ECA — W4: Edge Caching and Computation Offloading]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[inf2009-eca-w5-performance-monitoring\|INF2009 ECA — W5: Performance Monitoring Tools for Edge Analytics]] | lecture-slides | embedded-systems | 2027-01-02 |
 
 ## By Domain
+
+### Edge Computing (INF2009)
+| Source | Concepts |
+|--------|---------|
+| [[inf2009-eca-w1-introduction-to-edge-computing\|INF2009 ECA — W1: Introduction to Edge Computing]] | [[edge-computing-fundamentals]] |
+| [[inf2009-eca-w2-multimedia-inference\|INF2009 ECA — W2: Edge Analytics for Multimedia Inference]] | [[audio-feature-extraction]], [[edge-image-and-video-analytics]] |
+| [[inf2009-eca-w3-deep-learning-at-the-edge\|INF2009 ECA — W3: Deep Learning at the Edge]] | [[model-pruning-and-distillation]], [[model-quantisation]], [[collaborative-inference]] |
+| [[inf2009-eca-w4-caching-and-offloading\|INF2009 ECA — W4: Edge Caching and Computation Offloading]] | [[edge-caching]], [[computation-offloading]] |
+| [[inf2009-eca-w5-performance-monitoring\|INF2009 ECA — W5: Performance Monitoring Tools for Edge Analytics]] | [[edge-performance-monitoring]], [[python-profiling]] |
 
 ### Software Engineering
 | Source | Concepts |

@@ -951,6 +951,126 @@
         "wiki-education/resources/_index.md",
         "wiki-education/sources/_index.md"
       ]
+    },
+    "raw/INF2009 Edge Computing and Analytics - Week 1 - Introduction to Edge Computing.md": {
+      "hash": "15af379295f7218b1675f44f26fca61c",
+      "ingested_at": "2027-01-02",
+      "pages_created": [
+        "wiki-education/sources/inf2009-eca-w1-introduction-to-edge-computing.md",
+        "wiki-education/concepts/edge-computing-fundamentals.md",
+        "wiki-education/examples/inf2009-lecture-case-studies-worked.md",
+        "wiki-education/areas/edge-computing.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/areas/embedded-systems.md",
+        "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+        "study-notes/index.md",
+        "wiki-education/concepts/embedded-sensor-fusion-and-edge.md"
+      ]
+    },
+    "raw/INF2009 Edge Computing and Analytics - Week 2 - Edge Analytics for Multimedia Inference.md": {
+      "hash": "6a7ac35e17ddb4ad92680a099063b2fb",
+      "ingested_at": "2027-01-02",
+      "pages_created": [
+        "wiki-education/sources/inf2009-eca-w2-multimedia-inference.md",
+        "wiki-education/concepts/audio-feature-extraction.md",
+        "wiki-education/concepts/edge-image-and-video-analytics.md",
+        "wiki-education/examples/inf2009-lecture-case-studies-worked.md",
+        "wiki-education/areas/edge-computing.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/areas/embedded-systems.md",
+        "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+        "study-notes/index.md",
+        "wiki-education/concepts/opencv-image-processing.md",
+        "wiki-education/areas/computer-vision.md"
+      ]
+    },
+    "raw/INF2009 Edge Computing and Analytics - Week 3 - Deep Learning at the Edge.md": {
+      "hash": "6dce7b9ba53bd12c618fcd03a89e5abb",
+      "ingested_at": "2027-01-02",
+      "pages_created": [
+        "wiki-education/sources/inf2009-eca-w3-deep-learning-at-the-edge.md",
+        "wiki-education/concepts/model-pruning-and-distillation.md",
+        "wiki-education/concepts/model-quantisation.md",
+        "wiki-education/concepts/collaborative-inference.md",
+        "wiki-education/examples/inf2009-lecture-case-studies-worked.md",
+        "wiki-education/areas/edge-computing.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/areas/embedded-systems.md",
+        "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+        "study-notes/index.md",
+        "wiki-education/areas/machine-learning.md",
+        "wiki-education/concepts/embedded-sensor-fusion-and-edge.md"
+      ]
+    },
+    "raw/INF2009 Edge Computing and Analytics - Week 4 - Edge Caching and Computation Offloading for Edge Analytics.md": {
+      "hash": "400b8966eb73e8f4aa397e97adc8c816",
+      "ingested_at": "2027-01-02",
+      "pages_created": [
+        "wiki-education/sources/inf2009-eca-w4-caching-and-offloading.md",
+        "wiki-education/concepts/edge-caching.md",
+        "wiki-education/concepts/computation-offloading.md",
+        "wiki-education/examples/inf2009-lecture-case-studies-worked.md",
+        "wiki-education/areas/edge-computing.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/areas/embedded-systems.md",
+        "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+        "study-notes/index.md"
+      ]
+    },
+    "raw/INF2009 Edge Computing and Analytics - Week 5 - Performance Monitoring Tools for Edge Analytics.md": {
+      "hash": "b5f32ab9874517de6469e4d06c6d7c59",
+      "ingested_at": "2027-01-02",
+      "pages_created": [
+        "wiki-education/sources/inf2009-eca-w5-performance-monitoring.md",
+        "wiki-education/concepts/edge-performance-monitoring.md",
+        "wiki-education/examples/inf2009-lecture-case-studies-worked.md",
+        "wiki-education/areas/edge-computing.md"
+      ],
+      "pages_updated": [
+        "wiki-education/index.md",
+        "wiki-education/hot.md",
+        "wiki-education/log.md",
+        "wiki-education/sources/_index.md",
+        "wiki-education/concepts/_index.md",
+        "wiki-education/areas/_index.md",
+        "wiki-education/examples/_index.md",
+        "wiki-education/areas/embedded-systems.md",
+        "study-notes/INF2009 - Edge Computing and Analytics Exam Notes.md",
+        "study-notes/index.md",
+        "wiki-education/concepts/python-profiling.md"
+      ]
     }
   },
   "address_map": {
@@ -1132,7 +1252,23 @@
     "wiki-education/concepts/rust-traits-generics-and-error-handling.md": "c-000197",
     "wiki-education/concepts/rust-concurrency-and-async.md": "c-000198",
     "wiki-education/concepts/rust-memory-safety-and-unsafe.md": "c-000199",
-    "wiki-education/examples/rust-log-summary-worked-example.md": "c-000200"
+    "wiki-education/examples/rust-log-summary-worked-example.md": "c-000200",
+    "wiki-education/sources/inf2009-eca-w1-introduction-to-edge-computing.md": "c-000279",
+    "wiki-education/sources/inf2009-eca-w2-multimedia-inference.md": "c-000280",
+    "wiki-education/sources/inf2009-eca-w3-deep-learning-at-the-edge.md": "c-000281",
+    "wiki-education/sources/inf2009-eca-w4-caching-and-offloading.md": "c-000282",
+    "wiki-education/sources/inf2009-eca-w5-performance-monitoring.md": "c-000283",
+    "wiki-education/concepts/edge-computing-fundamentals.md": "c-000284",
+    "wiki-education/concepts/audio-feature-extraction.md": "c-000285",
+    "wiki-education/concepts/edge-image-and-video-analytics.md": "c-000286",
+    "wiki-education/concepts/model-pruning-and-distillation.md": "c-000287",
+    "wiki-education/concepts/model-quantisation.md": "c-000288",
+    "wiki-education/concepts/collaborative-inference.md": "c-000289",
+    "wiki-education/concepts/edge-caching.md": "c-000290",
+    "wiki-education/concepts/computation-offloading.md": "c-000291",
+    "wiki-education/concepts/edge-performance-monitoring.md": "c-000292",
+    "wiki-education/examples/inf2009-lecture-case-studies-worked.md": "c-000293",
+    "wiki-education/areas/edge-computing.md": "c-000294"
   },
   "INF2005 Cyber Security Fundamentals - Social Engineering.md": {
     "ingested_at": "2026-10-16",
