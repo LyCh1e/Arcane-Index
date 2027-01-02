@@ -299,6 +299,7 @@ Testing is *incomplete*: it can find bugs but cannot prove their absence. Formal
 
 ## Related Pages
 
+- [[hoare-logic-notation-cheatsheet]] — ASCII notation accepted by the workbench
 - [[loop-invariants]] — finding and verifying invariants, the 5-step recipe
 - [[ict3112-hoare-logic-core]] — lecture notes source (Modules 0–6)
 - [[ict3112-loop-invariants]] — loop invariant discovery lecture notes (Module 7)

@@ -22,7 +22,12 @@ set -euo pipefail
 VAULT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 COUNTER_FILE="${VAULT_ROOT}/.vault-meta/address-counter.txt"
 LOCK_FILE="${VAULT_ROOT}/.vault-meta/.address.lock"
-WIKI_DIR="${VAULT_ROOT}/wiki"
+# Every wiki root in the vault: the four split wikis, plus a single wiki/ folder
+# if one exists.
+WIKI_DIRS=()
+for _d in "${VAULT_ROOT}"/wiki "${VAULT_ROOT}"/wiki-*; do
+  [ -d "$_d" ] && WIKI_DIRS+=("$_d")
+done
 
 MODE="${1:-allocate}"
 
@@ -42,12 +47,13 @@ scan_max_c_address() {
   # Emit the largest NNNNNN from "address: c-NNNNNN" lines that appear inside
   # the FIRST YAML frontmatter block of each wiki .md file. Code-block examples
   # and body prose are excluded. Returns 0 if none found.
-  if [ ! -d "$WIKI_DIR" ]; then
+  if [ "${#WIKI_DIRS[@]}" -eq 0 ]; then
     echo 0
     return
   fi
-  find "$WIKI_DIR" -type f -name '*.md' -print0 2>/dev/null \
+  find "${WIKI_DIRS[@]}" -type f -name '*.md' -print0 2>/dev/null \
     | xargs -0 awk '
+        FNR == 1 { sub(/^\357\273\277/, "") }
         FNR == 1 { state = "pre"; next_is_fm = ($0 == "---") ? 1 : 0 }
         FNR == 1 && $0 == "---" { state = "fm"; next }
         state == "fm" && $0 == "---" { state = "body"; nextfile }

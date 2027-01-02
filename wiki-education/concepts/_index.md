@@ -12,29 +12,32 @@ tags: [index, concepts]
 
 | Domain | Pages |
 |--------|-------|
-| AI Engineering | 10 |
-| Software Engineering | 16 |
-| Computer Science | 4 |
+| AI Engineering | 11 |
+| Software Engineering | 23 |
+| Computer Science | 15 |
 | Mathematics | 10 |
-| Machine Learning | 6 |
-| Database Systems | 6 |
-| Secure Software Development | 9 |
+| Machine Learning | 13 |
+| Database Systems | 7 |
+| Secure Software Development | 20 |
 | Computer Architecture | 3 |
 | Operating Systems | 5 |
-| Web Development | 11 |
+| Web Development | 14 |
 | Mobile Development | 2 |
 | HCI | 2 |
 | Agile Project Management | 1 |
 | Computer Networks | 7 |
-| Programming Fundamentals | 18 |
+| Programming Fundamentals | 19 |
 | Embedded Systems | 14 |
 | IT Ethics | 4 |
-| Blockchain | 1 |
+| Blockchain | 11 |
 | Data Engineering | 1 |
-| DevOps | 4 |
+| DevOps | 5 |
 | Cyber Security | 6 |
-| Formal Verification | 3 |
-| Performance Engineering (ICT3113 Lec09 additions) | 3 |
+| Formal Verification | 5 |
+| Performance Engineering | 10 |
+| Cryptography | 5 |
+| Computer Vision | 2 |
+| Other | 2 |
 
 ---
 
@@ -50,6 +53,9 @@ tags: [index, concepts]
 | [[kv-cache-compression\|KV Cache Compression]] | autoresearch | medium |
 | [[prompt-compression\|Prompt Compression]] | autoresearch | medium |
 | [[agent-harness\|Agent Harness (Agent = Model + Harness)]] | ict3113-pod-l10-intro-ai-agents | medium |
+| [[ai-agent-architecture\|AI Agent Architecture]] | — | high |
+| [[file-format-prompt-injection\|File-Format Prompt Injection]] | — | high |
+| [[prompt-injection\|Prompt Injection]] | — | high |
 
 **Synthesis**: [[research-mcp-servers\|Research: MCP Servers]] · [[research-rag\|Research: RAG]] · [[research-ai-workflows\|Research: AI Workflows]]
 
@@ -77,6 +83,11 @@ tags: [index, concepts]
 | [[spring-boot-fundamentals\|Spring Boot Fundamentals]] | spring-boot-4-releases | high |
 | [[microservices-architecture\|Microservices Architecture]] | microservices-patterns-richardson-fowler | high |
 | [[spring-boot-microservices\|Spring Boot Microservices]] | spring-cloud-2026-and-circuit-breaker | high |
+| [[blackbox-testing-techniques\|Blackbox Testing Techniques]] | — | high |
+| [[browser-based-system-testing\|Browser-based System Testing]] | — | — |
+| [[software-verification-and-validation\|Software Verification and Validation]] | — | high |
+| [[test-doubles-and-dependency-injection\|Test Doubles and Dependency Injection]] | — | — |
+| [[whitebox-testing-techniques\|Whitebox Testing Techniques]] | — | high |
 
 ---
 
@@ -88,6 +99,17 @@ tags: [index, concepts]
 | [[data-structures-fundamentals\|Data Structures Fundamentals]] | INF1008 | high |
 | [[sorting-and-searching\|Sorting and Searching Algorithms]] | INF1008 | high |
 | [[graph-algorithms\|Graph Algorithms]] | INF1008 | high |
+| [[array-manipulation-patterns\|Array Manipulation Patterns]] | — | medium |
+| [[comparison-sort-lower-bound\|Comparison Sort Lower Bound]] | — | medium |
+| [[greedy-patterns\|Greedy Patterns]] | — | medium |
+| [[heapsort\|Heapsort]] | — | medium |
+| [[hybrid-sorting-algorithms\|Hybrid Sorting: Timsort, Powersort, Introsort, pdqsort]] | — | high |
+| [[linked-list-patterns\|Linked List Patterns]] | — | medium |
+| [[non-comparison-sorting\|Non-Comparison Sorting: Counting, Radix, Bucket]] | — | medium |
+| [[shellsort\|Shellsort]] | — | medium |
+| [[simd-and-parallel-sorting\|SIMD and Parallel Sorting: vqsort and ips4o]] | — | high |
+| [[simulation-patterns\|Simulation Patterns]] | — | medium |
+| [[sliding-window-patterns\|Sliding Window Patterns]] | — | medium |
 
 ---
 
@@ -120,6 +142,13 @@ tags: [index, concepts]
 | [[decision-trees-and-ensembles\|Decision Trees & Ensemble Methods]] | INF2008 | high |
 | [[neural-networks-linear-models\|Neural Networks & Linear Models]] | INF2008 | high |
 | [[clustering-and-dimensionality-reduction\|Clustering & Dimensionality Reduction]] | INF2008 | high |
+| [[ai-in-medicine\|AI in Medicine]] | — | medium |
+| [[convolutional-neural-networks\|Convolutional Neural Networks]] | — | — |
+| [[digital-image-processing\|Digital Image Processing]] | — | — |
+| [[medmnist-v2-datasets\|MedMNIST v2 — Medical Imaging Benchmark Datasets]] | — | medium |
+| [[ml-classification-models\|ML Classification Models — kNN and SVM]] | — | medium |
+| [[ml-evaluation-metrics\|ML Evaluation Metrics]] | — | — |
+| [[transfer-learning-and-domain-adaptation\|Transfer Learning and Domain Adaptation]] | — | — |
 
 **Synthesis**: [[maths-to-ml-bridge\|Mathematics Foundations → Machine Learning]]
 
@@ -152,6 +181,17 @@ tags: [index, concepts]
 | [[secure-design-implementation\|Secure Design Implementation (CIA-AAA at Design Level)]] | ICT2216 | high |
 | [[fido-passkeys-passwordless\|FIDO, Passkeys, and Passwordless Authentication]] | ICT2216 | high |
 | [[rust-memory-safety-and-unsafe\|Rust Memory Safety and Unsafe Code]] | rust-official-documentation | high |
+| [[access-control\|Access Control — Identification, Authentication, and Authorisation]] | — | — |
+| [[ethical-hacking\|Ethical Hacking and Penetration Testing]] | — | — |
+| [[malware\|Malware]] | — | — |
+| [[pyinstaller-secret-protection\|Protecting Secrets in a PyInstaller Build]] | — | — |
+| [[secure-deployment-practices\|Secure Deployment Practices]] | — | high |
+| [[secure-input-validation\|Secure Input Validation]] | — | high |
+| [[security-terminology\|Security Terminology]] | — | medium |
+| [[security-testing-and-verification\|Security Testing and Verification]] | — | high |
+| [[social-engineering\|Social Engineering]] | — | high |
+| [[static-code-analysis\|Static Code Analysis]] | — | high |
+| [[system-security\|System Security — Attacks Across the Stack]] | — | — |
 
 **Synthesis**: [[web-security-ssdlc-bridge\|Attack Patterns ↔ SSDLC Process]]
 
@@ -199,6 +239,8 @@ tags: [index, concepts]
 | [[nodejs-backend-frameworks\|Node.js Back-End Frameworks]] | nodejs-framework-comparisons-2026 | medium |
 | [[react-fundamentals\|React Fundamentals]] | react-official-blog-2025-2026 | medium |
 | [[react-frontend-libraries\|React Front-End Libraries: Choosing a Stack]] | state-of-react-2025-survey | medium |
+| [[browser-extensions\|Browser Extensions]] | — | high |
+| [[stale-while-revalidate-client-cache\|Stale-While-Revalidate Client Cache]] | — | — |
 
 **Synthesis**: [[web-security-ssdlc-bridge\|Attack Patterns ↔ SSDLC Process]] · [[rest-api-cross-stack\|REST API Cross-Stack]]
 
@@ -270,6 +312,7 @@ tags: [index, concepts]
 | [[data-scientific-and-domain-languages\|Data, Scientific and Domain-Specific Languages]] | autoresearch | medium |
 | [[choosing-a-programming-language\|Choosing a Programming Language]] | autoresearch | medium |
 | [[modern-java-platform\|Modern Java: Platform, Language and Versions]] | java-platform-releases-2025-2026 | medium |
+| [[customtkinter-widget-scaling\|CustomTkinter Widget Scaling]] | — | — |
 
 ---
 
@@ -310,6 +353,16 @@ tags: [index, concepts]
 | Page | Source | Complexity |
 |------|--------|------------|
 | [[blockchain-technology\|Blockchain Technology]] | autoresearch | high |
+| [[bitcoin-history\|History of Bitcoin]] | — | high |
+| [[blockchain-microcredentials\|Blockchain Microcredentials and Verifiable Credentials]] | — | high |
+| [[crypto-wallets\|Crypto Wallets]] | — | medium |
+| [[distributed-ledger-technology\|Distributed Ledger Technology (DLT)]] | — | — |
+| [[ethereum-evm\|Ethereum and the EVM]] | — | high |
+| [[hedera-network\|Hedera Network]] | — | — |
+| [[solidity-advanced-patterns\|Solidity Advanced Patterns]] | — | high |
+| [[solidity-fundamentals\|Solidity Fundamentals]] | — | high |
+| [[solidity-security\|Solidity Security]] | — | high |
+| [[token-standards-erc20-erc721\|Token Standards — ERC-20 and ERC-721]] | — | medium |
 
 **Synthesis**: [[research-blockchain-technology\|Research: Blockchain Technology]]
 
@@ -333,6 +386,7 @@ tags: [index, concepts]
 | [[nginx-reverse-proxy-and-tls\|Nginx Reverse Proxy and TLS]] | ICT2216 | medium |
 | [[github-actions-cicd\|GitHub Actions and CI/CD (DevSecOps)]] | ICT2216 | medium |
 | [[kubernetes\|Kubernetes]] | autoresearch | high |
+| [[cloud-native\|Cloud Native]] | — | — |
 
 **Synthesis**: [[research-kubernetes\|Research: Kubernetes]]
 
@@ -358,6 +412,8 @@ tags: [index, concepts]
 | [[hoare-logic\|Hoare Logic]] | ict3112-hoare-logic-core | high |
 | [[loop-invariants\|Loop Invariants]] | ict3112-loop-invariants, ict3112-loop-invariant-exercises-recorded-lecture | high |
 | [[select-store-axioms\|Select–Store Axioms]] | ict3112-array-exercises-solved | high |
+| [[acsl-contract-strength-and-pointer-memory\|ACSL Contracts: Strength and Pointer Memory]] | — | — |
+| [[acsl-sorted-array-insert-pattern\|ACSL Sorted-Array Insert Pattern]] | — | — |
 
 ## Connections Map
 
@@ -405,12 +461,47 @@ IT Ethics ───────────────────────�
 
 ---
 
-## Performance Engineering (added with ICT3113 Lec09)
+## Performance Engineering
 
 | Page | Source | Complexity |
 |------|--------|------------|
 | [[n-plus-one-query-problem\|N+1 Query Problem]] | ict3113-pod-l9-database-request-time | medium |
 | [[query-plans-and-slow-queries\|Query Plans and Slow Queries]] | ict3113-pod-l9-database-request-time | high |
 | [[saga-pattern\|Saga Pattern]] | ict3113-pod-l9-database-request-time | medium |
+| [[connection-pool-diagnosis\|Connection Pool Diagnosis]] | — | high |
+| [[model-cascade-break-even\|Model Cascade Break-Even (small model first, escalate to large)]] | ICT3113 | — |
+| [[performance-engineering\|Performance Engineering]] | — | high |
+| [[performance-metrics\|Performance Metrics]] | — | high |
+| [[python-profiling\|Python Profiling]] | ICT3113 | medium |
+| [[queueing-theory\|Queueing Theory]] | — | — |
+| [[workload-identification\|Workload Identification]] | — | high |
 
-> Other ICT3113 concept pages (performance-engineering, performance-metrics, queueing-theory, connection-pool-diagnosis and others) are listed in [[wiki-education/index]].
+---
+
+## Cryptography
+
+| Page | Source | Complexity |
+|------|--------|------------|
+| [[classical-ciphers-and-cryptanalysis\|Classical Ciphers and Cryptanalysis]] | — | — |
+| [[cryptographic-hash-functions\|Cryptographic Hash Functions]] | — | — |
+| [[public-key-cryptography-and-key-exchange\|Public-Key Cryptography and Key Exchange]] | — | — |
+| [[steganography\|Steganography]] | — | — |
+| [[symmetric-encryption\|Symmetric Encryption — Modern Block and Stream Ciphers]] | — | — |
+
+---
+
+## Computer Vision
+
+| Page | Source | Complexity |
+|------|--------|------------|
+| [[opencv-core\|OpenCV — Core Library and Architecture]] | — | high |
+| [[opencv-image-processing\|OpenCV — Image Processing and Computer Vision Techniques]] | — | high |
+
+---
+
+## Other
+
+| Page | Source | Complexity |
+|------|--------|------------|
+| [[latex-formatting\|LaTeX Formatting]] | — | medium |
+| [[management-consulting-industry\|Management Consulting Industry]] | — | medium |

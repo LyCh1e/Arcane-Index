@@ -86,4 +86,4 @@ m ≥ ceil(X × S / U_cap)     or equivalently ceil(offered_load / U_cap)
 - [[ict3113-t04-worked-examples]] — full solutions for all 18 questions
 - [[ict3113-pod-l3]] — Lec03: workload identification, Utilisation Law, Little's Law
 - [[ict3113-pod-l4]] — Lec04: operational laws, bottleneck analysis
-- [[areas/performance-engineering]] — parent area
+- [[performance-optimisation-design]] — parent area

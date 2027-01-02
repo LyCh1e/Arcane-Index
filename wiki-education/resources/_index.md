@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Resources Index"
-updated: 2026-12-16
+updated: 2027-01-02
 tags: [index, resources]
 ---
 
@@ -21,6 +21,18 @@ Books, courses, tools, links, and references worth returning to.
 | [[magic-ui\|Magic UI]] | tool | web-development | 2026-12-16 |
 | [[number-flow\|NumberFlow]] | tool | web-development | 2026-12-16 |
 | [[rust\|Rust: Language and Toolchain]] | tool | programming-fundamentals | 2026-12-16 |
+| [[ai-agent-frameworks\|AI Agent Frameworks (2026 Comparison)]] | reference | ai-engineering | 2026-07-19 |
+| [[fake-indexeddb\|fake-indexeddb]] | tool | web-development | 2026-10-21 |
+| [[frama-c\|Frama-C (WP plugin) and ACSL]] | tool | formal-verification | 2026-10-20 |
+| [[gitea-and-act-runner\|Gitea and act_runner]] | tool | devops | 2026-07-23 |
+| [[hoare-logic-notation-cheatsheet\|Hoare Logic — Notation Cheat Sheet]] | reference | formal-verification | 2026-10-26 |
+| [[hoare-logic-workbench\|Hoare Logic Workbench — davidsanan.github.io/Hoare-Logic]] | interactive tool | formal-verification | 2026-10-26 |
+| [[latex-essential-packages\|LaTeX Essential Packages]] | reference | academic-writing | 2026-07-12 |
+| [[ollama-local-inference\|Ollama — Local LLM Inference]] | tool | ai-engineering | 2026-07-19 |
+| [[owasp-cheat-sheet-series\|OWASP Cheat Sheet Series]] | reference | secure-software-development | — |
+| [[owasp-dependency-check\|OWASP Dependency-Check]] | tool | secure-software-development | 2026-06-23 |
+| [[owasp-threat-dragon\|OWASP Threat Dragon]] | tool | secure-software-development | 2026-05-30 |
+| [[pyarmor\|PyArmor]] | tool | secure-software-development | 2026-07-26 |
 
 ## By Type
 

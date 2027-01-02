@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Learning Index"
-updated: 2026-06-25
+updated: 2027-01-02
 tags: [index, learning]
 ---
 
@@ -40,6 +40,16 @@ Exam-prep summaries, study notes, and structured knowledge pathways for each mod
 | [[dotnet-locked-exe-msb3021\|dotnet build MSB3021: Output exe Locked]] | general | dotnet | 2026-08-31 |
 | [[ict3112-lab3-tooling-gotchas\|ICT3112 Lab 3 tooling gotchas]] | ICT3112 — Software V&V | windows | 2026-09-19 |
 | [[hoare-logic-bottom-up-proof-method\|Hoare Logic — Bottom-Up Proof Method (assessment-critical)]] | ICT3112 — Software V&V | formal-verification | 2026-10-22 |
+| [[agent-verification-loop-unguarded-paths\|Agent verification loop: unguarded paths and unchecked report claims]] | general | formal-verification | 2026-11-27 |
+| [[claude-cli-tool-use-and-frama-c-zero-goals\|claude -p tool_use exit 1 and Frama-C 0-goal false VERIFIED]] | general | tooling | 2026-11-17 |
+| [[customtkinter-scaling-clips-fixed-widths\|CustomTkinter: fixed widths and wraplengths clip under a large font size]] | general | python | 2026-11-10 |
+| [[frama-c-wp-sum-numof-lambda-unsupported\|Frama-C WP does not define \sum / \numof with lambdas]] | general | formal-verification | 2026-11-23 |
+| [[frama-c-wsl-install-gotchas\|Frama-C 33 on WSL Ubuntu — opam install gotchas]] | general | tooling | 2026-10-20 |
+| [[gitea-act-runner-dood-networking\|Gitea act_runner + Docker-outside-of-Docker: 4 Networking Gotchas]] | general | devops | 2026-07-23 |
+| [[github-actions-version-deprecations\|GitHub Actions: Node 20 Deprecation, Floating vs Pinned Tags, CodeQL v3→v4]] | general | devops | — |
+| [[ict3113-fib-memoisation-off-by-one\|ICT3113: Off-by-One in Memoised Fibonacci — Present in Official Solutions Too]] | ICT3113 | performance-engineering | 2026-09-15 |
+| [[textbook-rsa-64-bit-modulus\|Textbook RSA with a 64-bit Modulus is Broken in Milliseconds]] | general | cryptography | 2026-09-03 |
+| [[webdav-proppatch-namespace-overflow\|mod_dav_fs PROPPATCH Namespace Overflow — Wrong Payload Shape → No Crash]] | general | cyber-security | — |
 
 ## How to Use These Notes
 

@@ -415,6 +415,6 @@ The credentialing space ranges from rigorous university-assessed programmes to t
 | [[blockchain-technology]] | The foundational DLT layer: consensus, hashing, blocks, Merkle trees — all apply directly to credential anchoring |
 | [[privacy-data-protection-and-ip]] | GDPR right to erasure vs. blockchain immutability is the central legal tension; EDPB 02/2025 provides current guidance |
 | [[fido-passkeys-passwordless]] | DIDs and passkeys share the same public-key cryptography foundations; both aim to replace shared-secret authentication with origin-bound cryptographic proofs |
-| [[concepts/cryptography]] | SHA-256 hashing, Ed25519 signatures, zero-knowledge proofs, and public/private key systems are the cryptographic primitives underlying every VC |
+| [[cryptography]] | SHA-256 hashing, Ed25519 signatures, zero-knowledge proofs, and public/private key systems are the cryptographic primitives underlying every VC |
 | [[web-fundamentals]] | VC exchange uses standard HTTPS, JSON-LD, and REST APIs; `did:web` resolves over HTTPS |
 | [[ai-ethics-and-digital-society]] | AI-powered skill-matching against blockchain credentials raises questions about algorithmic gatekeeping and bias in hiring |

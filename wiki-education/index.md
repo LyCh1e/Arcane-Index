@@ -23,6 +23,32 @@ Master catalogue of the education wiki. Updated on every ingest.
 - [[hot]] — recent context (~500 words, updated each session)
 - [[wiki-education/log]] — chronological operation log
 
+## Areas
+
+| Page | Domain |
+|------|--------|
+| [[agile-project-management\|Agile Project Management]] | agile-project-management |
+| [[computer-architecture\|Computer Architecture]] | computer-architecture |
+| [[computer-networks\|Computer Networks]] | computer-networks |
+| [[computer-science\|Computer Science]] | computer-science |
+| [[computer-vision\|Computer Vision]] | computer-vision |
+| [[cryptography\|Cryptography]] | cryptography |
+| [[database-systems\|Database Systems]] | database-systems |
+| [[edge-computing\|Edge Computing and Analytics]] | embedded-systems |
+| [[embedded-systems\|Embedded Systems]] | embedded-systems |
+| [[hci\|Human-Computer Interaction]] | hci |
+| [[it-ethics\|IT Ethics]] | it-ethics |
+| [[machine-learning\|Machine Learning]] | machine-learning |
+| [[mathematics\|Mathematics]] | mathematics |
+| [[mobile-development\|Mobile Development]] | mobile-development |
+| [[operating-systems\|Operating Systems]] | operating-systems |
+| [[performance-optimisation-design\|Performance Optimisation and Design]] | performance-engineering |
+| [[programming-fundamentals\|Programming Fundamentals]] | programming-fundamentals |
+| [[secure-software-development\|Secure Software Development]] | secure-software-development |
+| [[software-engineering\|Software Engineering]] | software-engineering |
+| [[software-verification-validation\|Software Verification and Validation]] | software-verification-validation |
+| [[web-development\|Web Development]] | web-development |
+
 ## Sources
 
 | Page | Type | Domain | Date |
@@ -398,6 +424,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[edge-caching\|Edge Caching]] | embedded-systems | medium |
 | [[computation-offloading\|Computation Offloading]] | embedded-systems | high |
 | [[edge-performance-monitoring\|Edge Performance Monitoring]] | embedded-systems | medium |
+| [[network-security-attacks\|Network Security — Vulnerabilities and Exploits]] | cyber-security | — |
 
 ## Examples
 
@@ -463,6 +490,8 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[react-spring-boot-express-worked-example\|Worked Example: One React Client, Two Back Ends]] | worked example | web-development | [[react-frontend-libraries\|React Front-End Libraries]] |
 | [[intern-prep-fund-order-worked-example\|Intern Prep Worked Example: Placing a Fund Order]] | worked example | software-engineering | [[spring-boot-microservices\|Spring Boot Microservices]] |
 | [[inf2009-lecture-case-studies-worked\|INF2009 Lecture Case Studies — Worked Answers]] | case study | INF2009 / embedded-systems | [[edge-computing-fundamentals]], [[edge-performance-monitoring]] |
+| [[ict2216-project-vite-refactor\|ICT2216 Project — UMD Prototype to Vite + React SPA Refactor]] | project | ICT2216 | [[security-by-design-principles]] |
+| [[ict3112-assignment2-verification-loop\|ICT3112 Assignment 2: AI-Assisted Verification Loop]] | project | ICT3112 | — |
 
 ## Entities
 
@@ -472,6 +501,9 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[deepseek\|DeepSeek]] | company |
 | [[llmlingua\|LLMLingua]] | tool |
 | [[graphrag-microsoft\|GraphRAG (Microsoft Research)]] | tool |
+| [[nick-szabo\|Nick Szabo]] | person |
+| [[satoshi-nakamoto\|Satoshi Nakamoto]] | person |
+| [[vitalik-buterin\|Vitalik Buterin]] | person |
 
 ## Learning
 
@@ -511,6 +543,9 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[gitea-act-runner-dood-networking\|Gitea act_runner + Docker-outside-of-Docker: 4 Networking Gotchas]] | devops | resolved |
 | [[textbook-rsa-64-bit-modulus\|Textbook RSA with a 64-bit Modulus is Broken in Milliseconds]] | cryptography | resolved |
 | [[ict3113-fib-memoisation-off-by-one\|ICT3113: Off-by-One in Memoised Fibonacci — Present in Official Solutions Too]] | performance-engineering | resolved |
+| [[hoare-logic-bottom-up-proof-method\|Hoare Logic — Bottom-Up Proof Method (and Why Top-Down Fails)]] | formal-verification | — |
+| [[research-software-testing\|Research: Software Testing]] | — | developing |
+| [[vite-react-spa-migration\|Bugs and Lessons — Vite + React SPA Migration from UMD Prototype]] | — | established |
 
 
 ## Synthesis
@@ -578,5 +613,7 @@ Master catalogue of the education wiki. Updated on every ingest.
 | [[magic-ui\|Magic UI]] | tool |
 | [[number-flow\|NumberFlow]] | tool |
 | [[rust\|Rust: Language and Toolchain]] | tool |
+| [[hoare-logic-notation-cheatsheet\|Hoare Logic — Notation Cheat Sheet]] | reference |
+| [[vite\|Vite — Frontend Build Tool]] | tool |
 
 - [[agent-verification-loop-unguarded-paths]] — learning, ICT3112 A2 (2026-11-26)

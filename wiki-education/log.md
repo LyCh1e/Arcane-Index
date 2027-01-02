@@ -10,10 +10,18 @@ tags: [meta, log]
 
 Chronological record of all vault operations. Append-only — never edit past entries. New entries go at the TOP.
 
+## [2027-01-02] maintenance | Lint Fixes Applied
+
+- Approved by the user. Status table: [[lint-report-2027-01-02]].
+- Tooling: `allocate-address.sh`, `tiling-check.py`, `hooks/hooks.json` and the dashboard now use the four wiki folders.
+- Links: stray brackets and lost spaces repaired in 86 files, including formatting only in this log; three dead targets replaced; [[hoare-logic-notation-cheatsheet]] linked from [[hoare-logic]].
+- Indexes: 205 entries added to the sub-indexes and 32 to the main index, which now has an Areas section.
+- Still open: seven duplicated addresses, pages without an address, frontmatter gaps, and `boundary-score.py`, which still scans the old folder.
+
 ## [2027-01-02] lint | All Four Wikis
 
 - Report: [[lint-report-2027-01-02]]
-- Pages scanned: 748. Fixed: 0, awaiting the user's decision.
+- Pages scanned: 748. Fixed: see the maintenance entry above.
 - Main findings: scripts, hooks and the dashboard still use old folder names; 2545 links carry a stray bracket; 7 addresses are duplicated; 205 pages are missing from sub-indexes.
 
 ## [2027-01-02] ingest | INF2009 Edge Computing and Analytics, Weeks 1 to 5

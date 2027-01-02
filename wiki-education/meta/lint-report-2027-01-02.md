@@ -16,7 +16,7 @@ Scope: all four wikis. Page names are written as code, not wikilinks, so that th
 | Check | Result |
 |---|---|
 | Pages scanned | 748 (703 content pages) |
-| Auto-fixed | 0 |
+| Fixed the same day, after approval | See below |
 | Broken automation left by folder renames | 5 places |
 | Stray `]` after a wikilink | 2545 in 86 files |
 | List items with no space after the hyphen | 350 in 48 files |
@@ -29,6 +29,20 @@ Scope: all four wikis. Page names are written as code, not wikilinks, so that th
 | Duplicated addresses | 7 |
 | Dated pages with no address | 312 |
 | Semantic duplicates | Not checked (Ollama not reachable) |
+
+## Fix Status (2027-01-02)
+
+The findings below describe the vault **before** the fixes.
+
+| Finding | Status |
+|---|---|
+| `allocate-address.sh`, `tiling-check.py`, hooks, dashboard | Fixed. All script tests pass; on a copy of the vault, `--rebuild` returns 295 instead of 1. |
+| Stray brackets and broken lists | Fixed in 86 files. Link targets are unchanged. 1,863 lines were repaired; 1,772 of the 1,773 that could be compared match the text from before 2026-11-25. Three lines ending in `]]]` are valid YAML lists and were kept. |
+| Three dead link targets, one orphan page | Fixed |
+| Sub-indexes and main index | Complete: 205 and 32 entries added |
+| Duplicated and missing addresses, frontmatter gaps | Open: these need decisions |
+| Stale claims (section 8), weakly linked pages, long pages | Open |
+| `scripts/boundary-score.py` | Open: found during the fixes. It also scans only the old `wiki/` folder. |
 
 ## 1. Automation Broken by the Folder Renames
 

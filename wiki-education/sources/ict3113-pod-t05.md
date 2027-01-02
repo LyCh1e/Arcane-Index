@@ -94,4 +94,4 @@ Values are percentages (× 100). Use the recursion for ρ values not in this tab
 - [[performance-metrics]] — service time, response time, waiting time, utilisation, throughput
 - [[ict3113-t05-worked-examples]] — full solutions for all four questions
 - [[ict3113-pod-l5]] — Lec05: source material for bounds and Erlang B theory
-- [[areas/performance-engineering]] — parent area
+- [[performance-optimisation-design]] — parent area

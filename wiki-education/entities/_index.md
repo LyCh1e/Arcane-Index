@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Entities Index"
-updated: 2026-06-25
+updated: 2027-01-02
 tags: [index, entities]
 ---
 
@@ -17,6 +17,8 @@ People, organisations, technologies, tools, methods, and datasets referenced acr
 | [[nick-szabo\|Nick Szabo]] | person | [[blockchain-technology]] |
 | [[satoshi-nakamoto\|Satoshi Nakamoto]] | person | [[blockchain-technology]] |
 | [[vitalik-buterin\|Vitalik Buterin]] | person | [[blockchain-technology]] |
+| [[accenture-pte-ltd\|Accenture PTE LTD]] | company | [[management-consulting-industry]] |
+| [[deepseek\|DeepSeek]] | company | [[ai-agent-architecture]] |
 
 ## By Category
 

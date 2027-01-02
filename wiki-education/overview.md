@@ -33,7 +33,6 @@ A persistent, compounding knowledge base. Every source ingested, every question 
 | [[wiki-education/concepts/_index\|concepts/]] | Ideas, frameworks, models, and theories extracted from sources |
 | [[wiki-education/entities/_index\|entities/]] | People, tools, technologies, organisations, methods |
 | [[wiki-education/learning/_index\|learning/]] | Skills being developed and structured knowledge pathways |
-| [[wiki/goals/_index\|goals/]] | Personal and professional goals with progress tracking |
 | [[wiki-education/areas/_index\|areas/]] | Knowledge domain overview pages — one per academic discipline |
 | [[wiki-education/synthesis/_index\|synthesis/]] | Evolving "state of my understanding" pages across domains |
 | [[wiki-education/gaps/_index\|gaps/]] | Open questions, contradictions, and missing knowledge |

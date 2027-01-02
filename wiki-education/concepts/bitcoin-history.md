@@ -20,7 +20,7 @@ created: 2026-07-28
 related:
   - "[[blockchain-technology]]"
   - "[[blockchain-microcredentials]]"
-  - "[[concepts/cryptography]]"
+  - "[[cryptography]]"
   - "[[ai-ethics-and-digital-society]]"
 ---
 
@@ -381,6 +381,6 @@ Despite being the most valuable known wallet cluster in history, the coins attri
 |------|-------------|
 | [[blockchain-technology]] | The technical underpinning of every Bitcoin mechanism: hashing, Merkle trees, proof of work, consensus, UTXO model |
 | [[blockchain-microcredentials]] | Bitcoin's blockchain is one of the DLT options for anchoring credential hashes; Bitcoin's design principles (decentralisation, immutability, cryptographic proof) inform the VC trust model |
-| [[concepts/cryptography]] | SHA-256 (block hashing), ECDSA/Schnorr (transaction signing), Merkle trees (block integrity), zero-knowledge proofs (Lightning Network privacy) |
+| [[cryptography]] | SHA-256 (block hashing), ECDSA/Schnorr (transaction signing), Merkle trees (block integrity), zero-knowledge proofs (Lightning Network privacy) |
 | [[ai-ethics-and-digital-society]] | Bitcoin's environmental impact (proof-of-work energy consumption), financial inclusion implications (El Salvador, Africa SMS payments), and regulatory philosophy debates are digital-society ethics questions |
 | [[privacy-data-protection-and-ip]] | Bitcoin's pseudonymity vs. full anonymity; chain analysis de-anonymisation; GDPR questions around on-chain transaction data |

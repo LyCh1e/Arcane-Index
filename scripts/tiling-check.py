@@ -47,7 +47,8 @@ EMBED_TIMEOUT_SEC = 30
 MAX_RESPONSE_BYTES = 4 * 1024 * 1024  # 4 MB; embeddings can be ~10 KB each
 
 VAULT_ROOT = Path(__file__).resolve().parent.parent
-WIKI_DIR = VAULT_ROOT / "wiki"
+# Every wiki root: the four split wikis, plus a single wiki/ folder if one exists.
+WIKI_DIRS = [d for d in (VAULT_ROOT / "wiki", *sorted(VAULT_ROOT.glob("wiki-*"))) if d.is_dir()]
 META_DIR = VAULT_ROOT / ".vault-meta"
 CACHE_PATH = META_DIR / "tiling-cache.json"
 CACHE_LOCK = META_DIR / ".tiling.lock"
@@ -58,7 +59,9 @@ EXCLUDE_FILENAMES = {
     "_index.md", "index.md", "log.md", "hot.md", "overview.md",
     "dashboard.md", "Wiki Map.md", "getting-started.md",
 }
-EXCLUDE_PATH_PREFIXES = ("wiki/folds/", "wiki/meta/")
+EXCLUDE_PATH_PREFIXES = ("wiki/folds/", "wiki/meta/") + tuple(
+    f"{d.name}/{sub}/" for d in WIKI_DIRS if d.name != "wiki" for sub in ("folds", "meta")
+)
 MAX_BODY_BYTES = 128 * 1024
 SCALE_WARN_PAGES = 500
 SCALE_HARD_FAIL_PAGES = 5000
@@ -280,7 +283,7 @@ def run_check(
         skipped_counts: dict[str, int] = {}
         live_paths: set[str] = set()
 
-        candidates = sorted(WIKI_DIR.rglob("*.md"))
+        candidates = sorted(md for d in WIKI_DIRS for md in d.rglob("*.md"))
         scale_n = len(candidates)
         if scale_n > SCALE_HARD_FAIL_PAGES:
             log(f"ERR: {scale_n} pages exceed hard-fail limit {SCALE_HARD_FAIL_PAGES}")

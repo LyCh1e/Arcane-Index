@@ -87,6 +87,65 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | [[inf2009-eca-w3-deep-learning-at-the-edge\|INF2009 ECA — W3: Deep Learning at the Edge]] | lecture-slides | embedded-systems | 2027-01-02 |
 | [[inf2009-eca-w4-caching-and-offloading\|INF2009 ECA — W4: Edge Caching and Computation Offloading]] | lecture-slides | embedded-systems | 2027-01-02 |
 | [[inf2009-eca-w5-performance-monitoring\|INF2009 ECA — W5: Performance Monitoring Tools for Edge Analytics]] | lecture-slides | embedded-systems | 2027-01-02 |
+| [[ICT2216-lecture6-secure-implementation\|ICT2216 Lecture 6 — Secure Software Implementation]] | course notes | secure-software-development | 2026-06-25 |
+| [[airbyte-data-mapping-guide\|What is Data Mapping? — Airbyte]] | documentation / guide | data-engineering | 2026-06-25 |
+| [[atlan-data-mapping-guide\|What is Data Mapping? Steps, Techniques & More — Atlan]] | guide | data-engineering | 2026-06-25 |
+| [[cpython-listsort-timsort-powersort\|CPython listsort.txt: Timsort and Powersort]] | official-documentation | computer-science | — |
+| [[hedera-lecture-1-bitcoin-wallets\|Hedera Developer Course — Lecture 1: Bitcoin, Digital Currencies & Crypto Wallets]] | lecture-slides | blockchain | — |
+| [[hedera-lecture-2-blockchain-hashing\|Hedera Developer Course — Lecture 2: Blockchain & Hash Functions]] | lecture-slides | blockchain | — |
+| [[hedera-lecture-3-ethereum-solidity\|Hedera Developer Course — Lecture 3: Ethereum History, EVM & Solidity]] | articles | blockchain | — |
+| [[hedera-lecture-4-hapi-tokens\|Hedera Developer Course — Lecture 4: HAPI, Smart Contract Deployment & Tokens]] | lecture-slides | blockchain | — |
+| [[ict3112-assignment1-leaderboard-brief\|ICT3112 Assignment 1 — Bounded Leaderboard Verification in Frama-C (Brief)]] | assignment-brief | formal-verification | 2026-10-24 |
+| [[ict3112-frama-c-lab1-lab2-pointers-slides\|ICT3112 Frama-C Slide Labs — Specifications, RTE, Labels and Pointers]] | lab-handout | formal-verification | 2026-10-27 |
+| [[ict3112-frama-c-lab3-loops\|ICT3112 Frama-C Lab 3 — Loop Verification (Invariants, Assigns, Variants, Arrays, Behaviours)]] | lab-handout | formal-verification | 2026-11-03 |
+| [[ict3112-lecture-w4-sec2-intro-transcript\|ICT3112 — Week 4 Lecture: Second Half Module Intro (Transcript)]] | transcript | formal-verification | — |
+| [[ict3112-svv-l1\|ICT3112 SVV — L1: Software Verification and Validation Introduction]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l2\|ICT3112 SVV — L2: Introduction to Testing Concepts]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l3\|ICT3112 SVV — L3: Static Analysis]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l4\|ICT3112 SVV — L4: Dynamic Analysis / Software Testing]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l5-0\|ICT3112 SVV — L5.0: Whitebox Testing Introduction]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l5-1\|ICT3112 SVV — L5.1: Whitebox Testing — CFGs and Paths]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l5-2\|ICT3112 SVV — L5.2: Whitebox Testing — Code Coverage]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l5-3\|ICT3112 SVV — L5.3: Code Complexity and LCSAJ]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l6-0\|ICT3112 SVV — L6.0: Blackbox Testing — Intro and Use Case Testing]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l6-1\|ICT3112 SVV — L6.1: Equivalence Partitioning and Boundary Value Analysis]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-l6-2\|ICT3112 SVV — L6.2: Decision Table Testing and State Transition Testing]] | lecture-slides | software-verification-validation | 2026-08-31 |
+| [[ict3112-svv-lab4\|ICT3112 SVV — Lab 4: Browser-based System Testing with Selenium]] | lab-handout | software-verification-validation | 2026-10-02 |
+| [[ict3113-pod-l1\|ICT3113 POD — L1: Course Overview]] | lecture-slides | performance-engineering | 2026-08-31 |
+| [[ict3113-pod-l2\|ICT3113 POD — L2: Performance Metrics and System Modelling]] | lecture-slides | performance-engineering | 2026-08-31 |
+| [[ict3113-pod-l3\|ICT3113 POD — L3: Workload Identification]] | lecture-slides | performance-engineering | 2026-09-07 |
+| [[ict3113-pod-l4\|ICT3113 POD — L4: Performance Modelling (II)]] | lecture-slides | performance-engineering | 2026-09-14 |
+| [[ict3113-pod-l5\|ICT3113 POD — L5: Estimating Performance and Lost Work]] | lecture-slides | performance-engineering | 2026-09-24 |
+| [[ict3113-pod-l6\|ICT3113 POD — L6: JMeter Recap]] | lecture-slides | performance-engineering | 2026-09-24 |
+| [[ict3113-pod-l7\|ICT3113 POD — L7: Performance Testing (slides + re-recorded transcript)]] | lecture-notes | performance-engineering | 2026-11-08 |
+| [[ict3113-pod-lab-wk11-load-stress\|ICT3113 POD — Week 11 Lab (Lec07): Performance Testing, Load and Stress]] | lab-handout | performance-engineering | 2026-11-13 |
+| [[ict3113-pod-lec11-12-kubernetes-docker\|ICT3113 POD — Lec 11–12 / "Lec08": Learning Kubernetes and Docker Fundamentals (Dell)]] | lecture-slides | performance-engineering | 2026-11-13 |
+| [[ict3113-pod-t04\|ICT3113 POD — Tutorial Week 04: Problem Sets 1 and 2]] | tutorial | performance-engineering | 2026-09-24 |
+| [[ict3113-pod-t05\|ICT3113 POD — Tutorial Week 05: Performance Modelling]] | tutorial | performance-engineering | 2026-09-24 |
+| [[inf2005-csf-access-control\|INF2005 CSF — Access Control]] | lecture-slides | secure-software-development | 2026-09-07 |
+| [[inf2005-csf-crypto1\|INF2005 CSF — Cryptography 1: Key Concepts (Symmetric)]] | lecture-slides | cryptography | 2026-09-07 |
+| [[inf2005-csf-crypto2\|INF2005 CSF — Cryptography 2: Asymmetric, Hashing & Cryptanalysis]] | lecture-slides | cryptography | 2026-09-07 |
+| [[inf2005-csf-ethical-hacking\|INF2005 CSF — Ethical Hacking]] | lecture-slides | secure-software-development | 2026-09-14 |
+| [[inf2005-csf-malware-introduction\|INF2005 CSF — Malware: Introduction]] | lecture-slides | secure-software-development | — |
+| [[inf2005-csf-social-engineering\|INF2005 CSF — Social Engineering]] | lecture-slides | secure-software-development | 2026-10-16 |
+| [[inf2005-csf-steganography\|INF2005 CSF — Steganography]] | lecture-slides | cryptography | 2026-09-07 |
+| [[inf2005-csf-system-security\|INF2005 CSF — (Operating) System Security]] | lecture-slides | secure-software-development | — |
+| [[kubernetes-official-docs\|Kubernetes Official Documentation — Components and Workloads]] | official documentation | devops | 2026-06-26 |
+| [[ml-summer-school-lec1\|Trustworthy AI Summer School — Lecture 1: Kickoff & Motivation]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec2\|Trustworthy AI Summer School — Lecture 2: MedMNIST v2 Dataset Briefing]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec2a\|Trustworthy AI Summer School — Lecture 2a: Machine Learning Basics]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec2b\|Trustworthy AI Summer School — Lecture 2b: ML Classification Models]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec3\|Trustworthy AI Summer School — Lecture 3: Model Evaluation & Experimental Design]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec4a\|Trustworthy AI Summer School — Lecture 4a: Digital Images]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec4b\|Trustworthy AI Summer School — Lecture 4b: Operations on Images]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec5\|Trustworthy AI Summer School — Lecture 5: Convolutional Neural Networks]] | lecture-slides | machine-learning | — |
+| [[ml-summer-school-lec6\|Trustworthy AI Summer School — Lecture 6: Transfer Learning and Domain Adaptation]] | lecture-slides | machine-learning | — |
+| [[opencv-docs\|OpenCV Official Documentation — docs.opencv.org]] | documentation | computer-vision | 2026-09-04 |
+| [[pdqsort-peters-2021\|Pattern-defeating Quicksort (Peters, 2021)]] | paper | computer-science | — |
+| [[solidity-advanced-patterns-sources\|Solidity Advanced Patterns — Multi-Source Ingest (8 URLs)]] | articles | blockchain | — |
+| [[solidity-docs-0.8.36\|Solidity Language Documentation v0.8.36 (Official)]] | documentation | blockchain | — |
+| [[sorting-lower-bound-decision-tree\|Sorting Lower Bound Course Materials]] | lecture-notes | computer-science | — |
+| [[vqsort-vectorized-quicksort-2022\|Vectorized and Performance-Portable Quicksort (vqsort)]] | paper | computer-science | — |
 
 ## By Domain
 
@@ -188,7 +247,7 @@ Course notes, papers, books, articles, and any material ingested into this vault
 | [[ict3113-pod-lab-wk12-slow-endpoint\|ICT3113 POD — Week 12 Lab: Diagnosing a Slow Endpoint]] | [[connection-pool-diagnosis]] |
 | [[ict3113-pod-l10-intro-ai-agents\|ICT3113 POD — L10: Introduction to AI Agents]] | [[agent-harness]] |
 
-> Earlier ICT3113 sources (L1 to L7, labs, tutorials) are listed in [[wiki-education/index]]; this section starts with the Lec09 ingest.
+> This section starts with the Lec09 ingest. Earlier ICT3113 sources (L1 to L7, labs, tutorials) are in the main table above.
 
 ### Formal Verification (ICT3112)
 | Source | Type | Concepts |

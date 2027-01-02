@@ -76,4 +76,4 @@ Extends Lec03's M/M/1 single-server model in three directions: multi-server queu
 - [[performance-metrics]] — Utilisation Law, Little's Law, M/M/1 background
 - [[performance-engineering]] — measure/model/optimise/deploy loop; bottleneck and variability as optimisation targets
 - [[workload-identification]] — Lec03 context: how to derive the arrival rates and demands that feed into the models on this page
-- [[areas/performance-engineering]] — parent area
+- [[performance-optimisation-design]] — parent area

@@ -2,7 +2,7 @@
 type: index
 status: established
 title: "Synthesis Index"
-updated: 2026-12-27
+updated: 2027-01-02
 tags: [index, synthesis]
 ---
 
@@ -32,6 +32,17 @@ Evolving "state of my understanding" pages — where disparate concepts, sources
 | [[research-programming-languages\|Research: Programming Languages]] | programming-fundamentals | 2026-12-17 | developing |
 | [[research-nodejs-react-java-spring-boot\|Research: Node.js, React Libraries, Java and Spring Boot]] | web-development | 2026-12-27 | developing |
 | [[research-react-spring-microservices-mysql\|Research: React, Spring Boot Microservices and MySQL or MariaDB]] | software-engineering | 2026-12-30 | developing |
+| [[research-accenture-pte-ltd\|Research: Accenture PTE LTD]] | business | 2026-09-03 | developing |
+| [[research-ai-agent-setup\|Research: Setting Up AI Agents]] | ai-engineering | 2026-07-19 | complete |
+| [[research-bitcoin-history\|Research: History of Bitcoin]] | blockchain | 2026-07-28 | — |
+| [[research-blockchain-microcredentials\|Research: Microcredential Blockchain / DLT]] | blockchain | 2026-07-28 | — |
+| [[research-browser-extensions\|Research: Browser Extensions]] | web-development | 2026-07-28 | — |
+| [[research-distributed-ledger-technology\|Research: Distributed Ledger Technology]] | blockchain | 2026-08-10 | — |
+| [[research-hedera-network\|Research: Hedera Network]] | blockchain | 2026-08-10 | — |
+| [[research-latex-formatting\|Research: LaTeX Formatting]] | academic-writing | 2026-07-12 | complete |
+| [[research-prompt-injection\|Research: Prompt Injection]] | ai-engineering | 2026-07-28 | — |
+| [[research-social-engineering\|Research: Social Engineering]] | secure-software-development | 2026-07-28 | — |
+| [[research-sorting-algorithms\|Research: Sorting Algorithms]] | computer-science | 2026-10-31 | developing |
 
 ## How Synthesis Pages Work
 

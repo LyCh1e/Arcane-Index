@@ -30,3 +30,6 @@ Domain overview pages — one per academic discipline or knowledge area. Each ar
 | [[edge-computing\|Edge Computing and Analytics]] | 10 | INF2009, INF2004 | 2027-01-02 |
 | [[it-ethics\|IT Ethics]] | 4 | INF1007 | 2026-05-24 |
 | [[cryptography\|Cryptography]] | 3 | INF2005 | 2026-09-03 |
+| [[computer-vision\|Computer Vision]] | 3 | OpenCV documentation | 2027-01-02 |
+| [[performance-optimisation-design\|Performance Optimisation and Design]] | 10 | ICT3113 | 2026-11-24 |
+| [[software-verification-validation\|Software Verification and Validation]] | 7 | ICT3112 | 2026-11-27 |

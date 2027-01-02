@@ -128,4 +128,4 @@ L = 20 × 500 = **10 000.** JMeter: Threads = 10 000, Ramp-up = 500 s.
 - [[performance-engineering]] — JMeter as load generation in the Measure phase
 - [[ict3113-pod-l5]] — Lec05: performance bounds and Erlang B (prerequisite)
 - [[ict3113-lab2-jmeter-testing]] — practical JMeter lab that precedes this lecture
-- [[areas/performance-engineering]] — parent area
+- [[performance-optimisation-design]] — parent area

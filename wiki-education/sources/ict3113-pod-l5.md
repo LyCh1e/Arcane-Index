@@ -106,4 +106,4 @@ R0 ≥ 5 + 10 + 36 + 4 + 25 = **80 ms** (best possible, no queueing).
 - [[performance-metrics]] — utilisation law, Little's Law, service demand law
 - [[ict3113-pod-l4]] — Lec04: operational laws, bottleneck analysis, Kingman formula (prerequisite)
 - [[ict3113-pod-l6]] — Lec06: JMeter Recap — applying Little's Law to test plan sizing
-- [[areas/performance-engineering]] — parent area
+- [[performance-optimisation-design]] — parent area
